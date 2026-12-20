@@ -1,0 +1,29 @@
+<!DOCTYPE html><html lang="zh-CN"><meta charset="utf-8"><title>华南农业大学 · 五山校园建筑</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;padding:0 36px;background:#f7f6ef;color:#113f36;width:1500px;font-family:"Microsoft YaHei",sans-serif}
+header,figcaption,footer{display:flex;align-items:center}
+header{height:104px;gap:18px}
+svg{width:56px;height:56px;padding:6px;stroke:#f8e4b0;stroke-width:1.4;stroke-linecap:round;fill:none;background:#0c5142;border-radius:50%}
+h1{margin:0;font:700 36px/1.5 SimSun,serif;letter-spacing:4px}
+h1 span{font:400 24px "Microsoft YaHei";letter-spacing:3px;vertical-align:4px;color:#3c6a5e}
+aside{margin-left:auto;text-align:right;color:#507166;font:14px/1.75 Consolas,monospace;letter-spacing:1.6px}
+aside b{font:600 16px "Microsoft YaHei";letter-spacing:7px}
+main{display:grid;grid-template-columns:repeat(3,1fr);gap:19px 18px}
+figure{margin:0}
+img{display:block;width:464px;height:261px}
+figcaption{height:48px;border-bottom:1px solid #b7c9be;font-size:21px;font-weight:600;gap:14px}
+small{font:16px Consolas;color:#a55e30}
+em{margin-left:auto;font:15px "Microsoft YaHei";color:#49685f;letter-spacing:.5px}
+footer{height:58px;justify-content:space-between;color:#506d65;font:15px "Microsoft YaHei";letter-spacing:1px}
+footer span{font:14px Arial,sans-serif;letter-spacing:.2px}
+</style>
+<header><svg viewBox="0 0 48 48"><path d="M5 37h38M10 34V22m6 12V22m5 12V22m6 12V22m5 12V22m6 12V22M6 22h36M4 18q9 1 14-4h12q5 5 14 4M14 10q6 1 10-5 4 6 10 5M17 14v-4m14 4v-4M8 18v4m32-4v4M14 41h20"/></svg><h1>华南农业大学 <span>／ 五山校园建筑</span></h1><aside><b>校园沙盘</b><br>WUSHAN CAMPUS &nbsp; / &nbsp; BLENDER CYCLES</aside></header>
+<main></main>
+<footer>建筑外观参照公开照片与地图建模，部分尺寸及稻香园轮廓为推定。<span>© OpenStreetMap contributors &nbsp; · &nbsp; Overture Maps Foundation &nbsp; / &nbsp; ODbL 1.0</span></footer>
+<script>
+const shots=[[11,'南门牌坊','五开间 · 石柱与绿瓦'],[1,'行政楼','主楼与角亭 · 南立面'],[12,'奥冠综合体育馆','紫荆路 · 三馆与树伞广场'],
+[5,'西园','华山 · 弧形露台'],[6,'绿榕园','主区 · 高拱窗与玻璃转角'],[7,'芷园','泰山 · 东侧台阶'],
+[8,'莘园','燕山 · 入口柱廊'],[9,'荷园','启林南 · 东南门廊'],[10,'稻香园','启林北 · 采光院与外廊']]
+for (const [i,[id,n,d]] of shots.entries())document.querySelector('main').insertAdjacentHTML('beforeend','<figure><img src="plate'+id+'.jpg" alt="'+n+'"><figcaption><small>0'+(i+1)+'</small>'+n+'<em>'+d+'</em></figcaption></figure>')
+</script></html>

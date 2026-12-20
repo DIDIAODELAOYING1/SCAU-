@@ -1,0 +1,1372 @@
+{
+ "geonemo": "https://github.com/NVIDIA/GeoNeMo/tree/d7d7f93cc6d8f9fb28ed6e3d832c229bd32e9d81",
+ "catalog": "https://earth-search.aws.element84.com/v1/search?collections=sentinel-2-l2a&bbox=113.332,23.148,113.374,23.174&datetime=2026-08-01T00:00:00Z/2026-12-17T23:59:59Z&limit=200",
+ "matched": 33,
+ "selections": {
+  "泰山": {
+   "ok": true,
+   "status": "complete",
+   "data": {
+    "bbox": [
+     113.35862837,
+     23.15596049,
+     113.3594503,
+     23.15748063
+    ],
+    "bbox_order": [
+     "west",
+     "south",
+     "east",
+     "north"
+    ],
+    "geometry_basis": "catalog_footprint",
+    "predicate": "positive_area_intersection",
+    "coordinate_system": "WGS84_non_antimeridian_planar",
+    "coverage_semantics": "source_footprint_not_observable_pixel_coverage",
+    "selected": [
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20261214_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20261209_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2A_49QGF_20261206_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20261204_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20261129_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20261124_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20261119_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2A_49QGF_20261116_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20261114_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20261109_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20261104_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20261030_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2A_49QGF_20261027_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20261025_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20261020_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20261010_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2A_49QGF_20261007_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20261005_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20260930_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20260925_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20260920_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2A_49QGF_20260917_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20260915_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20260910_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20260905_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20260831_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2A_49QGF_20260828_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20260826_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20260816_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20260811_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2A_49QGF_20260808_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20260806_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20260801_0_L2A"
+     }
+    ],
+    "excluded": [],
+    "unverified": [],
+    "candidate_count": 33,
+    "matched_count": 33,
+    "excluded_count": 0,
+    "unverified_count": 0
+   },
+   "warnings": [],
+   "truncated": false,
+   "provenance": {
+    "implementation": "select_region_footprints.py/1.0.0"
+   }
+  },
+  "启林南": {
+   "ok": true,
+   "status": "complete",
+   "data": {
+    "bbox": [
+     113.36304106,
+     23.16062313,
+     113.36383575,
+     23.16215602
+    ],
+    "bbox_order": [
+     "west",
+     "south",
+     "east",
+     "north"
+    ],
+    "geometry_basis": "catalog_footprint",
+    "predicate": "positive_area_intersection",
+    "coordinate_system": "WGS84_non_antimeridian_planar",
+    "coverage_semantics": "source_footprint_not_observable_pixel_coverage",
+    "selected": [
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20261214_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20261209_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2A_49QGF_20261206_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20261204_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20261129_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20261124_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20261119_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2A_49QGF_20261116_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20261114_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20261109_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20261104_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20261030_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2A_49QGF_20261027_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20261025_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20261020_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20261010_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2A_49QGF_20261007_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20261005_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20260930_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20260925_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20260920_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2A_49QGF_20260917_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20260915_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20260910_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20260905_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20260831_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2A_49QGF_20260828_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20260826_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20260816_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20260811_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2A_49QGF_20260808_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20260806_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20260801_0_L2A"
+     }
+    ],
+    "excluded": [],
+    "unverified": [],
+    "candidate_count": 33,
+    "matched_count": 33,
+    "excluded_count": 0,
+    "unverified_count": 0
+   },
+   "warnings": [],
+   "truncated": false,
+   "provenance": {
+    "implementation": "select_region_footprints.py/1.0.0"
+   }
+  },
+  "华山": {
+   "ok": true,
+   "status": "complete",
+   "data": {
+    "bbox": [
+     113.33902431,
+     23.16186372,
+     113.33993975,
+     23.16336874
+    ],
+    "bbox_order": [
+     "west",
+     "south",
+     "east",
+     "north"
+    ],
+    "geometry_basis": "catalog_footprint",
+    "predicate": "positive_area_intersection",
+    "coordinate_system": "WGS84_non_antimeridian_planar",
+    "coverage_semantics": "source_footprint_not_observable_pixel_coverage",
+    "selected": [
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20261214_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20261209_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2A_49QGF_20261206_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20261204_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20261129_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20261124_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20261119_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2A_49QGF_20261116_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20261114_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20261109_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20261104_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20261030_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2A_49QGF_20261027_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20261025_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20261020_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20261010_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2A_49QGF_20261007_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20261005_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20260930_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20260925_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20260920_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2A_49QGF_20260917_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20260915_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20260910_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20260905_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20260831_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2A_49QGF_20260828_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20260826_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20260816_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20260811_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2A_49QGF_20260808_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20260806_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20260801_0_L2A"
+     }
+    ],
+    "excluded": [],
+    "unverified": [],
+    "candidate_count": 33,
+    "matched_count": 33,
+    "excluded_count": 0,
+    "unverified_count": 0
+   },
+   "warnings": [],
+   "truncated": false,
+   "provenance": {
+    "implementation": "select_region_footprints.py/1.0.0"
+   }
+  },
+  "六一": {
+   "ok": true,
+   "status": "complete",
+   "data": {
+    "bbox": [
+     113.3498129,
+     23.16489642,
+     113.35062603,
+     23.16642023
+    ],
+    "bbox_order": [
+     "west",
+     "south",
+     "east",
+     "north"
+    ],
+    "geometry_basis": "catalog_footprint",
+    "predicate": "positive_area_intersection",
+    "coordinate_system": "WGS84_non_antimeridian_planar",
+    "coverage_semantics": "source_footprint_not_observable_pixel_coverage",
+    "selected": [
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20261214_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20261209_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2A_49QGF_20261206_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20261204_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20261129_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20261124_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20261119_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2A_49QGF_20261116_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20261114_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20261109_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20261104_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20261030_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2A_49QGF_20261027_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20261025_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20261020_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20261010_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2A_49QGF_20261007_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20261005_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20260930_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20260925_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20260920_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2A_49QGF_20260917_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20260915_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20260910_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20260905_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20260831_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2A_49QGF_20260828_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20260826_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20260816_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20260811_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2A_49QGF_20260808_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20260806_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20260801_0_L2A"
+     }
+    ],
+    "excluded": [],
+    "unverified": [],
+    "candidate_count": 33,
+    "matched_count": 33,
+    "excluded_count": 0,
+    "unverified_count": 0
+   },
+   "warnings": [],
+   "truncated": false,
+   "provenance": {
+    "implementation": "select_region_footprints.py/1.0.0"
+   }
+  },
+  "农学院": {
+   "ok": true,
+   "status": "complete",
+   "data": {
+    "bbox": [
+     113.35289941,
+     23.16292164,
+     113.35357,
+     23.16371069
+    ],
+    "bbox_order": [
+     "west",
+     "south",
+     "east",
+     "north"
+    ],
+    "geometry_basis": "catalog_footprint",
+    "predicate": "positive_area_intersection",
+    "coordinate_system": "WGS84_non_antimeridian_planar",
+    "coverage_semantics": "source_footprint_not_observable_pixel_coverage",
+    "selected": [
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20261214_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20261209_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2A_49QGF_20261206_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20261204_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20261129_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20261124_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20261119_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2A_49QGF_20261116_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20261114_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20261109_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20261104_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20261030_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2A_49QGF_20261027_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20261025_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20261020_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20261010_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2A_49QGF_20261007_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20261005_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20260930_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20260925_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20260920_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2A_49QGF_20260917_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20260915_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20260910_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20260905_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20260831_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2A_49QGF_20260828_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20260826_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20260816_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20260811_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2A_49QGF_20260808_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20260806_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20260801_0_L2A"
+     }
+    ],
+    "excluded": [],
+    "unverified": [],
+    "candidate_count": 33,
+    "matched_count": 33,
+    "excluded_count": 0,
+    "unverified_count": 0
+   },
+   "warnings": [],
+   "truncated": false,
+   "provenance": {
+    "implementation": "select_region_footprints.py/1.0.0"
+   }
+  },
+  "生命科学学院": {
+   "ok": true,
+   "status": "complete",
+   "data": {
+    "bbox": [
+     113.35420781,
+     23.16131947,
+     113.35528991,
+     23.16183697
+    ],
+    "bbox_order": [
+     "west",
+     "south",
+     "east",
+     "north"
+    ],
+    "geometry_basis": "catalog_footprint",
+    "predicate": "positive_area_intersection",
+    "coordinate_system": "WGS84_non_antimeridian_planar",
+    "coverage_semantics": "source_footprint_not_observable_pixel_coverage",
+    "selected": [
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20261214_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20261209_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2A_49QGF_20261206_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20261204_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20261129_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20261124_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20261119_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2A_49QGF_20261116_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20261114_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20261109_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20261104_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20261030_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2A_49QGF_20261027_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20261025_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20261020_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20261010_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2A_49QGF_20261007_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20261005_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20260930_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20260925_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20260920_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2A_49QGF_20260917_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20260915_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20260910_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20260905_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20260831_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2A_49QGF_20260828_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20260826_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20260816_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20260811_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2A_49QGF_20260808_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2C_49QGF_20260806_0_L2A"
+     },
+     {
+      "collection": "sentinel-2-l2a",
+      "record_id": "S2B_49QGF_20260801_0_L2A"
+     }
+    ],
+    "excluded": [],
+    "unverified": [],
+    "candidate_count": 33,
+    "matched_count": 33,
+    "excluded_count": 0,
+    "unverified_count": 0
+   },
+   "warnings": [],
+   "truncated": false,
+   "provenance": {
+    "implementation": "select_region_footprints.py/1.0.0"
+   }
+  }
+ },
+ "windows": [
+  {
+   "record_id": "S2A_49QGF_20261007_0_L2A",
+   "date": "2026-10-07T03:11:46.564000Z",
+   "source": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/49/Q/GF/2026/10/S2A_49QGF_20261007_0_L2A/TCI.tif",
+   "cloud_scene_percent": 0.002863,
+   "gsd_m": 10,
+   "sha256": "1d5699526af400c72809356d347e4e904a29d9bf4f37bf9c2c2357c259d258b8",
+   "regions": {
+    "泰山": {
+     "area": {
+      "total": 132,
+      "valid": 132,
+      "medianRGB": [
+       97.5,
+       134.0,
+       83.0
+      ]
+     },
+     "infield": {
+      "total": 61,
+      "valid": 61,
+      "medianRGB": [
+       92.0,
+       149.0,
+       87.0
+      ]
+     },
+     "track_band": {
+      "total": 40,
+      "valid": 40,
+      "medianRGB": [
+       130.0,
+       88.5,
+       62.5
+      ]
+     }
+    },
+    "启林南": {
+     "area": {
+      "total": 122,
+      "valid": 122,
+      "medianRGB": [
+       91.5,
+       126.0,
+       83.5
+      ]
+     },
+     "infield": {
+      "total": 61,
+      "valid": 61,
+      "medianRGB": [
+       93.0,
+       146.0,
+       83.0
+      ]
+     },
+     "track_band": {
+      "total": 44,
+      "valid": 44,
+      "medianRGB": [
+       87.5,
+       93.0,
+       98.5
+      ]
+     }
+    },
+    "华山": {
+     "area": {
+      "total": 127,
+      "valid": 127,
+      "medianRGB": [
+       76.0,
+       62.0,
+       47.0
+      ]
+     },
+     "infield": {
+      "total": 63,
+      "valid": 63,
+      "medianRGB": [
+       52.0,
+       60.0,
+       44.0
+      ]
+     },
+     "track_band": {
+      "total": 42,
+      "valid": 42,
+      "medianRGB": [
+       139.5,
+       86.5,
+       65.0
+      ]
+     }
+    },
+    "六一": {
+     "area": {
+      "total": 128,
+      "valid": 128,
+      "medianRGB": [
+       107.5,
+       105.0,
+       67.0
+      ]
+     },
+     "infield": {
+      "total": 63,
+      "valid": 63,
+      "medianRGB": [
+       75.0,
+       109.0,
+       70.0
+      ]
+     },
+     "track_band": {
+      "total": 44,
+      "valid": 44,
+      "medianRGB": [
+       182.0,
+       89.0,
+       58.0
+      ]
+     }
+    },
+    "农学院": {
+     "area": {
+      "total": 58,
+      "valid": 58,
+      "medianRGB": [
+       92.5,
+       90.0,
+       88.5
+      ]
+     }
+    },
+    "生命科学学院": {
+     "area": {
+      "total": 41,
+      "valid": 41,
+      "medianRGB": [
+       84.0,
+       84.0,
+       67.0
+      ]
+     }
+    }
+   }
+  },
+  {
+   "record_id": "S2B_49QGF_20261129_0_L2A",
+   "date": "2026-11-29T03:11:36.622000Z",
+   "source": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/49/Q/GF/2026/11/S2B_49QGF_20261129_0_L2A/TCI.tif",
+   "cloud_scene_percent": 0.226399,
+   "gsd_m": 10,
+   "sha256": "1e3da6faf2ebf62a4a626e013d403123236239f3b66130bf75a0561fac4eca33",
+   "regions": {
+    "泰山": {
+     "area": {
+      "total": 132,
+      "valid": 132,
+      "medianRGB": [
+       97.0,
+       129.0,
+       83.5
+      ]
+     },
+     "infield": {
+      "total": 61,
+      "valid": 61,
+      "medianRGB": [
+       91.0,
+       144.0,
+       88.0
+      ]
+     },
+     "track_band": {
+      "total": 40,
+      "valid": 40,
+      "medianRGB": [
+       130.5,
+       79.5,
+       57.0
+      ]
+     }
+    },
+    "启林南": {
+     "area": {
+      "total": 122,
+      "valid": 122,
+      "medianRGB": [
+       92.0,
+       129.0,
+       83.0
+      ]
+     },
+     "infield": {
+      "total": 61,
+      "valid": 61,
+      "medianRGB": [
+       92.0,
+       144.0,
+       84.0
+      ]
+     },
+     "track_band": {
+      "total": 44,
+      "valid": 44,
+      "medianRGB": [
+       87.0,
+       90.0,
+       96.5
+      ]
+     }
+    },
+    "华山": {
+     "area": {
+      "total": 127,
+      "valid": 127,
+      "medianRGB": [
+       70.0,
+       61.0,
+       48.0
+      ]
+     },
+     "infield": {
+      "total": 63,
+      "valid": 63,
+      "medianRGB": [
+       53.0,
+       60.0,
+       48.0
+      ]
+     },
+     "track_band": {
+      "total": 42,
+      "valid": 42,
+      "medianRGB": [
+       135.5,
+       71.0,
+       54.0
+      ]
+     }
+    },
+    "六一": {
+     "area": {
+      "total": 128,
+      "valid": 128,
+      "medianRGB": [
+       105.5,
+       104.0,
+       69.0
+      ]
+     },
+     "infield": {
+      "total": 63,
+      "valid": 63,
+      "medianRGB": [
+       74.0,
+       108.0,
+       71.0
+      ]
+     },
+     "track_band": {
+      "total": 44,
+      "valid": 44,
+      "medianRGB": [
+       164.5,
+       82.0,
+       57.0
+      ]
+     }
+    },
+    "农学院": {
+     "area": {
+      "total": 58,
+      "valid": 58,
+      "medianRGB": [
+       57.5,
+       57.5,
+       56.0
+      ]
+     }
+    },
+    "生命科学学院": {
+     "area": {
+      "total": 41,
+      "valid": 41,
+      "medianRGB": [
+       71.0,
+       65.0,
+       55.0
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "overlap": {
+  "data": {
+   "analysis_bounds": [
+    10935098.77426622,
+    2875579.2430365994,
+    10938921.736348907,
+    2878215.3530677427
+   ],
+   "exactness": "native_or_coarser_valid_mask_grid",
+   "extent_basis": "union_of_authoritative_raster_extents",
+   "geometry_basis": "reprojected_dataset_valid_masks",
+   "grid": {
+    "coarsened": false,
+    "height": 242,
+    "pixel_area_m2": 118.64270555024342,
+    "width": 351
+   },
+   "limitations": [
+    "Mask overlap does not prove registration, cloud-free content, or semantic similarity."
+   ],
+   "minimum_valid_coverage": 1.0,
+   "rasters": [
+    {
+     "asset_id": "visual",
+     "collection": "sentinel-2-l2a",
+     "file": "S2A_49QGF_20261007_0_L2A.tif",
+     "georeferencing_method": "affine_crs",
+     "media_contract_version": "2.0",
+     "media_role": "source",
+     "media_type": "image/tiff",
+     "overlap_coverage": 1.0,
+     "record_id": "S2A_49QGF_20261007_0_L2A",
+     "sha256": "1d5699526af400c72809356d347e4e904a29d9bf4f37bf9c2c2357c259d258b8",
+     "valid_pixels_in_analysis_grid": 81965
+    },
+    {
+     "asset_id": "visual",
+     "collection": "sentinel-2-l2a",
+     "file": "S2B_49QGF_20261129_0_L2A.tif",
+     "georeferencing_method": "affine_crs",
+     "media_contract_version": "2.0",
+     "media_role": "source",
+     "media_type": "image/tiff",
+     "overlap_coverage": 1.0,
+     "record_id": "S2B_49QGF_20261129_0_L2A",
+     "sha256": "1e3da6faf2ebf62a4a626e013d403123236239f3b66130bf75a0561fac4eca33",
+     "valid_pixels_in_analysis_grid": 81965
+    }
+   ],
+   "target_crs": "EPSG:6933",
+   "valid_mask_iou": 1.0,
+   "valid_overlap_area_km2": 9.724549360425701,
+   "valid_overlap_pixels": 81965,
+   "valid_union_area_km2": 9.724549360425701,
+   "valid_union_pixels": 81965
+  },
+  "ok": true,
+  "provenance": {
+   "implementation": "verify_raster_overlap.py/3.0.0"
+  },
+  "status": "complete",
+  "truncated": false,
+  "warnings": []
+ },
+ "limitations": "影像覆盖检验。有效掩膜和颜色统计不能证明门位、尺寸或无云。"
+}
