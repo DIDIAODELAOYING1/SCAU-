@@ -1,0 +1,134 @@
+{
+  "sid": "overture:689e8231-7674-49e6-9dba-72b4be3ae6c4",
+  "key": "overture:689e8231-7674-49e6-9dba-72b4be3ae6c4",
+  "name": "启林建筑 413",
+  "kind": "其他建筑",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "模型编号",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "启林",
+    "center_WGS84_lon_lat": [
+      113.36135033,
+      23.16535073
+    ],
+    "center_local_m": [
+      847.605,
+      495.678
+    ],
+    "center_UTM49N_m": [
+      741746.605,
+      2563784.678
+    ],
+    "footprint_area_m2": 107.95,
+    "footprint_principal_axis_grid_deg": 94.88
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          838.38,
+          493.46
+        ],
+        [
+          838.89,
+          499.43
+        ],
+        [
+          856.83,
+          497.9
+        ],
+        [
+          856.31,
+          491.92
+        ],
+        [
+          838.38,
+          493.46
+        ]
+      ]
+    ]
+  },
+  "geography_source": "Overture Maps",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 2,
+  "height_input_m": 7.4,
+  "height_basis": "类型估算",
+  "roof": "程序化屋面，局部有设备体或坡屋盖，实景待核",
+  "window_arrangement": "依据边长与估计层数排列，非逐窗调查",
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 458,
+    "triangles": 60,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        837.958,
+        491.498,
+        -10.948
+      ],
+      [
+        857.252,
+        499.852,
+        -3.548
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#f8ead8",
+      "#748c91",
+      "#cc946f",
+      "#b8ab94"
+    ],
+    "base_z_m": -10.95,
+    "modeled_top_from_datum_m": 7.4,
+    "minimum_vertex_offset_to_terrain_m": 0.2,
+    "top_minus_GIS_height_m": -0.0,
+    "bbox_extension_W_S_E_N_m": [
+      0.422,
+      0.422,
+      0.422,
+      0.422
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": "岳洲路",
+      "osm_id": "205490437",
+      "class_OSM": "tertiary",
+      "width_m": 9.0,
+      "centerline_distance_m": 35.25,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 5,
+    "林地乔木": 1
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "overture:689e8231-7674-49e6-9dba-72b4be3ae6c4",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验，名称为模型编号，层数与高度均按用途或面积估计",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

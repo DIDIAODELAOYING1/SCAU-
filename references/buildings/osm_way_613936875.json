@@ -1,0 +1,217 @@
+{
+  "sid": "osm:way:613936875",
+  "key": "613936875",
+  "name": "六一区研究生公寓9号楼",
+  "kind": "学生公寓",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "OSM 地址",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "六一",
+    "center_WGS84_lon_lat": [
+      113.35293597,
+      23.16548465
+    ],
+    "center_local_m": [
+      -14.404,
+      496.557
+    ],
+    "center_UTM49N_m": [
+      740884.596,
+      2563785.557
+    ],
+    "footprint_area_m2": 930.79,
+    "footprint_principal_axis_grid_deg": 88.98
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -41.57,
+          505.63
+        ],
+        [
+          -28.18,
+          505.87
+        ],
+        [
+          -28.2,
+          507.47
+        ],
+        [
+          -18.93,
+          507.64
+        ],
+        [
+          -18.91,
+          506.03
+        ],
+        [
+          2.86,
+          506.41
+        ],
+        [
+          3.0,
+          498.64
+        ],
+        [
+          14.38,
+          498.84
+        ],
+        [
+          14.56,
+          488.85
+        ],
+        [
+          10.57,
+          488.78
+        ],
+        [
+          10.59,
+          487.43
+        ],
+        [
+          -34.37,
+          486.63
+        ],
+        [
+          -34.53,
+          495.03
+        ],
+        [
+          -41.39,
+          494.91
+        ],
+        [
+          -41.57,
+          505.63
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 6,
+  "height_input_m": 19.8,
+  "height_basis": "类型估算",
+  "roof": "程序化屋面，局部有设备体或坡屋盖，实景待核",
+  "window_arrangement": "依据边长与估计层数排列，非逐窗调查",
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 110,
+    "triangles": 546,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -41.966,
+        485.402,
+        9.857
+      ],
+      [
+        14.957,
+        508.037,
+        33.206
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#f8ecd8",
+      "#587a81",
+      "#efdcc3",
+      "#b0a692",
+      "#e2d4c1",
+      "#b8ab94"
+    ],
+    "base_z_m": 11.58,
+    "modeled_top_from_datum_m": 21.63,
+    "minimum_vertex_offset_to_terrain_m": -1.519,
+    "top_minus_GIS_height_m": 1.83,
+    "bbox_extension_W_S_E_N_m": [
+      0.396,
+      1.228,
+      0.397,
+      0.397
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "188244770",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 6.53,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "884012024",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 7.27,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "884012025",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 7.96,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "188244786",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 8.22,
+      "bridge": false
+    },
+    {
+      "name": "华农燕山路",
+      "osm_id": "188244789",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 9.39,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "188244788",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 12.36,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 8,
+    "林地乔木": 1,
+    "紫荆类": 1
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm:way:613936875",
+      "url": "https://www.openstreetmap.org/way/613936875",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验，层数与高度均按用途或面积估计",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

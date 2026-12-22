@@ -1,0 +1,266 @@
+{
+  "sid": "osm:way:205489317",
+  "key": "205489317",
+  "name": "红满堂",
+  "kind": "校园地标",
+  "aliases": "28号楼",
+  "unit": null,
+  "name_basis": "校方与地图对照",
+  "grade": "B",
+  "grade_basis": "有地图轮廓并经多项实景参考比对，尺寸仍有估计",
+  "location": {
+    "zone": "主区",
+    "center_WGS84_lon_lat": [
+      113.3463569,
+      23.15894461
+    ],
+    "center_local_m": [
+      -676.531,
+      -238.737
+    ],
+    "center_UTM49N_m": [
+      740222.469,
+      2563050.263
+    ],
+    "footprint_area_m2": 812.1,
+    "footprint_principal_axis_grid_deg": 99.9
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -690.06,
+          -229.74
+        ],
+        [
+          -686.39,
+          -225.87
+        ],
+        [
+          -681.66,
+          -223.39
+        ],
+        [
+          -676.37,
+          -222.56
+        ],
+        [
+          -671.1,
+          -223.48
+        ],
+        [
+          -666.42,
+          -226.06
+        ],
+        [
+          -662.83,
+          -230.0
+        ],
+        [
+          -660.72,
+          -234.89
+        ],
+        [
+          -660.33,
+          -240.19
+        ],
+        [
+          -661.68,
+          -245.33
+        ],
+        [
+          -664.64,
+          -249.78
+        ],
+        [
+          -668.9,
+          -253.03
+        ],
+        [
+          -673.99,
+          -254.72
+        ],
+        [
+          -679.35,
+          -254.67
+        ],
+        [
+          -684.41,
+          -252.89
+        ],
+        [
+          -688.61,
+          -249.58
+        ],
+        [
+          -691.5,
+          -245.1
+        ],
+        [
+          -692.76,
+          -239.91
+        ],
+        [
+          -692.26,
+          -234.6
+        ],
+        [
+          -690.06,
+          -229.74
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": "圆形，无单一主轴",
+  "entrance_direction": "模型北侧，朝向待核",
+  "documented_storeys": 2,
+  "storeys_reference": "hall",
+  "modeled_storeys": 1,
+  "height_input_m": 14,
+  "height_basis": "资料层数与形态估算",
+  "roof": "复建浅穹顶、矮顶冠、周边 20 段连续拱壳。",
+  "window_arrangement": "环形高窗，按拱壳分段。下层弧窗有竖向分格，真实格数待核。",
+  "verified_window_count": null,
+  "main_colors": "灰白、青灰",
+  "facade_material": "浅色壳面、玻璃、白色框料",
+  "description_from_scene": "1958 年建成，2009 年在原址按原貌重建。薄壳屋盖由浅穹顶和一圈连续的小拱壳组成。",
+  "mesh": {
+    "group": 55,
+    "triangles": 25114,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -692.76,
+        -254.74,
+        10.116
+      ],
+      [
+        -660.33,
+        -222.19,
+        25.313
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#e4e5da",
+      "#d1d2cc",
+      "#f2f2e9",
+      "#ccd0cc",
+      "#babeb7",
+      "#b4c0bd"
+    ],
+    "base_z_m": 11.26,
+    "modeled_top_from_datum_m": 14.05,
+    "minimum_vertex_offset_to_terrain_m": -0.947,
+    "top_minus_GIS_height_m": 0.05,
+    "bbox_extension_W_S_E_N_m": [
+      0.0,
+      0.02,
+      0.0,
+      0.37
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "859118679",
+      "class_OSM": "steps",
+      "width_m": 2.8,
+      "centerline_distance_m": 0.41,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "859118673",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 2.22,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "859118674",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 5.76,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "693296581",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 12.98,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "859118672",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 12.98,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "859118677",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 15.24,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {},
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [
+    {
+      "id": "photo-hall",
+      "url": "https://commons.wikimedia.org/wiki/File:华南农业大学_红满堂(复建)_-_panoramio.jpg",
+      "date": "2009-09-24",
+      "view": "复建期俯视，灰白浅壳顶有放射接缝，顶冠有拱洞，分格高窗下有连续拱壳，外缘下接扇形窗。",
+      "file": "references/hongmantang/hall.jpg",
+      "camera_tag_lon_lat": [
+        113.348066,
+        23.158526
+      ],
+      "projection_solved": true
+    }
+  ],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "map19",
+      "url": "https://www.scau.edu.cn/_upload/article/files/91/7b/44ce55df4b02a79ed9c344cb8705/2fbcfa2e-c34a-4dd2-a780-c524d80e6128.pdf",
+      "status": "已读取 PDF 正文和页面图像"
+    },
+    {
+      "source_id": "vi-shell",
+      "url": "https://www.scau.edu.cn/_upload/article/files/80/d6/cf7f2fd04977a519a060ea0c0b3b/9723c6b7-bb7f-4720-84a4-e5991fe0b410.pdf#page=66",
+      "status": "已读取 PDF 正文和页面图像"
+    },
+    {
+      "source_id": "hall",
+      "url": "https://scau.edu.cn/2025/0220/c18772a399730/page.htm",
+      "status": "已读校方正文并目视核对配图"
+    },
+    {
+      "source_id": "photo-hall",
+      "url": "https://commons.wikimedia.org/wiki/File:华南农业大学_红满堂(复建)_-_panoramio.jpg",
+      "status": "目视核对照片和文件说明"
+    },
+    {
+      "source_id": "osm:way:205489317",
+      "url": "https://www.openstreetmap.org/way/205489317",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "地上地下合计两层，模型只表现地面主体。拱数、侧门、披檐、顶部小拱和接缝数量待核",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

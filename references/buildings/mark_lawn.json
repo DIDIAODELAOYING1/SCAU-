@@ -1,0 +1,82 @@
+{
+  "sid": "mark:lawn",
+  "key": "lawn",
+  "name": "稻香草海",
+  "kind": "草坪",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "场景标记",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": null,
+    "center_WGS84_lon_lat": [
+      113.34819871,
+      23.15732585
+    ],
+    "center_local_m": [
+      -485.0,
+      -415.0
+    ],
+    "center_UTM49N_m": [
+      740414.0,
+      2562874.0
+    ]
+  },
+  "footprint_local_m": null,
+  "geography_source": "上游标记与本版索引",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": null,
+  "height_input_m": null,
+  "height_basis": null,
+  "roof": null,
+  "window_arrangement": null,
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": "行政楼南面的草地。以紫荆和黄花风铃木点缀周边步道。",
+  "mesh": null,
+  "review": null,
+  "roads": [
+    {
+      "name": "鄱阳路",
+      "osm_id": "614119182",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 1.0,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "693383713",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 14.44,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "黄花风铃木类": 2,
+    "常绿乔木": 1
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": false
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "rice",
+      "url": "https://scau.edu.cn/2025/0225/c18780a399832/page.htm",
+      "status": "已读校方正文并目视核对配图"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

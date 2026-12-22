@@ -1,0 +1,74 @@
+{
+  "sid": "mark:canopy",
+  "key": "canopy",
+  "name": "树木园林荫径",
+  "kind": "园林",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "场景标记",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": null,
+    "center_WGS84_lon_lat": [
+      113.3549517,
+      23.15713473
+    ],
+    "center_local_m": [
+      207.0,
+      -425.0
+    ],
+    "center_UTM49N_m": [
+      741106.0,
+      2562864.0
+    ]
+  },
+  "footprint_local_m": null,
+  "geography_source": "上游标记与本版索引",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": null,
+  "height_input_m": null,
+  "height_basis": null,
+  "roof": null,
+  "window_arrangement": null,
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": "树木园中有竹柏夹道、树冠交错的林荫路。这里沿公开地图中的园路示意植被层次。",
+  "mesh": null,
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "854849162",
+      "class_OSM": "path",
+      "width_m": 2.3,
+      "centerline_distance_m": 7.93,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "树木园行列树": 12,
+    "林地乔木": 3
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": false
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "mark:canopy",
+      "url": "https://www.openstreetmap.org/way/854849162",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

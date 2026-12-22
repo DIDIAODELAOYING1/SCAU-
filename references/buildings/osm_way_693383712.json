@@ -1,0 +1,226 @@
+{
+  "sid": "osm:way:693383712",
+  "key": "693383712",
+  "name": "稻香草海南亭 · 华瑞亭推定",
+  "kind": "校园地标",
+  "aliases": "华瑞亭",
+  "unit": null,
+  "name_basis": "校方描述与地图位置推定",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "主区",
+    "center_WGS84_lon_lat": [
+      113.34802864,
+      23.15716475
+    ],
+    "center_local_m": [
+      -502.132,
+      -433.126
+    ],
+    "center_UTM49N_m": [
+      740396.868,
+      2562855.874
+    ],
+    "footprint_area_m2": 30.58,
+    "footprint_principal_axis_grid_deg": 64.71
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -498.98,
+          -433.26
+        ],
+        [
+          -499.18,
+          -434.25
+        ],
+        [
+          -499.7,
+          -435.12
+        ],
+        [
+          -500.49,
+          -435.81
+        ],
+        [
+          -501.49,
+          -436.2
+        ],
+        [
+          -502.55,
+          -436.24
+        ],
+        [
+          -503.57,
+          -435.92
+        ],
+        [
+          -504.42,
+          -435.3
+        ],
+        [
+          -505.01,
+          -434.41
+        ],
+        [
+          -505.28,
+          -433.38
+        ],
+        [
+          -505.19,
+          -432.33
+        ],
+        [
+          -504.75,
+          -431.37
+        ],
+        [
+          -504.05,
+          -430.63
+        ],
+        [
+          -503.15,
+          -430.16
+        ],
+        [
+          -502.14,
+          -429.99
+        ],
+        [
+          -501.14,
+          -430.15
+        ],
+        [
+          -500.24,
+          -430.61
+        ],
+        [
+          -499.53,
+          -431.34
+        ],
+        [
+          -499.1,
+          -432.25
+        ],
+        [
+          -498.98,
+          -433.26
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": "模型入口朝北",
+  "entrance_direction": "北侧台阶",
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 1,
+  "height_input_m": 5.0,
+  "height_basis": "亭体估算",
+  "roof": "八边形双层起翘檐，设小鼓座和翘角。",
+  "window_arrangement": "上层格栅，下层开敞。",
+  "verified_window_count": null,
+  "main_colors": "绿瓦、赭石、浅灰",
+  "facade_material": "木色框架、石柱、瓦",
+  "description_from_scene": null,
+  "mesh": {
+    "group": 154,
+    "triangles": 8152,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -505.321,
+        -436.306,
+        10.474
+      ],
+      [
+        -498.939,
+        -429.266,
+        16.767
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#93513d",
+      "#e6d6b8",
+      "#e5bb65",
+      "#41805a",
+      "#255942",
+      "#b66e56"
+    ],
+    "base_z_m": 11.42,
+    "modeled_top_from_datum_m": 5.35,
+    "minimum_vertex_offset_to_terrain_m": -0.743,
+    "top_minus_GIS_height_m": 0.35,
+    "bbox_extension_W_S_E_N_m": [
+      0.041,
+      0.066,
+      0.041,
+      0.724
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "693383713",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 4.54,
+      "bridge": false
+    },
+    {
+      "name": "鄱阳路",
+      "osm_id": "614119182",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 16.41,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "1492124751",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 33.95,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "939233111",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 33.98,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "紫荆类": 4,
+    "常绿乔木": 1,
+    "林地乔木": 3
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "rice",
+      "url": "https://scau.edu.cn/2025/0225/c18780a399832/page.htm",
+      "status": "已读校方正文并目视核对配图"
+    },
+    {
+      "source_id": "osm:way:693383712",
+      "url": "https://www.openstreetmap.org/way/693383712",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "地图仅标避雨设施，照片与相对方位支持华瑞亭推定，挂牌和入口方位须复核",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

@@ -1,0 +1,30 @@
+{
+  "file": "Digital-SCAU.mp4",
+  "bytes": 283809462,
+  "duration_s": 54.0,
+  "video": "H.264",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "frames": 1620,
+  "repeated_frames": 0,
+  "mean_luma_range": [
+    65.21891276041667,
+    189.28982204861111
+  ],
+  "frame_difference_min_median_max": [
+    0.22721354166666666,
+    14.234971788194445,
+    34.23084852430556
+  ],
+  "audio": "AAC stereo 48000 Hz",
+  "audio_duration_s": 54.0,
+  "audio_rms": 0.11926990002393723,
+  "sha256": "09b3034db3c21b14c9f0260420b765376000963b7b0fdb916c7108256a039d3f",
+  "trajectory_sha256": "f54f39f4b06d9e2e0e112485aa0d790081ac539730b0e5edc1797352ef5f6d26",
+  "samples_on_fast_moves": 3,
+  "device": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5060 Laptop GPU (0x00002D59) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "browser": "159.0.4402.72"
+}

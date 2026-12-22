@@ -6,4 +6,6 @@ pillow==13.0.0
 networkx==3.7
 mapbox_earcut==2.1.0
 playwright==1.65.3
-rasterio==1.5.2
+psutil==7.2.2
+trimesh==5.2.2
+# Only the optional upstream imagery audit (geo_check.py) needs rasterio.

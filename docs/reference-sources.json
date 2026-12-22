@@ -1,0 +1,1902 @@
+{
+  "campus": "华南农业大学广州五山校区",
+  "date": "2026-12-20",
+  "description": "keys 对应模型键，空数组为区域性记录或没有用于定位。published 是发布日，captureDate 是拍摄日，timestamp 仅适用于已播放影片。null 表示未知或不适用。网址本身不代表已访问，请按 status 核验。",
+  "categories": {
+    "aerial": "航拍与全景",
+    "campus-map": "校园地图与测绘",
+    "administration-building": "行政楼与稻香草海",
+    "main-gate": "南门牌坊",
+    "building-5": "五号楼与校史馆",
+    "hongmantang": "红满堂",
+    "library": "图书馆",
+    "teaching-buildings": "教学楼与院楼",
+    "dormitories": "宿舍与公寓",
+    "stadiums": "运动场馆",
+    "bridges": "桥梁",
+    "lakes": "湖泊与湿地",
+    "roads": "道路与交通",
+    "vegetation": "植被",
+    "farmland": "农业试验田",
+    "night-scenes": "夜景",
+    "clock-tower": "泰山钟楼",
+    "dingying-hall": "丁颖礼堂",
+    "bronze-bull": "力耕不息铜牛",
+    "dining-halls": "食堂"
+  },
+  "sources": [
+    {
+      "id": "map",
+      "title": "校园地图入口",
+      "url": "https://www.scau.edu.cn/17991/list.htm",
+      "categories": [
+        "campus-map"
+      ],
+      "keys": [],
+      "note": "官网嵌入下项手绘图。官网的五号楼展馆导航也可进入720云。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "已读网页正文",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "map19",
+      "title": "华南农业大学手绘地图 · 110周年",
+      "url": "https://www.scau.edu.cn/_upload/article/files/91/7b/44ce55df4b02a79ed9c344cb8705/2fbcfa2e-c34a-4dd2-a780-c524d80e6128.pdf",
+      "categories": [
+        "campus-map",
+        "roads",
+        "dormitories",
+        "teaching-buildings",
+        "bridges",
+        "clock-tower",
+        "dingying-hall",
+        "dining-halls"
+      ],
+      "keys": [
+        "614119172",
+        "205489317",
+        "614119155",
+        "614119184",
+        "southgate",
+        "zijing",
+        "clock",
+        "205485830",
+        "205495146",
+        "957193796",
+        "317102401",
+        "317102400",
+        "205495147",
+        "613936879",
+        "205491391"
+      ],
+      "note": "图上有1909–2019校庆标记，教四与东区实验楼之间标钟楼，教六在牌坊内，红满堂在洪泽湖北侧。只用邻接关系。图中未反映现有综合体育馆。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "已读取 PDF 正文和页面图像",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "vi-shell",
+      "title": "视觉形象识别系统 A5-07-01 · 红满堂",
+      "url": "https://www.scau.edu.cn/_upload/article/files/80/d6/cf7f2fd04977a519a060ea0c0b3b/9723c6b7-bb7f-4720-84a4-e5991fe0b410.pdf#page=66",
+      "categories": [
+        "hongmantang"
+      ],
+      "keys": [
+        "205489317"
+      ],
+      "note": "浅穹顶、窄水平窗带、拱列和台基。线描主体跨标16.7a，两侧各2a。 图形比例单位a不能等同于米。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "已读取 PDF 正文和页面图像",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "vi-gate",
+      "title": "视觉形象识别系统 A5-07-01 · 牌坊门",
+      "url": "https://www.scau.edu.cn/_upload/article/files/80/d6/cf7f2fd04977a519a060ea0c0b3b/9723c6b7-bb7f-4720-84a4-e5991fe0b410.pdf#page=67",
+      "categories": [
+        "main-gate"
+      ],
+      "keys": [
+        "southgate"
+      ],
+      "note": "2009年10月竣工。文中称跨度约20米，未指明测量端点。立面有五开间，侧跨逐级降低。 图形比例单位a不能等同于米。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "已读取 PDF 正文和页面图像",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "vi-history",
+      "title": "视觉形象识别系统 A5-07-01 · 5号楼",
+      "url": "https://www.scau.edu.cn/_upload/article/files/80/d6/cf7f2fd04977a519a060ea0c0b3b/9723c6b7-bb7f-4720-84a4-e5991fe0b410.pdf#page=68",
+      "categories": [
+        "building-5"
+      ],
+      "keys": [
+        "614119155"
+      ],
+      "note": "门廊独立小屋顶、主屋脊吻饰、台阶。正门题额为华南农学院。 图形比例单位a不能等同于米。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "已读取 PDF 正文和页面图像",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "vi-office",
+      "title": "视觉形象识别系统 A5-07-01 · 行政楼",
+      "url": "https://www.scau.edu.cn/_upload/article/files/80/d6/cf7f2fd04977a519a060ea0c0b3b/9723c6b7-bb7f-4720-84a4-e5991fe0b410.pdf#page=69",
+      "categories": [
+        "administration-building"
+      ],
+      "keys": [
+        "614119172"
+      ],
+      "note": "红砖绿瓦，位于鄱阳湖北侧，中央高，两翼逐级降低。 图形比例单位a不能等同于米。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "已读取 PDF 正文和页面图像",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "vi-clock",
+      "title": "视觉形象识别系统 A5-07-01 · 钟楼",
+      "url": "https://www.scau.edu.cn/_upload/article/files/80/d6/cf7f2fd04977a519a060ea0c0b3b/9723c6b7-bb7f-4720-84a4-e5991fe0b410.pdf#page=70",
+      "categories": [
+        "clock-tower",
+        "teaching-buildings"
+      ],
+      "keys": [
+        "clock",
+        "205495146"
+      ],
+      "note": "泰山区教四旁有异木棉。圆形钟面、细塔尖、折面渐收的塔身。示意图高宽比为26.4a比4.3a。 图形比例单位a不能等同于米。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "已读取 PDF 正文和页面图像",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "vi-bull",
+      "title": "视觉形象识别系统 A5-07-01 · 铜牛像",
+      "url": "https://www.scau.edu.cn/_upload/article/files/80/d6/cf7f2fd04977a519a060ea0c0b3b/9723c6b7-bb7f-4720-84a4-e5991fe0b410.pdf#page=71",
+      "categories": [
+        "bronze-bull",
+        "lakes"
+      ],
+      "keys": [
+        "bull"
+      ],
+      "note": "低头前倾，肩背有轭，底座扁平。说明写北门，和校巴通告及湖畔照片的位置线索不一致。 图形比例单位a不能等同于米。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "已读取 PDF 正文和页面图像",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "rice",
+      "title": "稻香草海",
+      "url": "https://scau.edu.cn/2025/0225/c18780a399832/page.htm",
+      "categories": [
+        "administration-building",
+        "vegetation",
+        "aerial"
+      ],
+      "keys": [
+        "614119172",
+        "lawn",
+        "bauhinia",
+        "693383712"
+      ],
+      "note": "草海约1.3万平方米，楼前有华瑞亭，2014年在行政楼南侧栽植42株黄花风铃木。照片中黄花列植在主轴两旁，外侧多粉花，角亭有石色浮雕。亭为多边形，出檐上翘。",
+      "published": "2025-02-18",
+      "captureDate": null,
+      "timestamp": null,
+      "status": "已读校方正文并目视核对配图",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "paper09",
+      "title": "校报 · 百年校庆工程",
+      "url": "https://hnxb.scau.edu.cn/index.aspx?conid=3015",
+      "categories": [
+        "administration-building",
+        "vegetation"
+      ],
+      "keys": [
+        "614119172"
+      ],
+      "note": "办公大楼于2009年9月建成，共11层、约2.2万平方米。层数未区分地下、设备或裙房。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "已读搜索索引中的正文摘录",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "gate-led",
+      "title": "电子工程学院 · 焊？撼？！来看工科式比“芯”SCAU",
+      "url": "https://dzxy.scau.edu.cn/_t432/2023/0421/c7000a343513/page.psp",
+      "categories": [
+        "main-gate",
+        "roads"
+      ],
+      "keys": [
+        "southgate"
+      ],
+      "note": "确认牌坊、校内道路与行政楼前湿地的相对方位。学生LED作品不作建筑测量依据。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "已读搜索索引中的正文摘录",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "gate-history",
+      "title": "华农，112岁生日快乐！",
+      "url": "https://www.thepaper.cn/newsDetail_forward_15325348",
+      "categories": [
+        "main-gate"
+      ],
+      "keys": [
+        "southgate"
+      ],
+      "note": "百年校庆新建，五开间，钢筋混凝土骨架及仿古石饰面。与老国立中山大学石牌坊分开。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "已读搜索索引中的正文摘录",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "five",
+      "title": "5号楼及展馆",
+      "url": "https://scau.edu.cn/2025/0220/c18774a399783/page.htm",
+      "categories": [
+        "building-5"
+      ],
+      "keys": [
+        "614119155"
+      ],
+      "note": "1934年建成。三层，面西，红砖绿瓦，瓦当刻有中大字样。照片可见门廊朱柱、棕榈、双段楼梯。",
+      "published": "2025-02-20",
+      "captureDate": null,
+      "timestamp": null,
+      "status": "已读校方正文并目视核对配图",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "five-vr",
+      "title": "5号楼校史文化展馆全面上线",
+      "url": "https://scau.edu.cn/2026/0609/c18014a436897/page.htm",
+      "categories": [
+        "building-5"
+      ],
+      "keys": [
+        "614119155"
+      ],
+      "note": "新闻图示四个展区。文中提及檐下彩绘和栏杆浮雕。",
+      "published": "2026-06-09",
+      "captureDate": null,
+      "timestamp": null,
+      "status": "已读校方正文并目视核对配图",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "vr-legacy",
+      "title": "五号楼展馆 · 上线新闻原链接",
+      "url": "https://www.720yun.com/vr/fe9je5ufuu5",
+      "categories": [
+        "building-5"
+      ],
+      "keys": [],
+      "note": "旧入口显示404。改从校园地图页的官方导航进入。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "实开返回404",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "vr-current",
+      "title": "华南农业大学历史文化艺术展馆",
+      "url": "https://www.720yun.com/vr/1d5jepwOOv9",
+      "categories": [
+        "building-5"
+      ],
+      "keys": [
+        "614119155"
+      ],
+      "note": "官网导航链接可进入，起始全景显示绿瓦建筑局部、铺地、绿树。没有提取全景图或测量。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "已查看开场球形画面",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "hall",
+      "title": "红满堂",
+      "url": "https://scau.edu.cn/2025/0220/c18772a399730/page.htm",
+      "categories": [
+        "hongmantang",
+        "aerial"
+      ],
+      "keys": [
+        "205489317"
+      ],
+      "note": "1958年旧馆的700平方米为无柱大厅面积。1999年拆除，2009年原址复建，现馆地上地下合计两层、总建筑面积1049平方米。历史黑白照片与复建后的航拍分开使用。",
+      "published": "2025-02-20",
+      "captureDate": null,
+      "timestamp": null,
+      "status": "已读校方正文并目视核对配图",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "lake",
+      "title": "洪泽湖",
+      "url": "https://scau.edu.cn/2025/0225/c18780a399826/page.htm",
+      "categories": [
+        "lakes",
+        "bronze-bull",
+        "vegetation"
+      ],
+      "keys": [
+        "hongze",
+        "bull"
+      ],
+      "note": "天然湖约1.7万平方米，西侧有惠泽亭，北侧有20株柚木。校方照片显示铜牛、题字石、湖岸及浮叶植物。",
+      "published": "2025-02-25",
+      "captureDate": null,
+      "timestamp": null,
+      "status": "已读校方正文并目视核对配图",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "wetland",
+      "title": "鄱阳湖",
+      "url": "https://scau.edu.cn/2025/0225/c18780a399833/page.htm",
+      "categories": [
+        "lakes",
+        "vegetation",
+        "administration-building"
+      ],
+      "keys": [
+        "poyang"
+      ],
+      "note": "2009年9月改造形成，约6万平方米。北岸有儒园。旧运动场资料不代表现状。",
+      "published": "2025-02-17",
+      "captureDate": null,
+      "timestamp": null,
+      "status": "已读搜索索引中的正文摘录",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "bus",
+      "title": "华农“紫荆小巴”上线！就让风吹来快乐",
+      "url": "https://m.thepaper.cn/newsDetail_forward_25650057",
+      "categories": [
+        "roads",
+        "bronze-bull"
+      ],
+      "keys": [
+        "bull"
+      ],
+      "note": "学校发布的试运行介绍将粤汉路与鄱阳路口称作铜牛东侧路口。仅作位置参考，不推定今日班次。",
+      "published": "2023-12-12",
+      "captureDate": null,
+      "timestamp": null,
+      "status": "已读网页正文",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "wx",
+      "title": "华农紫荆小巴 · 微信原文",
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5OTE2MzUwNA%3D%3D&idx=1&mid=2652749548&sn=a12c0937848da8da24683dd97ac4dd49",
+      "categories": [
+        "roads",
+        "bronze-bull"
+      ],
+      "keys": [],
+      "note": "从校方澎湃号原文入口取得链接，本次据公开转载正文查证。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "微信页面未能直接读取",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "lib-pdf",
+      "title": "图书馆资源和服务认知 · 第6页",
+      "url": "https://lib.scau.edu.cn/_upload/article/files/dc/af/132752ab4c32ae0f3d8ea983be9e/7fab7d2f-5e6a-4d20-be00-9784852adc08.pdf#page=6",
+      "categories": [
+        "library",
+        "teaching-buildings"
+      ],
+      "keys": [
+        "614119184",
+        "205495146",
+        "957193796"
+      ],
+      "note": "主馆中央白色透空网格、砖红竖柱和白挑檐。教五A栋有倾斜柱。教四有浅蓝墙及橙黄遮阳板。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "已读取 PDF 正文和页面图像",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "lib-intro",
+      "title": "图书馆 · 本馆简介",
+      "url": "https://lib.scau.edu.cn/2020/0529/c11449a247000/page.htm",
+      "categories": [
+        "library"
+      ],
+      "keys": [
+        "614119184"
+      ],
+      "note": "馆舍合计3.37万平方米，不能直接用于主馆体量换算。",
+      "published": "2024-05-10",
+      "captureDate": null,
+      "timestamp": null,
+      "status": "已读搜索索引中的正文摘录",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "study",
+      "title": "新生指南Ⅴ · 学在华农",
+      "url": "https://www.sohu.com/a/331521663_750868",
+      "categories": [
+        "teaching-buildings",
+        "clock-tower",
+        "dingying-hall",
+        "library",
+        "roads"
+      ],
+      "keys": [
+        "614119192",
+        "362332924",
+        "205503549",
+        "205495146",
+        "957193796",
+        "205485830",
+        "clock"
+      ],
+      "note": "教一门前有丁颖铜像。教三门口邻校巴站。教四连接东区实验楼并有三个圆形教室。教五A至D座，教六含丁颖礼堂。",
+      "published": "2019-08-05",
+      "captureDate": null,
+      "timestamp": null,
+      "status": "已读搜索索引中的正文摘录",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "study2",
+      "title": "华南农业大学澎湃号 · 学遍华农",
+      "url": "https://www.thepaper.cn/newsDetail_forward_9841528",
+      "categories": [
+        "teaching-buildings",
+        "aerial"
+      ],
+      "keys": [
+        "614119192",
+        "362332924",
+        "205503549",
+        "205495146",
+        "957193796",
+        "205485830"
+      ],
+      "note": "核对教学楼功能与院楼关系。教一有六层教室。文章有航拍图说明，未据其测绘。",
+      "published": "2020-11-03",
+      "captureDate": null,
+      "timestamp": null,
+      "status": "已读搜索索引中的正文摘录",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "ding",
+      "title": "丁颖礼堂使用管理办法",
+      "url": "https://xzbgs.scau.edu.cn/2017/1013/c25a64805/page.htm",
+      "categories": [
+        "dingying-hall",
+        "teaching-buildings"
+      ],
+      "keys": [
+        "205485830"
+      ],
+      "note": "观众席分布三层，总数1429座。不能把席位层数等同教六层数。",
+      "published": "2017-10-13",
+      "captureDate": null,
+      "timestamp": null,
+      "status": "已读搜索索引中的正文摘录",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "ding-location",
+      "title": "第25期广东中衡山论坛 · 分会场安排",
+      "url": "https://scau.edu.cn/2026/0410/c1332a431701/page.htm",
+      "categories": [
+        "dingying-hall",
+        "teaching-buildings"
+      ],
+      "keys": [
+        "205485830"
+      ],
+      "note": "分会场列明第六教学楼201、202、203与丁颖礼堂二楼同址。",
+      "published": "2026-04-10",
+      "captureDate": null,
+      "timestamp": null,
+      "status": "已读搜索索引中的正文摘录",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "bridge",
+      "title": "老百晓集桥 · 紫荆桥",
+      "url": "https://www.china-qiao.com/ql20/gzql/gzql067.htm",
+      "categories": [
+        "roads",
+        "bridges"
+      ],
+      "keys": [
+        "zijing",
+        "s4"
+      ],
+      "note": "2005年通车，跨华南快速干线。民间资料称长167米宽19米，四车道含两条自行车道。桥体与引坡分界待查。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "已读搜索索引中的正文摘录",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "flower",
+      "title": "华农校报 · 紫荆花开迎宾客",
+      "url": "https://hnxb.scau.edu.cn/phone/content.aspx?id=5148",
+      "categories": [
+        "vegetation",
+        "bridges",
+        "lakes"
+      ],
+      "keys": [
+        "zijing",
+        "hongze"
+      ],
+      "note": "紫荆桥、洪泽湖林荫道和竹铭草海赏花线索。未据历史树数分配今日每棵树。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "已读搜索索引中的正文摘录",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "spring",
+      "title": "华农校报 · 五湖四海一片林",
+      "url": "https://hnxb.scau.edu.cn/phone/content.aspx?id=4775",
+      "categories": [
+        "vegetation",
+        "bridges"
+      ],
+      "keys": [
+        "zijing"
+      ],
+      "note": "红花紫荆偏常绿，宫粉羊蹄甲冬季落叶、春季开花。仅作季节依据。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "已读搜索索引中的正文摘录",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "field",
+      "title": "农学院实践教学基地开展本科生实践教学情况介绍",
+      "url": "https://nxy.scau.edu.cn/2016/1209/c14476a299832/page.htm",
+      "categories": [
+        "farmland"
+      ],
+      "keys": [
+        "qilinfield"
+      ],
+      "note": "启林北校本部基地曾有晒谷场、玻璃温室及网室。2016年教学专用耕地面积12.92亩，不等同现状试验田总面积。",
+      "published": "2016-12-09",
+      "captureDate": null,
+      "timestamp": null,
+      "status": "已读搜索索引中的正文摘录",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "arena",
+      "title": "综合体育馆主体结构封顶",
+      "url": "https://scau.edu.cn/2023/0522/c1534a347149/page.htm",
+      "categories": [
+        "stadiums",
+        "main-gate"
+      ],
+      "keys": [
+        "1492101744",
+        "southgate"
+      ],
+      "note": "牌坊门东侧、经济管理学院对面，含比赛馆、训练馆和游泳馆。",
+      "published": "2023-05-22",
+      "captureDate": null,
+      "timestamp": null,
+      "status": "已读搜索索引中的正文摘录",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "arena-design",
+      "title": "华工设计院 · 华南农业大学综合体育馆",
+      "url": "https://www.archiposition.com/items/9628ce9147",
+      "categories": [
+        "stadiums"
+      ],
+      "keys": [
+        "1492101744"
+      ],
+      "note": "设计资料记载建筑三层、高23.7米，总建筑面积52450平方米。总高不等于每一分馆的檐高。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "已读网页正文",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "dorm",
+      "title": "华南农业大学 · 新生报到",
+      "url": "https://www.scau.edu.cn/2026/0831/c18764a442695/page.htm",
+      "categories": [
+        "dormitories",
+        "dining-halls"
+      ],
+      "keys": [],
+      "note": "泰山本科生宿舍、燕山学生公寓，暑假实施宿舍修缮及食堂改造。没有据新闻推算单栋门窗。",
+      "published": "2026-08-31",
+      "captureDate": null,
+      "timestamp": null,
+      "status": "已读搜索索引中的正文摘录",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "dorm24",
+      "title": "开学准备工作",
+      "url": "https://www.scau.edu.cn/2024/0827/c17646a382867/page.htm",
+      "categories": [
+        "dormitories",
+        "teaching-buildings",
+        "dining-halls"
+      ],
+      "keys": [
+        "613936879",
+        "205503549"
+      ],
+      "note": "涉及莘园、教三、华山宿舍。旧照与后期装修需分期。",
+      "published": "2024-08-27",
+      "captureDate": null,
+      "timestamp": null,
+      "status": "已读搜索索引中的正文摘录",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "night",
+      "title": "华农夜色图鉴",
+      "url": "https://news.sina.cn/gn/2021-01-04/detail-iiznctkf0130928.d.html",
+      "categories": [
+        "night-scenes",
+        "dining-halls"
+      ],
+      "keys": [],
+      "note": "校方夜间活动报道，涉及自习室与球场。无照度、色温或灯位测量。",
+      "published": "2021-01-04",
+      "captureDate": null,
+      "timestamp": null,
+      "status": "已读搜索索引中的正文摘录",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "upstream",
+      "title": "DIDIAODELAOYING1 / SCAU-",
+      "url": "https://github.com/DIDIAODELAOYING1/SCAU-",
+      "categories": [
+        "campus-map",
+        "aerial"
+      ],
+      "keys": [],
+      "note": "使用上游目录、输入库、地图图层、建模脚本和许可记录。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "核对仓库与本地源码",
+      "rights": "仓库根目录未见统一代码许可。开放地图及第三方库按各自条款，不据仓库可读性推定公开再发布权。"
+    },
+    {
+      "id": "parent",
+      "title": "原校园开放地理数据项目",
+      "url": "https://github.com/DIDIAODELAOYING1/-/tree/8ec058c3afdbfb774b7c57b12df088a483327ecf",
+      "categories": [
+        "campus-map"
+      ],
+      "keys": [],
+      "note": "从上游 guide.md 核对来源版本，未重新下载该历史分支。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游声明",
+      "rights": "按数据声明保留版权与许可。"
+    },
+    {
+      "id": "osm",
+      "title": "OpenStreetMap 校园边界关系 12384400",
+      "url": "https://www.openstreetmap.org/relation/12384400",
+      "categories": [
+        "campus-map",
+        "roads",
+        "bridges",
+        "lakes"
+      ],
+      "keys": [],
+      "note": "本次使用仓库归档版本。实时关系页未能复核。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "核对上游声明和归档",
+      "rights": "© OpenStreetMap contributors · ODbL 1.0"
+    },
+    {
+      "id": "osm-license",
+      "title": "OpenStreetMap · 署名和许可",
+      "url": "https://www.openstreetmap.org/copyright",
+      "categories": [
+        "campus-map"
+      ],
+      "keys": [],
+      "note": "开放地图数据及衍生数据库署名。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "已读网页正文",
+      "rights": "© OpenStreetMap contributors · ODbL 1.0"
+    },
+    {
+      "id": "overture",
+      "title": "Overture Maps · 署名和许可",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "categories": [
+        "campus-map"
+      ],
+      "keys": [],
+      "note": "上游记录建筑数据版本为2026-11-18.0。保留来源和独立贡献方。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "已读网页正文",
+      "rights": "© Overture Maps Foundation 及上游贡献方。建筑数据按上游数据声明。"
+    },
+    {
+      "id": "odbl",
+      "title": "Open Data Commons · ODbL 1.0",
+      "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "categories": [
+        "campus-map"
+      ],
+      "keys": [],
+      "note": "保留衍生地图数据库及可读许可链接。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "已读网页正文",
+      "rights": "Open Database License 1.0"
+    },
+    {
+      "id": "sentinel",
+      "title": "Copernicus · Sentinel-2",
+      "url": "https://dataspace.copernicus.eu/data-collections/copernicus-sentinel-missions/sentinel-2",
+      "categories": [
+        "campus-map",
+        "aerial",
+        "vegetation"
+      ],
+      "keys": [],
+      "note": "上游两期10米级影像只适合判断覆盖、大块水陆及植被变化，不宜提取屋顶、门窗、单棵树或道路精确宽度。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "已读网页正文",
+      "rights": "Contains modified Copernicus Sentinel data (2026)."
+    },
+    {
+      "id": "bili1",
+      "title": "航拍华南农业大学 · 第1季",
+      "url": "https://www.bilibili.com/video/BV1EV4y1h7qi/",
+      "categories": [
+        "aerial"
+      ],
+      "keys": [],
+      "note": "未播放、未提帧，不作为建模证据。",
+      "published": "2023-07-10",
+      "captureDate": null,
+      "timestamp": null,
+      "status": "搜索索引中核对标题和发布时间",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "bili2",
+      "title": "航拍华南农业大学 · 第2季",
+      "url": "https://www.bilibili.com/video/BV19u411j7q6/",
+      "categories": [
+        "aerial"
+      ],
+      "keys": [],
+      "note": "未播放、未提帧，不作为建模证据。",
+      "published": "2023-07-11",
+      "captureDate": null,
+      "timestamp": null,
+      "status": "搜索索引中核对标题和发布时间",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "dy1",
+      "title": "航拍大学第118期 · 华南农业大学",
+      "url": "https://www.douyin.com/video/7387206210061208841",
+      "categories": [
+        "aerial"
+      ],
+      "keys": [],
+      "note": "未播放、未提帧，不作为建模证据。",
+      "published": "2024-07-03",
+      "captureDate": null,
+      "timestamp": null,
+      "status": "搜索索引中核对标题和发布时间",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "dy2",
+      "title": "何以华农？华农形象宣传片",
+      "url": "https://www.douyin.com/video/7571358085562764579",
+      "categories": [
+        "aerial"
+      ],
+      "keys": [],
+      "note": "未播放、未提帧，不作为建模证据。",
+      "published": "2025-11-11",
+      "captureDate": null,
+      "timestamp": null,
+      "status": "搜索索引中核对标题和发布时间",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "dyt",
+      "title": "用户提供的建模教程短链",
+      "url": "https://v.douyin.com/5CEwS2Hx0EA/",
+      "categories": [
+        "aerial"
+      ],
+      "keys": [],
+      "note": "未播放、未提帧，不作为建模证据。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "短链未能读取",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "photo-admin",
+      "title": "党政办公大楼正门 - panoramio.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:党政办公大楼正门_-_panoramio.jpg",
+      "categories": [
+        "administration-building"
+      ],
+      "keys": [
+        "614119172"
+      ],
+      "note": "南偏西门廊近景，四根红砖方柱，浅色勒脚，三跨门厅，上层窄窗分为3、6、3组，绿色坡顶下有横长玻璃带。",
+      "published": null,
+      "captureDate": "2010-07-03",
+      "timestamp": null,
+      "status": "目视核对照片和文件说明",
+      "rights": "zengsx · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+      "local": "references/administration-building/admin.jpg"
+    },
+    {
+      "id": "photo-gate",
+      "title": "华南农业大学 新建南校门牌楼 - panoramio.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:华南农业大学_新建南校门牌楼_-_panoramio.jpg",
+      "categories": [
+        "main-gate"
+      ],
+      "keys": [
+        "southgate"
+      ],
+      "note": "正立面，五开间，双排柱，浅石色，金字，绿色瓦，柱顶花苞，柱脚卷云。",
+      "published": null,
+      "captureDate": "2009-10-30",
+      "timestamp": null,
+      "status": "目视核对照片和文件说明",
+      "rights": "zengsx · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+      "local": "references/main-gate/gate.jpg"
+    },
+    {
+      "id": "photo-hall",
+      "title": "华南农业大学 红满堂(复建) - panoramio.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:华南农业大学_红满堂(复建)_-_panoramio.jpg",
+      "categories": [
+        "hongmantang"
+      ],
+      "keys": [
+        "205489317"
+      ],
+      "note": "复建期俯视，灰白浅壳顶有放射接缝，顶冠有拱洞，分格高窗下有连续拱壳，外缘下接扇形窗。",
+      "published": null,
+      "captureDate": "2009-09-24",
+      "timestamp": null,
+      "status": "目视核对照片和文件说明",
+      "rights": "zengsx · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+      "local": "references/hongmantang/hall.jpg"
+    },
+    {
+      "id": "photo-five",
+      "title": "South China Agricultural University Building No. 5.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:South_China_Agricultural_University_Building_No._5.jpg",
+      "categories": [
+        "building-5"
+      ],
+      "keys": [
+        "614119155"
+      ],
+      "note": "西立面，双段大台阶，门廊六根朱红柱，五个开间，浅匾，翼部栏杆，棕榈。",
+      "published": null,
+      "captureDate": "2017-08-22",
+      "timestamp": null,
+      "status": "目视核对照片和文件说明",
+      "rights": "古海岸遗址 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+      "local": "references/building-5/five.jpg"
+    },
+    {
+      "id": "photo-lib",
+      "title": "华南农业大学 图书馆 - panoramio.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:华南农业大学_图书馆_-_panoramio.jpg",
+      "categories": [
+        "library"
+      ],
+      "keys": [
+        "614119184"
+      ],
+      "note": "主馆正面，中央白色挑檐和浅色透空方格，砖红柱，侧翼为绿色窗，白色外楼梯及宽入口石阶。",
+      "published": null,
+      "captureDate": "2009-09-23",
+      "timestamp": null,
+      "status": "目视核对照片和文件说明",
+      "rights": "zengsx · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+      "local": "references/library/lib.jpg"
+    },
+    {
+      "id": "photo-cow",
+      "title": "华南农业大学 力耕不息塑像 - panoramio.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:华南农业大学_力耕不息塑像_-_panoramio.jpg",
+      "categories": [
+        "lakes",
+        "bronze-bull"
+      ],
+      "keys": [
+        "bull"
+      ],
+      "note": "低头向前的牛、肩背负轭、深色石台和题字石，棕榈和行政楼在背景。",
+      "published": null,
+      "captureDate": "2012-08-23",
+      "timestamp": null,
+      "status": "目视核对照片和文件说明",
+      "rights": "zengsx · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+      "local": "references/lakes/cow.jpg"
+    },
+    {
+      "id": "photo-adminW",
+      "title": "党政办公大楼西侧 - panoramio.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:党政办公大楼西侧_-_panoramio.jpg",
+      "categories": [
+        "administration-building"
+      ],
+      "keys": [
+        "614119172"
+      ],
+      "note": "西侧角亭近景，浅石浮雕外凸，顶部金属栏杆、绿色攒尖顶。",
+      "published": null,
+      "captureDate": "2010-07-03",
+      "timestamp": null,
+      "status": "目视核对照片和文件说明",
+      "rights": "zengsx · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+      "local": "references/administration-building/adminW.jpg"
+    },
+    {
+      "id": "photo-wet",
+      "title": "从湿地公园远眺办公大楼 - panoramio.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:从湿地公园远眺办公大楼_-_panoramio.jpg",
+      "categories": [
+        "administration-building"
+      ],
+      "keys": [
+        "614119172"
+      ],
+      "note": "湿地一侧的行政楼远景，中央玻璃带，主体、两翼、双角亭及门廊共六个坡屋面。",
+      "published": null,
+      "captureDate": "2010-07-03",
+      "timestamp": null,
+      "status": "目视核对照片和文件说明",
+      "rights": "zengsx · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+      "local": "references/administration-building/wet.jpg"
+    },
+    {
+      "id": "osm-614119192",
+      "title": "第一教学大楼 · 底图轮廓",
+      "url": "https://www.openstreetmap.org/way/614119192",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "614119192"
+      ],
+      "note": "上游教学单位对照表与GIS键，未实时核查此对象。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "© OpenStreetMap contributors · ODbL 1.0"
+    },
+    {
+      "id": "faculty-614119192-0",
+      "title": "海洋学院",
+      "url": "https://hy.scau.edu.cn/",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "614119192"
+      ],
+      "note": "学院归属据上游教学单位对照表，未从该主页另作尺寸推算。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "osm-362332924",
+      "title": "第二教学大楼 · 底图轮廓",
+      "url": "https://www.openstreetmap.org/way/362332924",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "362332924"
+      ],
+      "note": "上游教学单位对照表与GIS键，未实时核查此对象。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "© OpenStreetMap contributors · ODbL 1.0"
+    },
+    {
+      "id": "faculty-362332924-0",
+      "title": "水利与土木工程学院",
+      "url": "https://wcce.scau.edu.cn/",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "362332924"
+      ],
+      "note": "学院归属据上游教学单位对照表，未从该主页另作尺寸推算。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "osm-205503549",
+      "title": "第三教学大楼 · 底图轮廓",
+      "url": "https://www.openstreetmap.org/way/205503549",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "205503549"
+      ],
+      "note": "上游教学单位对照表与GIS键，未实时核查此对象。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "© OpenStreetMap contributors · ODbL 1.0"
+    },
+    {
+      "id": "osm-205495146",
+      "title": "第四教学大楼 · 底图轮廓",
+      "url": "https://www.openstreetmap.org/way/205495146",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "205495146"
+      ],
+      "note": "上游教学单位对照表与GIS键，未实时核查此对象。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "© OpenStreetMap contributors · ODbL 1.0"
+    },
+    {
+      "id": "osm-957193796",
+      "title": "第五教学大楼 · 底图轮廓",
+      "url": "https://www.openstreetmap.org/way/957193796",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "957193796"
+      ],
+      "note": "上游教学单位对照表与GIS键，未实时核查此对象。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "© OpenStreetMap contributors · ODbL 1.0"
+    },
+    {
+      "id": "faculty-957193796-0",
+      "title": "外国语学院",
+      "url": "https://sfs.scau.edu.cn/",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "957193796"
+      ],
+      "note": "学院归属据上游教学单位对照表，未从该主页另作尺寸推算。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "osm-205485830",
+      "title": "第六教学大楼 · 底图轮廓",
+      "url": "https://www.openstreetmap.org/way/205485830",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "205485830"
+      ],
+      "note": "上游教学单位对照表与GIS键，未实时核查此对象。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "© OpenStreetMap contributors · ODbL 1.0"
+    },
+    {
+      "id": "faculty-205485830-0",
+      "title": "继续教育学院",
+      "url": "https://jxjy.scau.edu.cn/",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "205485830"
+      ],
+      "note": "学院归属据上游教学单位对照表，未从该主页另作尺寸推算。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "faculty-205485830-1",
+      "title": "国际教育学院",
+      "url": "https://cie.scau.edu.cn/",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "205485830"
+      ],
+      "note": "学院归属据上游教学单位对照表，未从该主页另作尺寸推算。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "faculty-205485830-2",
+      "title": "广州都柏林国际生命科学与技术学院",
+      "url": "https://gdic.scau.edu.cn/",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "205485830"
+      ],
+      "note": "学院归属据上游教学单位对照表，未从该主页另作尺寸推算。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "osm-400487945",
+      "title": "农学院 · 底图轮廓",
+      "url": "https://www.openstreetmap.org/way/400487945",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "400487945"
+      ],
+      "note": "上游教学单位对照表与GIS键，未实时核查此对象。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "© OpenStreetMap contributors · ODbL 1.0"
+    },
+    {
+      "id": "faculty-400487945-0",
+      "title": "农学院",
+      "url": "https://nxy.scau.edu.cn/",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "400487945"
+      ],
+      "note": "学院归属据上游教学单位对照表，未从该主页另作尺寸推算。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "osm-914297532",
+      "title": "资源环境学院 · 植物保护学院 · 底图轮廓",
+      "url": "https://www.openstreetmap.org/way/914297532",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "914297532"
+      ],
+      "note": "上游教学单位对照表与GIS键，未实时核查此对象。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "© OpenStreetMap contributors · ODbL 1.0"
+    },
+    {
+      "id": "faculty-914297532-0",
+      "title": "资源环境学院",
+      "url": "https://zyhjxy.scau.edu.cn/",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "914297532"
+      ],
+      "note": "学院归属据上游教学单位对照表，未从该主页另作尺寸推算。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "faculty-914297532-1",
+      "title": "植物保护学院",
+      "url": "https://zb.scau.edu.cn/",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "914297532"
+      ],
+      "note": "学院归属据上游教学单位对照表，未从该主页另作尺寸推算。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "osm-1005782930",
+      "title": "林学与风景园林学院 · 底图轮廓",
+      "url": "https://www.openstreetmap.org/way/1005782930",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "1005782930"
+      ],
+      "note": "上游教学单位对照表与GIS键，未实时核查此对象。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "© OpenStreetMap contributors · ODbL 1.0"
+    },
+    {
+      "id": "faculty-1005782930-0",
+      "title": "林学与风景园林学院",
+      "url": "https://lf.scau.edu.cn/",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "1005782930"
+      ],
+      "note": "学院归属据上游教学单位对照表，未从该主页另作尺寸推算。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "osm-400487949",
+      "title": "园艺学院 · 底图轮廓",
+      "url": "https://www.openstreetmap.org/way/400487949",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "400487949"
+      ],
+      "note": "上游教学单位对照表与GIS键，未实时核查此对象。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "© OpenStreetMap contributors · ODbL 1.0"
+    },
+    {
+      "id": "faculty-400487949-0",
+      "title": "园艺学院",
+      "url": "https://yy.scau.edu.cn/",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "400487949"
+      ],
+      "note": "学院归属据上游教学单位对照表，未从该主页另作尺寸推算。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "osm-8503653",
+      "title": "兽医学院 · 底图轮廓",
+      "url": "https://www.openstreetmap.org/relation/8503653",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "8503653"
+      ],
+      "note": "上游教学单位对照表与GIS键，未实时核查此对象。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "© OpenStreetMap contributors · ODbL 1.0"
+    },
+    {
+      "id": "faculty-8503653-0",
+      "title": "兽医学院",
+      "url": "https://vet.scau.edu.cn/",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "8503653"
+      ],
+      "note": "学院归属据上游教学单位对照表，未从该主页另作尺寸推算。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "osm-8503654",
+      "title": "动物科学学院 · 底图轮廓",
+      "url": "https://www.openstreetmap.org/relation/8503654",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "8503654"
+      ],
+      "note": "上游教学单位对照表与GIS键，未实时核查此对象。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "© OpenStreetMap contributors · ODbL 1.0"
+    },
+    {
+      "id": "faculty-8503654-0",
+      "title": "动物科学学院",
+      "url": "https://dongke.scau.edu.cn/",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "8503654"
+      ],
+      "note": "学院归属据上游教学单位对照表，未从该主页另作尺寸推算。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "osm-1005782929",
+      "title": "生命科学学院 · 底图轮廓",
+      "url": "https://www.openstreetmap.org/way/1005782929",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "1005782929"
+      ],
+      "note": "上游教学单位对照表与GIS键，未实时核查此对象。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "© OpenStreetMap contributors · ODbL 1.0"
+    },
+    {
+      "id": "faculty-1005782929-0",
+      "title": "生命科学学院",
+      "url": "https://life.scau.edu.cn/",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "1005782929"
+      ],
+      "note": "学院归属据上游教学单位对照表，未从该主页另作尺寸推算。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "osm-693341416",
+      "title": "工程学院 · 底图轮廓",
+      "url": "https://www.openstreetmap.org/way/693341416",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "693341416"
+      ],
+      "note": "上游教学单位对照表与GIS键，未实时核查此对象。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "© OpenStreetMap contributors · ODbL 1.0"
+    },
+    {
+      "id": "faculty-693341416-0",
+      "title": "工程学院",
+      "url": "https://gcxy.scau.edu.cn/",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "693341416"
+      ],
+      "note": "学院归属据上游教学单位对照表，未从该主页另作尺寸推算。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "osm-8504759",
+      "title": "食品学院 · 底图轮廓",
+      "url": "https://www.openstreetmap.org/relation/8504759",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "8504759"
+      ],
+      "note": "上游教学单位对照表与GIS键，未实时核查此对象。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "© OpenStreetMap contributors · ODbL 1.0"
+    },
+    {
+      "id": "faculty-8504759-0",
+      "title": "食品学院",
+      "url": "https://spxy.scau.edu.cn/",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "8504759"
+      ],
+      "note": "学院归属据上游教学单位对照表，未从该主页另作尺寸推算。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "osm-8503651",
+      "title": "数学与信息学院、软件学院 · 底图轮廓",
+      "url": "https://www.openstreetmap.org/relation/8503651",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "8503651"
+      ],
+      "note": "上游教学单位对照表与GIS键，未实时核查此对象。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "© OpenStreetMap contributors · ODbL 1.0"
+    },
+    {
+      "id": "faculty-8503651-0",
+      "title": "数学与信息学院、软件学院",
+      "url": "https://info.scau.edu.cn/",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "8503651"
+      ],
+      "note": "学院归属据上游教学单位对照表，未从该主页另作尺寸推算。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "osm-614119153",
+      "title": "人工智能与低空技术学院 · 底图轮廓",
+      "url": "https://www.openstreetmap.org/way/614119153",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "614119153"
+      ],
+      "note": "上游教学单位对照表与GIS键，未实时核查此对象。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "© OpenStreetMap contributors · ODbL 1.0"
+    },
+    {
+      "id": "faculty-614119153-0",
+      "title": "人工智能与低空技术学院",
+      "url": "https://dzxy.scau.edu.cn/",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "614119153"
+      ],
+      "note": "学院归属据上游教学单位对照表，未从该主页另作尺寸推算。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "osm-613986255",
+      "title": "材料与化学工程学院 · 底图轮廓",
+      "url": "https://www.openstreetmap.org/way/613986255",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "613986255"
+      ],
+      "note": "上游教学单位对照表与GIS键，未实时核查此对象。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "© OpenStreetMap contributors · ODbL 1.0"
+    },
+    {
+      "id": "faculty-613986255-0",
+      "title": "材料与化学工程学院",
+      "url": "https://cmce.scau.edu.cn/",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "613986255"
+      ],
+      "note": "学院归属据上游教学单位对照表，未从该主页另作尺寸推算。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "osm-205502513",
+      "title": "创客空间 · 生物质学院 · 底图轮廓",
+      "url": "https://www.openstreetmap.org/way/205502513",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "205502513"
+      ],
+      "note": "上游教学单位对照表与GIS键，未实时核查此对象。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "© OpenStreetMap contributors · ODbL 1.0"
+    },
+    {
+      "id": "faculty-205502513-0",
+      "title": "生物质学院",
+      "url": "https://cfb.scau.edu.cn/",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "205502513"
+      ],
+      "note": "学院归属据上游教学单位对照表，未从该主页另作尺寸推算。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "osm-371361763",
+      "title": "马克思主义学院 · 底图轮廓",
+      "url": "https://www.openstreetmap.org/way/371361763",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "371361763"
+      ],
+      "note": "上游教学单位对照表与GIS键，未实时核查此对象。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "© OpenStreetMap contributors · ODbL 1.0"
+    },
+    {
+      "id": "faculty-371361763-0",
+      "title": "马克思主义学院",
+      "url": "https://mkszyxy.scau.edu.cn/",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "371361763"
+      ],
+      "note": "学院归属据上游教学单位对照表，未从该主页另作尺寸推算。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "osm-205486720",
+      "title": "经济管理学院 · 底图轮廓",
+      "url": "https://www.openstreetmap.org/way/205486720",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "205486720"
+      ],
+      "note": "上游教学单位对照表与GIS键，未实时核查此对象。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "© OpenStreetMap contributors · ODbL 1.0"
+    },
+    {
+      "id": "faculty-205486720-0",
+      "title": "经济管理学院",
+      "url": "https://cem.scau.edu.cn/",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "205486720"
+      ],
+      "note": "学院归属据上游教学单位对照表，未从该主页另作尺寸推算。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "osm-875393865",
+      "title": "公共管理学院 · 底图轮廓",
+      "url": "https://www.openstreetmap.org/way/875393865",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "875393865"
+      ],
+      "note": "上游教学单位对照表与GIS键，未实时核查此对象。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "© OpenStreetMap contributors · ODbL 1.0"
+    },
+    {
+      "id": "faculty-875393865-0",
+      "title": "公共管理学院",
+      "url": "https://ggglxy.scau.edu.cn/",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "875393865"
+      ],
+      "note": "学院归属据上游教学单位对照表，未从该主页另作尺寸推算。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "osm-693341414",
+      "title": "人文与法学学院 · 底图轮廓",
+      "url": "https://www.openstreetmap.org/way/693341414",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "693341414"
+      ],
+      "note": "上游教学单位对照表与GIS键，未实时核查此对象。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "© OpenStreetMap contributors · ODbL 1.0"
+    },
+    {
+      "id": "faculty-693341414-0",
+      "title": "人文与法学学院",
+      "url": "https://rw.scau.edu.cn/",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "693341414"
+      ],
+      "note": "学院归属据上游教学单位对照表，未从该主页另作尺寸推算。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "osm-613986253",
+      "title": "湾区设计与艺术学院 · 底图轮廓",
+      "url": "https://www.openstreetmap.org/way/613986253",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "613986253"
+      ],
+      "note": "上游教学单位对照表与GIS键，未实时核查此对象。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "© OpenStreetMap contributors · ODbL 1.0"
+    },
+    {
+      "id": "faculty-613986253-0",
+      "title": "湾区设计与艺术学院",
+      "url": "https://art.scau.edu.cn/",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "613986253"
+      ],
+      "note": "学院归属据上游教学单位对照表，未从该主页另作尺寸推算。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    },
+    {
+      "id": "osm-383469184",
+      "title": "体育学院 · 12号楼 · 底图轮廓",
+      "url": "https://www.openstreetmap.org/way/383469184",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "383469184"
+      ],
+      "note": "上游教学单位对照表与GIS键，未实时核查此对象。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "© OpenStreetMap contributors · ODbL 1.0"
+    },
+    {
+      "id": "faculty-383469184-0",
+      "title": "体育学院",
+      "url": "https://tyb.scau.edu.cn/",
+      "categories": [
+        "teaching-buildings"
+      ],
+      "keys": [
+        "383469184"
+      ],
+      "note": "学院归属据上游教学单位对照表，未从该主页另作尺寸推算。",
+      "published": null,
+      "captureDate": null,
+      "timestamp": null,
+      "status": "上游索引",
+      "rights": "仅索引、观察或核对信息，未获得配图再利用许可。"
+    }
+  ]
+}

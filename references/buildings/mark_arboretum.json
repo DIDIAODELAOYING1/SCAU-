@@ -1,0 +1,82 @@
+{
+  "sid": "mark:arboretum",
+  "key": "arboretum",
+  "name": "树木园",
+  "kind": "园林",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "场景标记",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": null,
+    "center_WGS84_lon_lat": [
+      113.35511814,
+      23.15771906
+    ],
+    "center_local_m": [
+      223.0,
+      -360.0
+    ],
+    "center_UTM49N_m": [
+      741122.0,
+      2562929.0
+    ]
+  },
+  "footprint_local_m": null,
+  "geography_source": "上游标记与本版索引",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": null,
+  "height_input_m": null,
+  "height_basis": null,
+  "roof": null,
+  "window_arrangement": null,
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": "历经多年培育的植物教学园地。树冠以示意群落表现。",
+  "mesh": null,
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "854849162",
+      "class_OSM": "path",
+      "width_m": 2.3,
+      "centerline_distance_m": 14.79,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "854396420",
+      "class_OSM": "path",
+      "width_m": 2.3,
+      "centerline_distance_m": 19.68,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "树木园行列树": 7,
+    "林地乔木": 3
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": false
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "upstream",
+      "url": "https://github.com/DIDIAODELAOYING1/SCAU-/tree/1cddf672192387042fe53b8130649b08d68dd844/work/prepare.py",
+      "status": "沿用上游场景标记"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

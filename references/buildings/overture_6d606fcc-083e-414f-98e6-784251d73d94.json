@@ -1,0 +1,145 @@
+{
+  "sid": "overture:6d606fcc-083e-414f-98e6-784251d73d94",
+  "key": "overture:6d606fcc-083e-414f-98e6-784251d73d94",
+  "name": "主区建筑 453",
+  "kind": "其他建筑",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "模型编号",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "主区",
+    "center_WGS84_lon_lat": [
+      113.35221921,
+      23.16354167
+    ],
+    "center_local_m": [
+      -84.335,
+      280.152
+    ],
+    "center_UTM49N_m": [
+      740814.665,
+      2563569.152
+    ],
+    "footprint_area_m2": 1616.74,
+    "footprint_principal_axis_grid_deg": 123.41
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -113.44,
+          285.24
+        ],
+        [
+          -97.67,
+          309.15
+        ],
+        [
+          -56.06,
+          281.7
+        ],
+        [
+          -79.99,
+          245.39
+        ],
+        [
+          -90.62,
+          252.4
+        ],
+        [
+          -82.44,
+          264.8
+        ],
+        [
+          -113.44,
+          285.24
+        ]
+      ]
+    ]
+  },
+  "geography_source": "Overture Maps",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 5,
+  "height_input_m": 18.5,
+  "height_basis": "类型估算",
+  "roof": "程序化屋面，局部有设备体或坡屋盖，实景待核",
+  "window_arrangement": "依据边长与估计层数排列，非逐窗调查",
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 498,
+    "triangles": 360,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -113.98,
+        244.85,
+        13.459
+      ],
+      [
+        -55.52,
+        309.69,
+        38.172
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#f8ecd8",
+      "#f4e7d1",
+      "#587a81",
+      "#e4d5bd",
+      "#b0a692",
+      "#c8baa2"
+    ],
+    "base_z_m": 17.84,
+    "modeled_top_from_datum_m": 20.33,
+    "minimum_vertex_offset_to_terrain_m": -4.183,
+    "top_minus_GIS_height_m": 1.83,
+    "bbox_extension_W_S_E_N_m": [
+      0.54,
+      0.54,
+      0.54,
+      0.54
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": "昭阳路",
+      "osm_id": "969710166",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 42.34,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 11,
+    "林地乔木": 2,
+    "黄花风铃木类": 1
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "overture:6d606fcc-083e-414f-98e6-784251d73d94",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验，名称为模型编号，层数与高度均按用途或面积估计",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

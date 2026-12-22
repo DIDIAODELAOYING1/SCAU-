@@ -1,0 +1,193 @@
+{
+  "sid": "osm:way:859509434",
+  "key": "859509434",
+  "name": "泰山宿舍区20号楼",
+  "kind": "学生公寓",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "OSM 地址",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "泰山",
+    "center_WGS84_lon_lat": [
+      113.36418701,
+      23.15587404
+    ],
+    "center_local_m": [
+      1155.175,
+      -549.316
+    ],
+    "center_UTM49N_m": [
+      742054.175,
+      2562739.684
+    ],
+    "footprint_area_m2": 644.29,
+    "footprint_principal_axis_grid_deg": 88.42
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          1142.55,
+          -540.64
+        ],
+        [
+          1178.13,
+          -539.66
+        ],
+        [
+          1178.32,
+          -546.51
+        ],
+        [
+          1173.37,
+          -546.64
+        ],
+        [
+          1173.49,
+          -551.29
+        ],
+        [
+          1164.91,
+          -551.52
+        ],
+        [
+          1165.11,
+          -558.95
+        ],
+        [
+          1135.7,
+          -559.75
+        ],
+        [
+          1135.35,
+          -546.95
+        ],
+        [
+          1142.71,
+          -546.75
+        ],
+        [
+          1142.55,
+          -540.64
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 6,
+  "height_input_m": 19.8,
+  "height_basis": "类型估算",
+  "roof": "程序化屋面，局部有设备体或坡屋盖，实景待核",
+  "window_arrangement": "依据边长与估计层数排列，非逐窗调查",
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 176,
+    "triangles": 420,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        1134.95,
+        -561.0,
+        -3.392
+      ],
+      [
+        1178.721,
+        -538.499,
+        19.069
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#64868d",
+      "#f8ecd8",
+      "#efdcc3",
+      "#b0a692",
+      "#eee5d2",
+      "#6e8b8e"
+    ],
+    "base_z_m": -2.56,
+    "modeled_top_from_datum_m": 21.63,
+    "minimum_vertex_offset_to_terrain_m": -0.631,
+    "top_minus_GIS_height_m": 1.83,
+    "bbox_extension_W_S_E_N_m": [
+      0.4,
+      1.25,
+      0.401,
+      1.161
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "603105946",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 4.71,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "603105950",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 7.37,
+      "bridge": false
+    },
+    {
+      "name": "紫荆路",
+      "osm_id": "852603756",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 16.51,
+      "bridge": false
+    },
+    {
+      "name": "紫荆路",
+      "osm_id": "853584756",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 17.37,
+      "bridge": false
+    },
+    {
+      "name": "华农泰山二路",
+      "osm_id": "852603758",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 17.51,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 3,
+    "紫荆类": 1,
+    "黄花风铃木类": 1
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm:way:859509434",
+      "url": "https://www.openstreetmap.org/way/859509434",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验，层数与高度均按用途或面积估计",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

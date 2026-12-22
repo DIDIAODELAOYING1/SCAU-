@@ -1,0 +1,118 @@
+{
+  "sid": "mark:clock",
+  "key": "clock",
+  "name": "泰山钟楼",
+  "kind": "地标",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "场景标记",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": null,
+    "center_WGS84_lon_lat": [
+      113.35929718,
+      23.15494812
+    ],
+    "center_local_m": [
+      656.0,
+      -660.0
+    ],
+    "center_UTM49N_m": [
+      741555.0,
+      2562629.0
+    ]
+  },
+  "footprint_local_m": null,
+  "geography_source": "上游标记与本版索引",
+  "model_orientation": "四面钟盘",
+  "entrance_direction": "不详",
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": null,
+  "height_input_m": null,
+  "height_basis": null,
+  "roof": "收分塔身、顶针",
+  "window_arrangement": "四面独立刻度及指针",
+  "verified_window_count": null,
+  "main_colors": "米白、铁灰",
+  "facade_material": "浅色外饰面、金属",
+  "description_from_scene": "教四西侧的高塔，钟盘和塔身比例按照片估算。",
+  "mesh": {
+    "group": 721,
+    "triangles": 1468,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        652.76,
+        -663.24,
+        15.419
+      ],
+      [
+        659.24,
+        -656.76,
+        50.129
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#36576b",
+      "#486b80",
+      "#a4afa9",
+      "#f4f3e9",
+      "#dce1e0",
+      "#e8e0d9"
+    ],
+    "base_z_m": 16.13,
+    "modeled_top_from_datum_m": 34.0,
+    "minimum_vertex_offset_to_terrain_m": -0.28
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "957193786",
+      "class_OSM": "steps",
+      "width_m": 2.8,
+      "centerline_distance_m": 1.51,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "205493507",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 25.04,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 2
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": false
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "map19",
+      "url": "https://www.scau.edu.cn/_upload/article/files/91/7b/44ce55df4b02a79ed9c344cb8705/2fbcfa2e-c34a-4dd2-a780-c524d80e6128.pdf",
+      "status": "已读取 PDF 正文和页面图像"
+    },
+    {
+      "source_id": "vi-clock",
+      "url": "https://www.scau.edu.cn/_upload/article/files/80/d6/cf7f2fd04977a519a060ea0c0b3b/9723c6b7-bb7f-4720-84a4-e5991fe0b410.pdf#page=70",
+      "status": "已读取 PDF 正文和页面图像"
+    },
+    {
+      "source_id": "study",
+      "url": "https://www.sohu.com/a/331521663_750868",
+      "status": "已读搜索索引中的正文摘录"
+    }
+  ],
+  "pending": "钟塔绝对位置、针尖高度、基部收分及钟盘尺寸",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

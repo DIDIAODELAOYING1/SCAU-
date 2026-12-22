@@ -1,0 +1,219 @@
+{
+  "sid": "osm:way:693341414",
+  "key": "693341414",
+  "name": "人文与法学学院",
+  "kind": "学院院楼",
+  "aliases": "7号楼 / 人文学院 / 人文法学院 / 人文楼 / 法学院",
+  "unit": "人文与法学学院",
+  "name_basis": "校方资料与地图对照",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "主区",
+    "center_WGS84_lon_lat": [
+      113.34351425,
+      23.16123385
+    ],
+    "center_local_m": [
+      -971.759,
+      10.145
+    ],
+    "center_UTM49N_m": [
+      739927.241,
+      2563299.145
+    ],
+    "footprint_area_m2": 1347.67,
+    "footprint_principal_axis_grid_deg": 85.21
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -1005.34,
+          20.55
+        ],
+        [
+          -987.37,
+          22.52
+        ],
+        [
+          -986.63,
+          15.85
+        ],
+        [
+          -958.31,
+          18.95
+        ],
+        [
+          -958.92,
+          24.45
+        ],
+        [
+          -941.52,
+          26.36
+        ],
+        [
+          -938.45,
+          -1.26
+        ],
+        [
+          -955.93,
+          -3.18
+        ],
+        [
+          -956.92,
+          5.76
+        ],
+        [
+          -986.63,
+          2.5
+        ],
+        [
+          -985.83,
+          -4.76
+        ],
+        [
+          -1002.34,
+          -6.56
+        ],
+        [
+          -1005.34,
+          20.55
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 3,
+  "height_input_m": 12.7,
+  "height_basis": "资料与外观估算",
+  "roof": null,
+  "window_arrangement": null,
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": "7 号楼，红砖立面中央设有竖向柱间和退入的门廊。",
+  "mesh": {
+    "group": 138,
+    "triangles": 6338,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -1005.693,
+        -6.913,
+        15.066
+      ],
+      [
+        -938.097,
+        26.713,
+        30.258
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#f2e4cb",
+      "#f2cb79",
+      "#99a7a9",
+      "#426274",
+      "#5a6260",
+      "#c7c9c4"
+    ],
+    "base_z_m": 16.47,
+    "modeled_top_from_datum_m": 13.79,
+    "minimum_vertex_offset_to_terrain_m": -1.202,
+    "top_minus_GIS_height_m": 1.09,
+    "bbox_extension_W_S_E_N_m": [
+      0.353,
+      0.353,
+      0.353,
+      0.353
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": "华农扬子江路",
+      "osm_id": "613986267",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 4.02,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "1207094786",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 4.91,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "1207094787",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 5.61,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "860508655",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 10.09,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "1207094788",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 10.38,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "693487421",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 10.59,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 12,
+    "黄花风铃木类": 1,
+    "林地乔木": 1
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm-693341414",
+      "url": "https://www.openstreetmap.org/way/693341414",
+      "status": "上游索引"
+    },
+    {
+      "source_id": "faculty-693341414-0",
+      "url": "https://rw.scau.edu.cn/",
+      "status": "上游索引"
+    },
+    {
+      "source_id": "osm:way:693341414",
+      "url": "https://www.openstreetmap.org/way/693341414",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

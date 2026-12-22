@@ -1,0 +1,223 @@
+{
+  "sid": "osm:node:4540665445",
+  "key": "4540665445",
+  "name": "稻香园饭堂",
+  "kind": "餐饮",
+  "aliases": "稻香园 / 稻香园食堂 / 稻香园餐厅",
+  "unit": null,
+  "name_basis": "校方与地图对照",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "启林",
+    "center_WGS84_lon_lat": [
+      113.36496367,
+      23.16594226
+    ],
+    "center_local_m": [
+      1216.607,
+      567.208
+    ],
+    "center_UTM49N_m": [
+      742115.607,
+      2563856.208
+    ],
+    "footprint_area_m2": 3105.69,
+    "footprint_principal_axis_grid_deg": 0.0
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          1195.9,
+          531.3
+        ],
+        [
+          1225.3,
+          531.3
+        ],
+        [
+          1225.3,
+          550.2
+        ],
+        [
+          1227.0,
+          550.2
+        ],
+        [
+          1229.687,
+          550.351
+        ],
+        [
+          1232.341,
+          550.802
+        ],
+        [
+          1234.927,
+          551.547
+        ],
+        [
+          1237.413,
+          552.577
+        ],
+        [
+          1239.769,
+          553.879
+        ],
+        [
+          1241.964,
+          555.436
+        ],
+        [
+          1243.971,
+          557.229
+        ],
+        [
+          1245.764,
+          559.236
+        ],
+        [
+          1247.321,
+          561.431
+        ],
+        [
+          1248.623,
+          563.787
+        ],
+        [
+          1249.653,
+          566.273
+        ],
+        [
+          1250.398,
+          568.859
+        ],
+        [
+          1250.849,
+          571.513
+        ],
+        [
+          1251.0,
+          574.2
+        ],
+        [
+          1251.0,
+          582.6
+        ],
+        [
+          1244.7,
+          582.6
+        ],
+        [
+          1244.7,
+          594.6
+        ],
+        [
+          1188.4,
+          594.6
+        ],
+        [
+          1188.4,
+          554.1
+        ],
+        [
+          1195.9,
+          554.1
+        ],
+        [
+          1195.9,
+          531.3
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OSM 地点 · 轮廓推定",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 2,
+  "height_input_m": 9.5,
+  "height_basis": "照片和形态估算",
+  "roof": null,
+  "window_arrangement": null,
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": "启林北。弧形外廊与蓝色窗带围绕采光院展开。地图仅标地点，建筑外轮廓按照片、校园示意图和道路推定。",
+  "mesh": {
+    "group": 712,
+    "triangles": 10514,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        1188.144,
+        529.315,
+        -9.846
+      ],
+      [
+        1251.128,
+        594.856,
+        2.085
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#f1eee1",
+      "#8d9592",
+      "#c9bead",
+      "#27876d",
+      "#ebbe62",
+      "#ced5d3"
+    ],
+    "base_z_m": -9.29,
+    "modeled_top_from_datum_m": 11.38,
+    "minimum_vertex_offset_to_terrain_m": -0.361,
+    "top_minus_GIS_height_m": 1.88,
+    "bbox_extension_W_S_E_N_m": [
+      0.256,
+      1.985,
+      0.128,
+      0.256
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "865860584",
+      "class_OSM": "living_street",
+      "width_m": 5.4,
+      "centerline_distance_m": 26.86,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "205493501",
+      "class_OSM": "living_street",
+      "width_m": 5.4,
+      "centerline_distance_m": 29.87,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 5
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm:node:4540665445",
+      "url": "https://www.openstreetmap.org/node/4540665445",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

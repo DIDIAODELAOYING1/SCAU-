@@ -1,0 +1,185 @@
+{
+  "sid": "osm:way:1065818661",
+  "key": "1065818661",
+  "name": "园林楼与林产楼",
+  "kind": "教学科研",
+  "aliases": "38号楼 / 风景园林设计研究院",
+  "unit": null,
+  "name_basis": "OSM 名称",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "华山",
+    "center_WGS84_lon_lat": [
+      113.34256307,
+      23.16100861
+    ],
+    "center_local_m": [
+      -1068.777,
+      -16.372
+    ],
+    "center_UTM49N_m": [
+      739830.223,
+      2563272.628
+    ],
+    "footprint_area_m2": 806.41,
+    "footprint_principal_axis_grid_deg": 84.97
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -1087.46,
+          -4.81
+        ],
+        [
+          -1051.99,
+          -1.69
+        ],
+        [
+          -1049.68,
+          -27.75
+        ],
+        [
+          -1088.87,
+          -31.2
+        ],
+        [
+          -1089.66,
+          -22.28
+        ],
+        [
+          -1056.56,
+          -19.38
+        ],
+        [
+          -1057.04,
+          -14.02
+        ],
+        [
+          -1086.41,
+          -16.6
+        ],
+        [
+          -1087.46,
+          -4.81
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 4,
+  "height_input_m": 14.8,
+  "height_basis": "类型估算",
+  "roof": "程序化屋面，局部有设备体或坡屋盖，实景待核",
+  "window_arrangement": "依据边长与估计层数排列，非逐窗调查",
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 288,
+    "triangles": 378,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -1090.083,
+        -31.623,
+        14.886
+      ],
+      [
+        -1049.042,
+        -1.267,
+        32.017
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#f8ecd8",
+      "#ebc9ab",
+      "#587a81",
+      "#eee5d2",
+      "#b0a692",
+      "#b8ab94"
+    ],
+    "base_z_m": 17.18,
+    "modeled_top_from_datum_m": 14.84,
+    "minimum_vertex_offset_to_terrain_m": -2.091,
+    "top_minus_GIS_height_m": 0.04,
+    "bbox_extension_W_S_E_N_m": [
+      0.423,
+      0.423,
+      0.638,
+      0.423
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "1207094787",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 1.33,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "614119151",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 10.94,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "1207119040",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 11.12,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "852603768",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 12.14,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "884012648",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 23.74,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 8,
+    "紫荆类": 3,
+    "林地乔木": 1
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm:way:1065818661",
+      "url": "https://www.openstreetmap.org/way/1065818661",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验，层数与高度均按用途或面积估计",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

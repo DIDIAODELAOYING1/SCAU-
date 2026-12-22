@@ -1,0 +1,340 @@
+{
+  "sid": "osm:way:614119172",
+  "key": "614119172",
+  "name": "行政楼",
+  "kind": "校园地标",
+  "aliases": "88号楼 / 办公楼 / 行政大楼",
+  "unit": null,
+  "name_basis": "校方与地图对照",
+  "grade": "B",
+  "grade_basis": "有地图轮廓并经多项实景参考比对，尺寸仍有估计",
+  "location": {
+    "zone": "主区",
+    "center_WGS84_lon_lat": [
+      113.34819103,
+      23.1582393
+    ],
+    "center_local_m": [
+      -487.418,
+      -313.833
+    ],
+    "center_UTM49N_m": [
+      740411.582,
+      2562975.167
+    ],
+    "footprint_area_m2": 3304.41,
+    "footprint_principal_axis_grid_deg": 89.31
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -521.7,
+          -292.69
+        ],
+        [
+          -455.63,
+          -291.9
+        ],
+        [
+          -455.39,
+          -312.19
+        ],
+        [
+          -445.19,
+          -312.06
+        ],
+        [
+          -445.17,
+          -314.14
+        ],
+        [
+          -438.37,
+          -314.05
+        ],
+        [
+          -422.96,
+          -313.87
+        ],
+        [
+          -422.75,
+          -331.64
+        ],
+        [
+          -438.15,
+          -331.82
+        ],
+        [
+          -438.24,
+          -324.27
+        ],
+        [
+          -445.7,
+          -324.37
+        ],
+        [
+          -474.13,
+          -324.71
+        ],
+        [
+          -474.02,
+          -334.36
+        ],
+        [
+          -499.43,
+          -334.67
+        ],
+        [
+          -499.54,
+          -325.02
+        ],
+        [
+          -514.8,
+          -325.2
+        ],
+        [
+          -514.77,
+          -326.75
+        ],
+        [
+          -530.3,
+          -326.93
+        ],
+        [
+          -530.31,
+          -325.38
+        ],
+        [
+          -535.84,
+          -325.45
+        ],
+        [
+          -535.74,
+          -334.06
+        ],
+        [
+          -549.22,
+          -334.22
+        ],
+        [
+          -549.44,
+          -315.74
+        ],
+        [
+          -535.95,
+          -315.58
+        ],
+        [
+          -530.67,
+          -315.52
+        ],
+        [
+          -530.69,
+          -313.29
+        ],
+        [
+          -521.46,
+          -313.19
+        ],
+        [
+          -521.7,
+          -292.69
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": "南",
+  "entrance_direction": "南面主门，北门廊",
+  "documented_storeys": 11,
+  "storeys_reference": "paper09",
+  "modeled_storeys": 11,
+  "height_input_m": 47.2,
+  "height_basis": "照片和形态估算",
+  "roof": "中央和两翼坡顶、低门廊、双角亭，共六个主要绿瓦面，北侧另设雨篷。",
+  "window_arrangement": "主门上方窄窗按 3、6、3 组合，中塔两侧各六开间，层间深色窗带。",
+  "verified_window_count": null,
+  "main_colors": "红墙、青绿瓦、浅色石基、灰蓝玻璃",
+  "facade_material": "砖饰面、玻璃、金属",
+  "description_from_scene": "南侧正面有六处绿瓦屋面。中央主楼向两侧退台，角亭和门廊由低层连廊相接。",
+  "mesh": {
+    "group": 130,
+    "triangles": 100824,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -553.319,
+        -342.647,
+        12.362
+      ],
+      [
+        -420.779,
+        -285.326,
+        60.065
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#f3e4c9",
+      "#586467",
+      "#336f4a",
+      "#204d37",
+      "#283439",
+      "#a5b499"
+    ],
+    "base_z_m": 12.88,
+    "modeled_top_from_datum_m": 47.18,
+    "minimum_vertex_offset_to_terrain_m": -0.313,
+    "top_minus_GIS_height_m": -0.02,
+    "bbox_extension_W_S_E_N_m": [
+      3.879,
+      7.977,
+      1.971,
+      6.574
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "859118667",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 9.38,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "859118668",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 9.38,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "859118669",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 9.58,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "859118661",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 10.12,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "859118664",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 11.33,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "614119166",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 12.63,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "黄花风铃木类": 2,
+    "紫荆类": 2
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [
+    {
+      "id": "photo-admin",
+      "url": "https://commons.wikimedia.org/wiki/File:党政办公大楼正门_-_panoramio.jpg",
+      "date": "2010-07-03",
+      "view": "南偏西门廊近景，四根红砖方柱，浅色勒脚，三跨门厅，上层窄窗分为3、6、3组，绿色坡顶下有横长玻璃带。",
+      "file": "references/administration-building/admin.jpg",
+      "camera_tag_lon_lat": [
+        113.347583,
+        23.157002
+      ],
+      "projection_solved": true
+    },
+    {
+      "id": "photo-adminW",
+      "url": "https://commons.wikimedia.org/wiki/File:党政办公大楼西侧_-_panoramio.jpg",
+      "date": "2010-07-03",
+      "view": "西侧角亭近景，浅石浮雕外凸，顶部金属栏杆、绿色攒尖顶。",
+      "file": "references/administration-building/adminW.jpg",
+      "camera_tag_lon_lat": [
+        113.347653,
+        23.157047
+      ],
+      "projection_solved": false
+    },
+    {
+      "id": "photo-wet",
+      "url": "https://commons.wikimedia.org/wiki/File:从湿地公园远眺办公大楼_-_panoramio.jpg",
+      "date": "2010-07-03",
+      "view": "湿地一侧的行政楼远景，中央玻璃带，主体、两翼、双角亭及门廊共六个坡屋面。",
+      "file": "references/administration-building/wet.jpg",
+      "camera_tag_lon_lat": [
+        113.350126,
+        23.156139
+      ],
+      "projection_solved": false
+    }
+  ],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "map19",
+      "url": "https://www.scau.edu.cn/_upload/article/files/91/7b/44ce55df4b02a79ed9c344cb8705/2fbcfa2e-c34a-4dd2-a780-c524d80e6128.pdf",
+      "status": "已读取 PDF 正文和页面图像"
+    },
+    {
+      "source_id": "vi-office",
+      "url": "https://www.scau.edu.cn/_upload/article/files/80/d6/cf7f2fd04977a519a060ea0c0b3b/9723c6b7-bb7f-4720-84a4-e5991fe0b410.pdf#page=69",
+      "status": "已读取 PDF 正文和页面图像"
+    },
+    {
+      "source_id": "rice",
+      "url": "https://scau.edu.cn/2025/0225/c18780a399832/page.htm",
+      "status": "已读校方正文并目视核对配图"
+    },
+    {
+      "source_id": "paper09",
+      "url": "https://hnxb.scau.edu.cn/index.aspx?conid=3015",
+      "status": "已读搜索索引中的正文摘录"
+    },
+    {
+      "source_id": "photo-admin",
+      "url": "https://commons.wikimedia.org/wiki/File:党政办公大楼正门_-_panoramio.jpg",
+      "status": "目视核对照片和文件说明"
+    },
+    {
+      "source_id": "photo-adminW",
+      "url": "https://commons.wikimedia.org/wiki/File:党政办公大楼西侧_-_panoramio.jpg",
+      "status": "目视核对照片和文件说明"
+    },
+    {
+      "source_id": "photo-wet",
+      "url": "https://commons.wikimedia.org/wiki/File:从湿地公园远眺办公大楼_-_panoramio.jpg",
+      "status": "目视核对照片和文件说明"
+    },
+    {
+      "source_id": "osm:way:614119172",
+      "url": "https://www.openstreetmap.org/way/614119172",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "地下层划分、各排窗高、背面空调、落水管、手扶栏与棕榈树位",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

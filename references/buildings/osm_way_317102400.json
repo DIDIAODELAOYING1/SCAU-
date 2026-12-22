@@ -1,0 +1,194 @@
+{
+  "sid": "osm:way:317102400",
+  "key": "317102400",
+  "name": "绿榕园饭堂",
+  "kind": "餐饮",
+  "aliases": "绿榕园 / 绿榕园食堂 / 绿榕园餐厅",
+  "unit": null,
+  "name_basis": "校方与地图对照",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "主区",
+    "center_WGS84_lon_lat": [
+      113.34953737,
+      23.15882921
+    ],
+    "center_local_m": [
+      -350.579,
+      -246.267
+    ],
+    "center_UTM49N_m": [
+      740548.421,
+      2563042.733
+    ],
+    "footprint_area_m2": 1905.44,
+    "footprint_principal_axis_grid_deg": 178.52
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -357.62,
+          -216.4
+        ],
+        [
+          -330.92,
+          -229.33
+        ],
+        [
+          -329.86,
+          -270.41
+        ],
+        [
+          -368.71,
+          -271.41
+        ],
+        [
+          -369.9,
+          -225.93
+        ],
+        [
+          -366.8,
+          -221.7
+        ],
+        [
+          -362.09,
+          -217.95
+        ],
+        [
+          -357.62,
+          -216.4
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 4,
+  "height_input_m": 20.5,
+  "height_basis": "照片和形态估算",
+  "roof": null,
+  "window_arrangement": null,
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": "主区。高拱窗、玻璃转角与红砖廊柱构成主入口。按照片可见的楼面和局部塔顶建模。",
+  "mesh": {
+    "group": 86,
+    "triangles": 14385,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -371.505,
+        -272.396,
+        11.505
+      ],
+      [
+        -328.892,
+        -215.876,
+        34.677
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#6e9182",
+      "#a1adb0",
+      "#58676d",
+      "#344c55",
+      "#946931",
+      "#527382"
+    ],
+    "base_z_m": 14.69,
+    "modeled_top_from_datum_m": 19.99,
+    "minimum_vertex_offset_to_terrain_m": -2.982,
+    "top_minus_GIS_height_m": -0.51,
+    "bbox_extension_W_S_E_N_m": [
+      1.605,
+      0.986,
+      0.968,
+      0.524
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "865561498",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 5.18,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "693383724",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 7.44,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "865561499",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 9.99,
+      "bridge": false
+    },
+    {
+      "name": "华农珠江路",
+      "osm_id": "852603764",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 11.54,
+      "bridge": false
+    },
+    {
+      "name": "华农巢湖路",
+      "osm_id": "855268103",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 16.47,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "865561486",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 17.06,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 5,
+    "紫荆类": 6,
+    "林地乔木": 2
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "map19",
+      "url": "https://www.scau.edu.cn/_upload/article/files/91/7b/44ce55df4b02a79ed9c344cb8705/2fbcfa2e-c34a-4dd2-a780-c524d80e6128.pdf",
+      "status": "已读取 PDF 正文和页面图像"
+    },
+    {
+      "source_id": "osm:way:317102400",
+      "url": "https://www.openstreetmap.org/way/317102400",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

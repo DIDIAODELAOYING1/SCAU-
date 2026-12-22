@@ -1,0 +1,164 @@
+{
+  "sid": "osm:way:1091015028",
+  "key": "1091015028",
+  "name": "启林北综合训练馆",
+  "kind": "体育",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "OSM 名称",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "启林",
+    "center_WGS84_lon_lat": [
+      113.36582797,
+      23.16309786
+    ],
+    "center_local_m": [
+      1310.247,
+      253.578
+    ],
+    "center_UTM49N_m": [
+      742209.247,
+      2563542.578
+    ],
+    "footprint_area_m2": 2445.19,
+    "footprint_principal_axis_grid_deg": 179.3
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          1279.45,
+          277.8
+        ],
+        [
+          1332.63,
+          278.46
+        ],
+        [
+          1333.34,
+          220.44
+        ],
+        [
+          1315.23,
+          220.21
+        ],
+        [
+          1279.71,
+          256.33
+        ],
+        [
+          1279.45,
+          277.8
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 2,
+  "height_input_m": 15,
+  "height_basis": "类型估算",
+  "roof": "程序化屋面，局部有设备体或坡屋盖，实景待核",
+  "window_arrangement": "依据边长与估计层数排列，非逐窗调查",
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 289,
+    "triangles": 291,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        1277.966,
+        218.709,
+        -12.252
+      ],
+      [
+        1334.6,
+        279.745,
+        5.682
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#ecdfc9",
+      "#f8ecd8",
+      "#5a7a80",
+      "#eee5d2",
+      "#b0a692",
+      "#c8baa2"
+    ],
+    "base_z_m": -11.15,
+    "modeled_top_from_datum_m": 16.83,
+    "minimum_vertex_offset_to_terrain_m": -0.904,
+    "top_minus_GIS_height_m": 1.83,
+    "bbox_extension_W_S_E_N_m": [
+      1.484,
+      1.501,
+      1.26,
+      1.285
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": "稻香四街",
+      "osm_id": "969710190",
+      "class_OSM": "living_street",
+      "width_m": 5.4,
+      "centerline_distance_m": 4.09,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "1091015029",
+      "class_OSM": "living_street",
+      "width_m": 5.4,
+      "centerline_distance_m": 5.31,
+      "bridge": false
+    },
+    {
+      "name": "稻香四街",
+      "osm_id": "969710189",
+      "class_OSM": "living_street",
+      "width_m": 5.4,
+      "centerline_distance_m": 10.13,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "205493505",
+      "class_OSM": "living_street",
+      "width_m": 5.4,
+      "centerline_distance_m": 32.19,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "紫荆类": 10,
+    "常绿乔木": 17
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm:way:1091015028",
+      "url": "https://www.openstreetmap.org/way/1091015028",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验，层数与高度均按用途或面积估计",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

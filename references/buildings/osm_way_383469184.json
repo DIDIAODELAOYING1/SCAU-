@@ -1,0 +1,169 @@
+{
+  "sid": "osm:way:383469184",
+  "key": "383469184",
+  "name": "体育学院 · 12号楼",
+  "kind": "学院院楼",
+  "aliases": "12号楼 / 体育教学研究部 / 体育教研部 / 十二号楼 / 体育学院",
+  "unit": "体育学院",
+  "name_basis": "校方资料与地图对照",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "主区",
+    "center_WGS84_lon_lat": [
+      113.3461138,
+      23.1585514
+    ],
+    "center_local_m": [
+      -700.728,
+      -282.692
+    ],
+    "center_UTM49N_m": [
+      740198.272,
+      2563006.308
+    ],
+    "footprint_area_m2": 257.75,
+    "footprint_principal_axis_grid_deg": 89.69
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -712.21,
+          -277.13
+        ],
+        [
+          -689.31,
+          -277.0
+        ],
+        [
+          -689.25,
+          -288.26
+        ],
+        [
+          -712.15,
+          -288.38
+        ],
+        [
+          -712.21,
+          -277.13
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 3,
+  "height_input_m": 12.5,
+  "height_basis": "资料与外观估算",
+  "roof": null,
+  "window_arrangement": null,
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": "1937 年的原教职员食堂，临近红满堂和洪泽湖。原体育教学研究部办公楼。",
+  "mesh": {
+    "group": 100,
+    "triangles": 2584,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -712.532,
+        -293.466,
+        8.544
+      ],
+      [
+        -688.928,
+        -276.678,
+        22.346
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#f2e4cb",
+      "#f2cb79",
+      "#99a7a9",
+      "#c7c9c4",
+      "#c9bead",
+      "#5a6260"
+    ],
+    "base_z_m": 9.47,
+    "modeled_top_from_datum_m": 12.88,
+    "minimum_vertex_offset_to_terrain_m": -0.722,
+    "top_minus_GIS_height_m": 0.38,
+    "bbox_extension_W_S_E_N_m": [
+      0.322,
+      5.086,
+      0.322,
+      0.322
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": "华农洪泽路",
+      "osm_id": "858352689",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 7.41,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "859118679",
+      "class_OSM": "steps",
+      "width_m": 2.8,
+      "centerline_distance_m": 11.26,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "859118678",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 11.7,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "859118680",
+      "class_OSM": "steps",
+      "width_m": 2.8,
+      "centerline_distance_m": 34.43,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 5
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm-383469184",
+      "url": "https://www.openstreetmap.org/way/383469184",
+      "status": "上游索引"
+    },
+    {
+      "source_id": "faculty-383469184-0",
+      "url": "https://tyb.scau.edu.cn/",
+      "status": "上游索引"
+    },
+    {
+      "source_id": "osm:way:383469184",
+      "url": "https://www.openstreetmap.org/way/383469184",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

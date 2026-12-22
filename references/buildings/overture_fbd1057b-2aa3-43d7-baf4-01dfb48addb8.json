@@ -1,0 +1,109 @@
+{
+  "sid": "overture:fbd1057b-2aa3-43d7-baf4-01dfb48addb8",
+  "key": "overture:fbd1057b-2aa3-43d7-baf4-01dfb48addb8",
+  "name": "启林建筑 391",
+  "kind": "其他建筑",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "模型编号",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "启林",
+    "center_WGS84_lon_lat": [
+      113.36292812,
+      23.16090835
+    ],
+    "center_local_m": [
+      1017.184,
+      6.229
+    ],
+    "center_UTM49N_m": [
+      741916.184,
+      2563295.229
+    ],
+    "footprint_area_m2": 139.35,
+    "footprint_principal_axis_grid_deg": 179.71
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          1019.33,
+          -10.99
+        ],
+        [
+          1015.42,
+          -10.98
+        ],
+        [
+          1014.84,
+          22.89
+        ],
+        [
+          1019.16,
+          22.87
+        ],
+        [
+          1019.33,
+          -10.99
+        ]
+      ]
+    ]
+  },
+  "geography_source": "Overture Maps",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 2,
+  "height_input_m": 7.4,
+  "height_basis": "类型估算",
+  "roof": "程序化屋面，局部有设备体或坡屋盖，实景待核",
+  "window_arrangement": "依据边长与估计层数排列，非逐窗调查",
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": null,
+  "review": "西侧看台附属轮廓，合并至看台模型",
+  "roads": [
+    {
+      "name": "启林南路",
+      "osm_id": "205491390",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 1.02,
+      "bridge": false
+    },
+    {
+      "name": "启林南路",
+      "osm_id": "205491386",
+      "class_OSM": "living_street",
+      "width_m": 5.4,
+      "centerline_distance_m": 8.86,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 5
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": false
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "overture:fbd1057b-2aa3-43d7-baf4-01dfb48addb8",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "西侧看台附属轮廓，合并至看台模型。现场轮廓、尺度、方向、外观及环境有待核验，名称为模型编号，层数与高度均按用途或面积估计",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

@@ -1,0 +1,151 @@
+{
+  "sid": "overture:b9203500-dddb-4040-878c-343eed503887",
+  "key": "overture:b9203500-dddb-4040-878c-343eed503887",
+  "name": "六一建筑 622",
+  "kind": "其他建筑",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "模型编号",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "六一",
+    "center_WGS84_lon_lat": [
+      113.35086256,
+      23.16469912
+    ],
+    "center_local_m": [
+      -225.35,
+      406.115
+    ],
+    "center_UTM49N_m": [
+      740673.65,
+      2563695.115
+    ],
+    "footprint_area_m2": 81.1,
+    "footprint_principal_axis_grid_deg": 43.44
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -232.04,
+          403.68
+        ],
+        [
+          -223.28,
+          412.93
+        ],
+        [
+          -218.66,
+          408.55
+        ],
+        [
+          -227.42,
+          399.3
+        ],
+        [
+          -232.04,
+          403.68
+        ]
+      ]
+    ]
+  },
+  "geography_source": "Overture Maps",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 1,
+  "height_input_m": 3.7,
+  "height_basis": "类型估算",
+  "roof": "程序化屋面，局部有设备体或坡屋盖，实景待核",
+  "window_arrangement": "依据边长与估计层数排列，非逐窗调查",
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 667,
+    "triangles": 60,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -232.591,
+        398.748,
+        18.714
+      ],
+      [
+        -218.109,
+        413.482,
+        25.203
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#f1dbc0",
+      "#cc946f",
+      "#b0a692",
+      "#587a81",
+      "#b8ab94"
+    ],
+    "base_z_m": 21.5,
+    "modeled_top_from_datum_m": 3.7,
+    "minimum_vertex_offset_to_terrain_m": -2.589,
+    "top_minus_GIS_height_m": -0.0,
+    "bbox_extension_W_S_E_N_m": [
+      0.551,
+      0.552,
+      0.551,
+      0.552
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "854396415",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 4.69,
+      "bridge": false
+    },
+    {
+      "name": "华农紫薇路",
+      "osm_id": "884012012",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 15.84,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "188244790",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 16.56,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "紫荆类": 3,
+    "常绿乔木": 1
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "overture:b9203500-dddb-4040-878c-343eed503887",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验，名称为模型编号，层数与高度均按用途或面积估计",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

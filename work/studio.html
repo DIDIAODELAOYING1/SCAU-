@@ -1,0 +1,17 @@
+<button id="discover" class="panel"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m16 7-2 7-6 3 2-7Z"/></svg>探索</button>
+<section class="panel" id="studio" hidden>
+ <header><h2>探索校园</h2><button id="fold" aria-label="收起面板">×</button></header>
+ <div id="spots"></div>
+ <h3>光线与季节</h3>
+ <div class="pair"><select id="weather" aria-label="天气"></select><select id="season" aria-label="季节"><option>春 · 紫荆</option><option>夏 · 浓荫</option><option>秋 · 金叶</option><option>冬 · 常绿</option></select></div>
+ <h3>自由漫游</h3>
+ <div class="pair"><button id="drone">无人机飞行</button><button id="walk">步行漫游</button></div>
+ <button id="replay" class="filmLink"><i data-icon="play"></i>重播校园航拍</button>
+ <h3>机位与对照</h3>
+ <div class="pair"><button id="bookmark">保存机位</button><button id="backTo">回到机位</button></div>
+ <div class="pair"><button id="pairing">原版对比</button><button id="photoTour">实景对照</button></div>
+ <div class="pair"><select id="quality" aria-label="画质"><option>画质 · 自动</option><option>省电</option><option>高清</option></select><button id="cleanShot">高清截图</button></div>
+</section>
+<div id="cinema" hidden><div id="chapter">五山校区</div><button id="skip">跳过航拍　›</button><div id="endtitle"><b>华南农业大学</b><span>SOUTH CHINA AGRICULTURAL UNIVERSITY</span><em>Digital SCAU</em></div><div id="line"></div></div>
+<div id="control" hidden><div class="panel" id="hud"></div><button id="stopPilot" class="panel">退出漫游</button><div id="pad"><button data-code="KeyW">↑</button><button data-code="KeyA">←</button><button data-code="KeyS">↓</button><button data-code="KeyD">→</button></div><div id="lift"><button data-code="KeyE">升</button><button data-code="KeyQ">降</button></div></div>
+<img id="overlay" hidden alt="建筑参考照片"><div class="panel" id="compare" hidden><header><b id="compTitle">实景对照</b><button id="compEnd" aria-label="退出对照">×</button></header><div class="pair"><select id="refPick" aria-label="对照机位"></select><button id="resetRef">重置视角</button></div><label>实景透明度<input id="opacity" type="range" min="0" max="100" value="53"></label><div id="source"></div><label class="importer">使用自己的照片<input id="ownPhoto" type="file" accept="image/*"></label></div>

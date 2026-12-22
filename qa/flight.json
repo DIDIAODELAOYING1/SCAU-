@@ -1,0 +1,17 @@
+{
+  "seconds": 54,
+  "samples": 6481,
+  "Hz": 120,
+  "tableHz": 20,
+  "staticTriangles": 1762820,
+  "trees": 9097,
+  "margin_m": 0.52,
+  "hitCount": 0,
+  "sampleHits": [],
+  "minimumEyeZ_m": 9.607378001986795,
+  "gateEye": [
+    -123.7923222329435,
+    -649.282134147726,
+    9.614995158115674
+  ]
+}

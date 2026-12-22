@@ -166,6 +166,15 @@ def build(m):
                 b(x,y,1.12,W+.49,W+.49,.074,MORTAR)
                 b(x,y,1.19,W+.51,W+.51,.14,LIGHT)
                 # Individual stone courses with hairline horizontal joints.
+                # Small relief border, stepped arrises and carved recessed panel.
+                face=y+side*(W*.5+.007)
+                for lateral in [-1,1]:
+                    b(x+lateral*(W*.5-.084),face,1.38,.041,.025,top-1.47,RELIEF)
+                    b(x+lateral*(W*.5-.118),face,1.39,.021,.023,top-1.52,LIGHT)
+                for zz in [1.45,top-1.29]:
+                    b(x,face,zz,W-.195,.025,.051,RELIEF)
+                for z0,R in [(.407,.21),(.872,.21),(1.225,.25)]:
+                    b(x,y,z0,W+R*2,W+R*2,.034,ASH)
                 n=round((top-1.28)/1.78)
                 for k in range(n):
                     d=(top-1.28)/n

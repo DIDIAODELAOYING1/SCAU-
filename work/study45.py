@@ -66,6 +66,10 @@ def clock(m):
             if k==2:pointer(1.02,.048,0,-2.292)
             if k==5:pointer(.722,.078,0,-2.298)
         f.face([(.126*cos(tau*k/10),-2.312,29.05+.126*sin(tau*k/10)) for k in range(10)],SLATE)
+        for i in range(60):
+            a=i*tau/60
+            f.face([(r*cos(a+t),-2.277,29.05+r*sin(a+t)) for t,r in [(-.009,1.30),(.009,1.30),(.009,1.357),(-.009,1.357)]],COVE)
+            f.face([(r*cos(a+t),y,29.05+r*sin(a+t)) for t,r,y in [(0,1.52,-2.20),(tau/60,1.52,-2.20),(tau/60,1.49,-2.25),(0,1.49,-2.25)]],SLATE)
     m.box(0,0,31.10,4.3,4.3,.26,WHITE)
     m.box(0,0,31.36,.12,.12,2.64,GRAY)
 

@@ -1,0 +1,143 @@
+{
+  "sid": "osm:way:383469183",
+  "key": "383469183",
+  "name": "主区建筑 052",
+  "kind": "其他建筑",
+  "aliases": "18-1号楼",
+  "unit": null,
+  "name_basis": "模型编号",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "主区",
+    "center_WGS84_lon_lat": [
+      113.34596553,
+      23.16026559
+    ],
+    "center_local_m": [
+      -718.974,
+      -93.063
+    ],
+    "center_UTM49N_m": [
+      740180.026,
+      2563195.937
+    ],
+    "footprint_area_m2": 307.79,
+    "footprint_principal_axis_grid_deg": 91.2
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -737.99,
+          -88.64
+        ],
+        [
+          -699.8,
+          -89.43
+        ],
+        [
+          -699.96,
+          -97.49
+        ],
+        [
+          -738.16,
+          -96.69
+        ],
+        [
+          -737.99,
+          -88.64
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 3,
+  "height_input_m": 10.5,
+  "height_basis": "OSM 层数换算",
+  "roof": null,
+  "window_arrangement": null,
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 99,
+    "triangles": 100,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -738.558,
+        -97.888,
+        12.661
+      ],
+      [
+        -699.402,
+        -88.242,
+        23.918
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#f8ead8",
+      "#64868d",
+      "#ebdfc9",
+      "#b0a692",
+      "#b8ab94"
+    ],
+    "base_z_m": 13.42,
+    "modeled_top_from_datum_m": 10.5,
+    "minimum_vertex_offset_to_terrain_m": -0.557,
+    "top_minus_GIS_height_m": 0.0,
+    "bbox_extension_W_S_E_N_m": [
+      0.398,
+      0.398,
+      0.398,
+      0.398
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": "华农洪泽路",
+      "osm_id": "613986249",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 26.93,
+      "bridge": false
+    },
+    {
+      "name": "华农洪泽路",
+      "osm_id": "860508653",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 29.49,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 3,
+    "林地乔木": 9
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm:way:383469183",
+      "url": "https://www.openstreetmap.org/way/383469183",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验，名称为模型编号",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

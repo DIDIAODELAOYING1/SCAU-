@@ -1,0 +1,199 @@
+{
+  "sid": "osm:way:205486720",
+  "key": "205486720",
+  "name": "经济管理学院",
+  "kind": "学院院楼",
+  "aliases": "88号楼 / 经管学院 / 经管楼",
+  "unit": "经济管理学院",
+  "name_basis": "校方资料与地图对照",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "主区",
+    "center_WGS84_lon_lat": [
+      113.35289441,
+      23.1562514
+    ],
+    "center_local_m": [
+      -2.132,
+      -526.251
+    ],
+    "center_UTM49N_m": [
+      740896.868,
+      2562762.749
+    ],
+    "footprint_area_m2": 4196.23,
+    "footprint_principal_axis_grid_deg": 88.49
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -35.83,
+          -498.28
+        ],
+        [
+          39.54,
+          -496.29
+        ],
+        [
+          39.83,
+          -507.25
+        ],
+        [
+          51.23,
+          -506.59
+        ],
+        [
+          36.07,
+          -517.97
+        ],
+        [
+          43.4,
+          -527.62
+        ],
+        [
+          -34.46,
+          -575.17
+        ],
+        [
+          -35.83,
+          -498.28
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 9,
+  "height_input_m": 34.8,
+  "height_basis": "资料与外观估算",
+  "roof": null,
+  "window_arrangement": null,
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": "紫荆路北侧。斜向主楼和两翼围出三角形内院，屋面有长条形格架。",
+  "mesh": {
+    "group": 53,
+    "triangles": 11290,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -36.156,
+        -575.732,
+        18.089
+      ],
+      [
+        51.88,
+        -495.962,
+        56.716
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#eaeae1",
+      "#99a7a9",
+      "#f2cb79",
+      "#fff6e5",
+      "#5a6260",
+      "#426274"
+    ],
+    "base_z_m": 18.81,
+    "modeled_top_from_datum_m": 37.91,
+    "minimum_vertex_offset_to_terrain_m": -0.517,
+    "top_minus_GIS_height_m": 3.11,
+    "bbox_extension_W_S_E_N_m": [
+      0.326,
+      0.562,
+      0.65,
+      0.328
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "854103394",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 0.81,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "854103392",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 11.85,
+      "bridge": false
+    },
+    {
+      "name": "华农紫荆路",
+      "osm_id": "853584766",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 13.3,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "854103393",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 14.08,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "694564819",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 19.23,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "854103395",
+      "class_OSM": "steps",
+      "width_m": 2.8,
+      "centerline_distance_m": 19.51,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "紫荆类": 7,
+    "常绿乔木": 20,
+    "林地乔木": 3
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm-205486720",
+      "url": "https://www.openstreetmap.org/way/205486720",
+      "status": "上游索引"
+    },
+    {
+      "source_id": "faculty-205486720-0",
+      "url": "https://cem.scau.edu.cn/",
+      "status": "上游索引"
+    },
+    {
+      "source_id": "osm:way:205486720",
+      "url": "https://www.openstreetmap.org/way/205486720",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

@@ -1,0 +1,178 @@
+{
+  "sid": "osm:way:693341423",
+  "key": "693341423",
+  "name": "主区建筑 098",
+  "kind": "教学科研",
+  "aliases": "6号楼",
+  "unit": null,
+  "name_basis": "模型编号",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "主区",
+    "center_WGS84_lon_lat": [
+      113.34422552,
+      23.16093805
+    ],
+    "center_local_m": [
+      -898.385,
+      -21.448
+    ],
+    "center_UTM49N_m": [
+      740000.615,
+      2563267.552
+    ],
+    "footprint_area_m2": 922.76,
+    "footprint_principal_axis_grid_deg": 85.95
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -926.43,
+          -15.03
+        ],
+        [
+          -871.54,
+          -11.14
+        ],
+        [
+          -870.34,
+          -27.87
+        ],
+        [
+          -925.24,
+          -31.75
+        ],
+        [
+          -926.43,
+          -15.03
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 4,
+  "height_input_m": 14.8,
+  "height_basis": "类型估算",
+  "roof": "程序化屋面，局部有设备体或坡屋盖，实景待核",
+  "window_arrangement": "依据边长与估计层数排列，非逐窗调查",
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 145,
+    "triangles": 226,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -926.847,
+        -32.167,
+        14.341
+      ],
+      [
+        -869.923,
+        -10.723,
+        32.395
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#f8ecd8",
+      "#efd0ab",
+      "#587a81",
+      "#c8baa2",
+      "#eee5d2",
+      "#b0a692"
+    ],
+    "base_z_m": 15.77,
+    "modeled_top_from_datum_m": 16.63,
+    "minimum_vertex_offset_to_terrain_m": -1.224,
+    "top_minus_GIS_height_m": 1.83,
+    "bbox_extension_W_S_E_N_m": [
+      0.417,
+      0.417,
+      0.417,
+      0.417
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "693487421",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 2.82,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "613986251",
+      "class_OSM": "path",
+      "width_m": 2.3,
+      "centerline_distance_m": 7.72,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "613986250",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 9.64,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "858352693",
+      "class_OSM": "steps",
+      "width_m": 2.8,
+      "centerline_distance_m": 21.35,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "693294871",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 21.82,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "860508652",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 23.33,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "紫荆类": 1,
+    "常绿乔木": 14,
+    "黄花风铃木类": 1,
+    "林地乔木": 1
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm:way:693341423",
+      "url": "https://www.openstreetmap.org/way/693341423",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验，名称为模型编号，层数与高度均按用途或面积估计",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

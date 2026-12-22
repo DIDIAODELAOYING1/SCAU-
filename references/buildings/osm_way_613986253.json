@@ -1,0 +1,266 @@
+{
+  "sid": "osm:way:613986253",
+  "key": "613986253",
+  "name": "湾区设计与艺术学院",
+  "kind": "学院院楼",
+  "aliases": "24号楼 / 艺术学院 / 陈瑞球林满珍伉儷大樓 / 设计学院 / 陈瑞球林满珍伉俪大楼 / 艺术院楼",
+  "unit": "湾区设计与艺术学院",
+  "name_basis": "校方资料与地图对照",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "主区",
+    "center_WGS84_lon_lat": [
+      113.34681842,
+      23.16229568
+    ],
+    "center_local_m": [
+      -635.245,
+      133.211
+    ],
+    "center_UTM49N_m": [
+      740263.755,
+      2563422.211
+    ],
+    "footprint_area_m2": 2092.88,
+    "footprint_principal_axis_grid_deg": 179.14
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -619.72,
+          131.17
+        ],
+        [
+          -617.06,
+          129.27
+        ],
+        [
+          -614.87,
+          126.86
+        ],
+        [
+          -613.24,
+          124.04
+        ],
+        [
+          -612.24,
+          120.95
+        ],
+        [
+          -611.91,
+          117.71
+        ],
+        [
+          -612.54,
+          113.45
+        ],
+        [
+          -614.35,
+          109.53
+        ],
+        [
+          -617.17,
+          106.26
+        ],
+        [
+          -620.8,
+          103.9
+        ],
+        [
+          -624.94,
+          102.63
+        ],
+        [
+          -629.27,
+          102.56
+        ],
+        [
+          -633.46,
+          103.69
+        ],
+        [
+          -637.16,
+          105.94
+        ],
+        [
+          -640.09,
+          109.1
+        ],
+        [
+          -654.2,
+          108.89
+        ],
+        [
+          -654.99,
+          161.74
+        ],
+        [
+          -615.94,
+          162.32
+        ],
+        [
+          -615.8,
+          152.71
+        ],
+        [
+          -619.41,
+          152.65
+        ],
+        [
+          -619.36,
+          149.93
+        ],
+        [
+          -622.5,
+          149.88
+        ],
+        [
+          -622.25,
+          134.77
+        ],
+        [
+          -619.78,
+          134.81
+        ],
+        [
+          -619.72,
+          131.17
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 5,
+  "height_input_m": 20.3,
+  "height_basis": "资料与外观估算",
+  "roof": null,
+  "window_arrangement": null,
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": "24 号楼，陈瑞球林满珍伉俪大楼。南端弧形窗带沿着半圆形端部展开。",
+  "mesh": {
+    "group": 114,
+    "triangles": 7894,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -655.315,
+        101.953,
+        18.874
+      ],
+      [
+        -610.87,
+        162.645,
+        43.006
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#bb5941",
+      "#f2cb79",
+      "#fff6e5",
+      "#99a7a9",
+      "#c7c9c4",
+      "#5a6260"
+    ],
+    "base_z_m": 20.42,
+    "modeled_top_from_datum_m": 22.59,
+    "minimum_vertex_offset_to_terrain_m": -1.342,
+    "top_minus_GIS_height_m": 2.29,
+    "bbox_extension_W_S_E_N_m": [
+      0.325,
+      0.607,
+      1.04,
+      0.325
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "858352688",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 12.35,
+      "bridge": false
+    },
+    {
+      "name": "华农华山路",
+      "osm_id": "857432464",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 12.62,
+      "bridge": false
+    },
+    {
+      "name": "华农华山路",
+      "osm_id": "613986264",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 13.98,
+      "bridge": false
+    },
+    {
+      "name": "粤汉路",
+      "osm_id": "857432471",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 14.17,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "857432462",
+      "class_OSM": "steps",
+      "width_m": 2.8,
+      "centerline_distance_m": 18.67,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "857432458",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 25.66,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 12,
+    "林地乔木": 1
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm-613986253",
+      "url": "https://www.openstreetmap.org/way/613986253",
+      "status": "上游索引"
+    },
+    {
+      "source_id": "faculty-613986253-0",
+      "url": "https://art.scau.edu.cn/",
+      "status": "上游索引"
+    },
+    {
+      "source_id": "osm:way:613986253",
+      "url": "https://www.openstreetmap.org/way/613986253",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

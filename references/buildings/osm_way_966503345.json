@@ -1,0 +1,159 @@
+{
+  "sid": "osm:way:966503345",
+  "key": "966503345",
+  "name": "嵩山区9号楼",
+  "kind": "住宅",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "OSM 地址",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "主区",
+    "center_WGS84_lon_lat": [
+      113.35058431,
+      23.15977985
+    ],
+    "center_local_m": [
+      -245.049,
+      -139.237
+    ],
+    "center_UTM49N_m": [
+      740653.951,
+      2563149.763
+    ],
+    "footprint_area_m2": 326.95,
+    "footprint_principal_axis_grid_deg": 77.16
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -261.67,
+          -137.74
+        ],
+        [
+          -230.75,
+          -130.69
+        ],
+        [
+          -228.43,
+          -140.74
+        ],
+        [
+          -259.36,
+          -147.78
+        ],
+        [
+          -261.67,
+          -137.74
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 5,
+  "height_input_m": 16.5,
+  "height_basis": "类型估算",
+  "roof": "程序化屋面，局部有设备体或坡屋盖，实景待核",
+  "window_arrangement": "依据边长与估计层数排列，非逐窗调查",
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 210,
+    "triangles": 140,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -262.138,
+        -148.247,
+        23.146
+      ],
+      [
+        -227.962,
+        -130.223,
+        41.834
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#64868d",
+      "#f4e7d1",
+      "#f8ecd8",
+      "#b0a692",
+      "#eee5d2",
+      "#b8ab94"
+    ],
+    "base_z_m": 25.33,
+    "modeled_top_from_datum_m": 16.5,
+    "minimum_vertex_offset_to_terrain_m": -1.988,
+    "top_minus_GIS_height_m": 0.0,
+    "bbox_extension_W_S_E_N_m": [
+      0.468,
+      0.467,
+      0.468,
+      0.467
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "854396410",
+      "class_OSM": "living_street",
+      "width_m": 5.4,
+      "centerline_distance_m": 11.44,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "854849145",
+      "class_OSM": "living_street",
+      "width_m": 5.4,
+      "centerline_distance_m": 15.47,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "854849147",
+      "class_OSM": "path",
+      "width_m": 2.3,
+      "centerline_distance_m": 21.83,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "854849156",
+      "class_OSM": "path",
+      "width_m": 2.3,
+      "centerline_distance_m": 29.84,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 12
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm:way:966503345",
+      "url": "https://www.openstreetmap.org/way/966503345",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验，层数与高度均按用途或面积估计",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

@@ -1,0 +1,175 @@
+{
+  "sid": "osm:way:875393862",
+  "key": "875393862",
+  "name": "農業工程實驗樓",
+  "kind": "教学科研",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "OSM 名称",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "华山",
+    "center_WGS84_lon_lat": [
+      113.34090635,
+      23.16077392
+    ],
+    "center_local_m": [
+      -1238.038,
+      -45.097
+    ],
+    "center_UTM49N_m": [
+      739660.962,
+      2563243.903
+    ],
+    "footprint_area_m2": 482.35,
+    "footprint_principal_axis_grid_deg": 85.1
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -1257.76,
+          -40.5
+        ],
+        [
+          -1219.4,
+          -37.21
+        ],
+        [
+          -1218.33,
+          -49.7
+        ],
+        [
+          -1256.67,
+          -52.98
+        ],
+        [
+          -1257.76,
+          -40.5
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 4,
+  "height_input_m": 14.8,
+  "height_basis": "类型估算",
+  "roof": "程序化屋面，局部有设备体或坡屋盖，实景待核",
+  "window_arrangement": "依据边长与估计层数排列，非逐窗调查",
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 183,
+    "triangles": 206,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -1258.182,
+        -53.402,
+        11.358
+      ],
+      [
+        -1217.908,
+        -36.788,
+        29.278
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#f8ecd8",
+      "#efd0ab",
+      "#748c91",
+      "#c8baa2",
+      "#ebdfc9",
+      "#b0a692"
+    ],
+    "base_z_m": 12.65,
+    "modeled_top_from_datum_m": 16.63,
+    "minimum_vertex_offset_to_terrain_m": -1.09,
+    "top_minus_GIS_height_m": 1.83,
+    "bbox_extension_W_S_E_N_m": [
+      0.422,
+      0.422,
+      0.422,
+      0.422
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "884012647",
+      "class_OSM": "path",
+      "width_m": 2.3,
+      "centerline_distance_m": 1.76,
+      "bridge": false
+    },
+    {
+      "name": "华农淮河西路",
+      "osm_id": "693294864",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 9.95,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "614119151",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 12.41,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "1207119040",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 12.64,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "865860591",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 25.08,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "693341415",
+      "class_OSM": "living_street",
+      "width_m": 5.4,
+      "centerline_distance_m": 27.62,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 7
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm:way:875393862",
+      "url": "https://www.openstreetmap.org/way/875393862",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验，层数与高度均按用途或面积估计",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

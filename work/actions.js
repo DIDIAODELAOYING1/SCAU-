@@ -38,7 +38,7 @@ $('namesFile').onchange=async e=>{
  let n=syncNames(JSON.parse(await f.text()),true);toast(n?'已导入 '+n+' 条个人地名':'未找到匹配的地点。')}catch{toast('请选择从此沙盘导出的 JSON 备份。')}
  e.target.value=''
 }
-function clearSel(){sel=null;shared.picked.value=-5;$('info').hidden=true;highlightZone();invalid()}
+function clearSel(){sel=null;shared.picked.value=-5;$('info').hidden=true;closePhoto();highlightZone();invalid()}
 // Local focus offsets measured from each mapped footprint, then camera azimuth, pitch and frame width.
 const hallEntries={
  '400487945':[29,-6,8,85,11,46],
@@ -66,7 +66,7 @@ function showInfo(d){
  else if(b?.layer==='icons')html+='<small>独立建模 · 位置及尺寸为示意</small>'
  html+='<div class="actions"><button id="look">'+icon('up')+'俯视</button><button id="startAt">'+icon('route')+'从这出发</button></div>'
  if(d.key==='s4'||d.key==='zijing')html=html.replace(/<button id="startAt".*?<\/button>/,'<button id="connect">'+(d.key==='zijing'?'北侧高架':'紫荆桥')+'</button>')
- $('info').innerHTML=html;$('info').hidden=false
+ $('info').innerHTML=html;$('info').hidden=false;addCompare(d)
  if(plates.some(p=>p[1]===d.key)){
    let details=el('button','plateLink');details.textContent='看渲染图';details.onclick=()=>openAlbum(d.key)
    $('info').querySelector('.chip').after(details)
@@ -153,7 +153,7 @@ function resetRoute(){
  for(let k of routeNames){$(k).value='';$(k).querySelector('[value="pin"]')?.remove()}
  $('distance').textContent='';invalid()
 }
-function openRoute(){
+function openRoute(){leavePilot();
  stopTour();clearSel();closeAll();routeState=true;resetRoute();$('route').hidden=false;$('measure').classList.add('on')
 }
 function pointLine(points,r,c,order){
@@ -209,7 +209,7 @@ function showResults(){
 }
 $('search').oninput=showResults;$('search').onfocus=showResults;$('search').onclick=showResults
 $('search').onkeydown=e=>{if(e.key==='Enter'){$('results').querySelector('button')?.click();$('search').blur()}}
-function closeAll(){hideSearch();$('layers').hidden=true;$('options').classList.remove('on');closeRoute()}
+function closeAll(){$('studio').hidden=true;hideSearch();$('layers').hidden=true;$('options').classList.remove('on');closeRoute()}
 $('options').onclick=()=>{let show=$('layers').hidden;closeAll();$('layers').hidden=!show;$('options').classList.toggle('on',show)}
 const names={buildings:'建筑与地标',trees:'乔木与花林',water:'湖泊与泳池',road:'道路与步道',sports:'运动场地',garden:'草地与广场',viaduct:'快速路与紫荆桥',city:'周边建筑',street:'周边街道',labels:'地名标注'}
 function checkLayer(k,on){
@@ -228,7 +228,7 @@ $('time').onclick=()=>{night=!night;shared.night.value=night?1:0;document.body.c
 $('help').onclick=()=>$('about').showModal()
 document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>b.dataset.close==='about'?$('about').close():closeAll())
 document.addEventListener('pointerdown',e=>{if(!e.target.closest('#find'))hideSearch()})
-function manual(){flying=null;active=-1;highlightZone();if(tour&&!paused)$('pause').click()}
+function manual(){leavePilot();flying=null;active=-1;highlightZone();if(tour&&!paused)$('pause').click()}
 $('home').onclick=()=>zone(0)
 $('north').onclick=()=>{const w=active===0?fit(4900):V.w;manual();move({a:0,w},450)}
 $('up').onclick=()=>{const w=active===0?Math.max(fit(4900),W/H*3060):V.w;manual();move({a:0,w,p:V.p>82?47:89.98},530)}
@@ -238,11 +238,11 @@ $('minimap').onclick=e=>{let r=$('minimap').firstElementChild.getBoundingClientR
 function screenRay(x,y){ray.setFromCamera(new T.Vector2(x/W*2-1,1-y/H*2),cam);return ray}
 function hit(x,y,groundOnly=false){
  let list=groundOnly?[meshes.ground]:all.filter(m=>m.visible&&m.name!=='trees')
- return screenRay(x,y).intersectObjects(list,false)[0]
+ return screenRay(x,y).intersectObjects(list.flatMap(o=>o.isGroup?o.children.filter(m=>m.visible):o),false)[0]
 }
 function click(x,y){
  let e=hit(x,y);if(!e)return
- if(e.object===meshes.buildings){
+ if(e.object.parent===meshes.buildings){
   let id=e.object.geometry.getAttribute('datum').getX(e.faceIndex*3)
   choose(groups[id-1].place)
  }else if(e.object===meshes.sports){
@@ -279,20 +279,21 @@ C.onpointermove=e=>{
  pointers.set(e.pointerId,[e.clientX,e.clientY])
  if(Math.hypot(e.clientX-drag.startX,e.clientY-drag.startY)>4)drag.far=true
  if(!drag.far)return
+ if(pilot){pilot.yaw+=dx*.004;pilot.pitch=clamp(pilot.pitch-dy*.004,-1.45,1.45);drag.x=e.clientX;drag.y=e.clientY;invalid();return}
  manual()
  if(pointers.size===2){
    let [[x,y],[a,b]]=[...pointers.values()],r=Math.hypot(x-a,y-b),u=(x+a)/2,v=(y+b)/2
    if(pinch&&r>1){V.w=clamp(V.w*pinch.r/r,16,6600);pan(u-pinch.u,v-pinch.v)}
    pinch={u,v,r}
  }else if(drag.pan)pan(dx,dy)
- else{V.a-=dx*.31;V.p=clamp(V.p+dy*.24,13,89.98)}
+ else{V.a-=dx*.31;V.p=clamp(V.p+dy*.24,photoActive?-37:Math.min(13,V.p),89.98)}
  drag.x=e.clientX;drag.y=e.clientY;endShift();invalid()
 }
-C.onpointerup=e=>{if(drag&&!drag.far&&e.button===0)click(e.clientX,e.clientY);pointers.delete(e.pointerId);drag=null;pinch=null}
+C.onpointerup=e=>{if(!intro&&!pilot&&!photoActive&&drag&&!drag.far&&e.button===0)click(e.clientX,e.clientY);pointers.delete(e.pointerId);drag=null;pinch=null}
 C.onpointercancel=()=>{drag=null;pointers.clear()}
-C.ondblclick=e=>{if(routeState||sel)return;let h=hit(e.clientX,e.clientY,true);if(h){manual();move({x:h.point.x,y:h.point.y,z:h.point.z,w:Math.max(40,V.w*.55)},420)}}
+C.ondblclick=e=>{if(pilot||routeState||sel)return;let h=hit(e.clientX,e.clientY,true);if(h){manual();move({x:h.point.x,y:h.point.y,z:h.point.z,w:Math.max(40,V.w*.55)},420)}}
 C.onwheel=e=>{
- e.preventDefault();manual()
+ e.preventDefault();if(pilot)return;manual()
  const plane=new T.Plane(vec(0,0,1),-V.z),pt=hit(e.clientX,e.clientY,true)?.point||screenRay(e.clientX,e.clientY).ray.intersectPlane(plane,vec())
  let w=clamp(V.w*Math.exp(clamp(e.deltaY*(e.deltaMode===1?.035:.00135),-.5,.5)),16,6600)
  if(pt){V.x=clamp(V.x+(pt.x-V.x)*(1-w/V.w),-2010,2010);V.y=clamp(V.y+(pt.y-V.y)*(1-w/V.w),-1200,1200);if(w<V.w&&pt.z>-25)V.z+=(pt.z-V.z)*(1-w/V.w)}
@@ -300,7 +301,7 @@ C.onwheel=e=>{
 }
 window.addEventListener('keydown',e=>{
  if($('album').open||$('schools').open||$('groundsDialog').open)return
- if(e.key==='Escape'){if($('nickname').open){$('nickname').close();return}if($('about').open){$('about').close();return}closeAll();stopTour();clearSel();$('search').blur();return}
+ if(e.key==='Escape'){if(dismissStudio())return;if($('nickname').open){$('nickname').close();return}if($('about').open){$('about').close();return}closeAll();stopTour();clearSel();$('search').blur();return}
  if(e.target.matches('input,select'))return
  if(e.key==='/'){e.preventDefault();$('search').focus()}
  if(e.key==='='||e.key==='+')zoom(.7)
@@ -308,8 +309,8 @@ window.addEventListener('keydown',e=>{
  if(e.key==='Home')zone(0)
 })
 $('shot').onclick=()=>{
- let p=el('canvas',''),ctx=p.getContext('2d');p.width=C.width;p.height=C.height
- ctx.fillStyle=night?'#233c4d':'#f0f3e9';ctx.fillRect(0,0,p.width,p.height);ctx.drawImage(C,0,0)
+ let p=el('canvas',''),ctx=p.getContext('2d');highRes();p.width=C.width;p.height=C.height
+ ctx.fillStyle=night?'#233c4d':'#f0f3e9';ctx.fillRect(0,0,p.width,p.height);ctx.drawImage(C,0,0);restoreRes()
  ctx.fillStyle=night?'#f2f6e9':'#234639';ctx.font=Math.max(11,p.width/100)+'px Microsoft YaHei';ctx.fillText('华南农业大学 · 五山校区　|　© OpenStreetMap contributors · Overture Maps Foundation',18,p.height-19)
  p.toBlob(blob=>{let a=el('a','');a.href=URL.createObjectURL(blob);a.download='五山校园-'+(sel?.name||'鸟瞰')+'.png';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)})
 }
@@ -378,8 +379,20 @@ function visitLink(){
  else if(key==='schools')$('departments').click()
 }
 window.addEventListener('hashchange',visitLink)
-if(location.hash)visitLink()
+bootStudio();if(location.hash)visitLink()
 $('loading').hidden=true;requestAnimationFrame(frame)
-window.campus={places,meta,focus,choose,zone,rd,routeUpdate,setTime:()=>$('time').click(),get view(){return V},get selected(){return sel},get flying(){return !!flying}}
+window.campus={twin,places,meta,focus,choose,zone,rd,routeUpdate,setTime:()=>$('time').click(),get view(){return V},get selected(){return sel},get flying(){return !!flying}}
 }
-launch().catch(e=>{console.error(e);$('loading').textContent='三维场景加载失败，请使用支持 WebGL 2 的新版 Edge 或 Chrome。'+e.message})
+function fallback(e){
+ console.error(e)
+ document.body.className='no3d'
+ const msg=$('loading')
+ msg.hidden=false;msg.innerHTML='<h2>华南农业大学 · 五山校区</h2><p>当前窗口未能启动三维渲染。可用新版 Edge 或 Chrome 打开，或先浏览下方的校园影像。</p><p><a href="compare.html">看校园对比图</a>　<a href="media/Digital-SCAU-720p.mp4">播放航拍</a>　<a href="?lite">低画质重试</a></p><small></small>'
+ msg.querySelector('small').textContent=e.message||'请检查浏览器是否启用了 WebGL 2。'
+ if(window.localCompare){
+  msg.querySelector('a').href=window.localCompare
+  msg.querySelectorAll('a')[1].hidden=true
+ }
+}
+C.addEventListener('webglcontextlost',()=>fallback(new Error('图形设备连接已中断，请关闭其他大型三维窗口后重试。')))
+launch().catch(fallback)

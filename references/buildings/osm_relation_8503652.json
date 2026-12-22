@@ -1,0 +1,223 @@
+{
+  "sid": "osm:relation:8503652",
+  "key": "8503652",
+  "name": "主区建筑 289",
+  "kind": "教学科研",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "模型编号",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "主区",
+    "center_WGS84_lon_lat": [
+      113.34376754,
+      23.16463382
+    ],
+    "center_local_m": [
+      -951.88,
+      387.165
+    ],
+    "center_UTM49N_m": [
+      739947.12,
+      2563676.165
+    ],
+    "footprint_area_m2": 1186.81,
+    "footprint_principal_axis_grid_deg": 167.83
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -928.23,
+          394.81
+        ],
+        [
+          -933.77,
+          393.61
+        ],
+        [
+          -928.62,
+          370.0
+        ],
+        [
+          -967.93,
+          361.52
+        ],
+        [
+          -975.1,
+          394.44
+        ],
+        [
+          -962.97,
+          397.06
+        ],
+        [
+          -965.83,
+          410.16
+        ],
+        [
+          -949.6,
+          413.66
+        ],
+        [
+          -946.91,
+          401.31
+        ],
+        [
+          -930.42,
+          404.87
+        ],
+        [
+          -928.23,
+          394.81
+        ]
+      ],
+      [
+        [
+          -937.3,
+          376.61
+        ],
+        [
+          -941.17,
+          394.84
+        ],
+        [
+          -965.2,
+          389.78
+        ],
+        [
+          -961.32,
+          371.55
+        ],
+        [
+          -937.3,
+          376.61
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 5,
+  "height_input_m": 18.5,
+  "height_basis": "类型估算",
+  "roof": "程序化屋面，局部有设备体或坡屋盖，实景待核",
+  "window_arrangement": "依据边长与估计层数排列，非逐窗调查",
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 336,
+    "triangles": 710,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -975.564,
+        361.057,
+        20.177
+      ],
+      [
+        -927.766,
+        414.123,
+        44.315
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#f8ecd8",
+      "#587a81",
+      "#ebc9ab",
+      "#eee5d2",
+      "#b0a692",
+      "#b8ab94"
+    ],
+    "base_z_m": 23.99,
+    "modeled_top_from_datum_m": 20.32,
+    "minimum_vertex_offset_to_terrain_m": -3.465,
+    "top_minus_GIS_height_m": 1.82,
+    "bbox_extension_W_S_E_N_m": [
+      0.464,
+      0.463,
+      0.464,
+      0.463
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "857432472",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 2.37,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "871201144",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 9.07,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "871201142",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 9.79,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "871201143",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 16.25,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "693383720",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 19.79,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "871350033",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 19.79,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "林地乔木": 3,
+    "常绿乔木": 3,
+    "黄花风铃木类": 1
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm:relation:8503652",
+      "url": "https://www.openstreetmap.org/relation/8503652",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验，名称为模型编号，层数与高度均按用途或面积估计",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

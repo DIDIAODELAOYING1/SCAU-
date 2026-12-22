@@ -1,0 +1,95 @@
+{
+  "sid": "mark:qilin",
+  "key": "qilin",
+  "name": "启林南运动场",
+  "kind": "运动场",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "场景标记",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": null,
+    "center_WGS84_lon_lat": [
+      113.36344242,
+      23.16138607
+    ],
+    "center_local_m": [
+      1069.0,
+      60.0
+    ],
+    "center_UTM49N_m": [
+      741968.0,
+      2563349.0
+    ]
+  },
+  "footprint_local_m": null,
+  "geography_source": "上游标记与本版索引",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": null,
+  "height_input_m": null,
+  "height_basis": null,
+  "roof": null,
+  "window_arrangement": null,
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": "蓝色跑道与红色弯道内区。西侧设绿色阶梯，东侧是计分屏、跳远道和球场。",
+  "mesh": {
+    "group": 46,
+    "triangles": 13060,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        1015.256,
+        -30.173,
+        -9.393
+      ],
+      [
+        1124.004,
+        150.972,
+        8.237
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#fff9e5",
+      "#dee0da",
+      "#477671",
+      "#528893",
+      "#485c5d",
+      "#b2aca1"
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": "启林南路",
+      "osm_id": "205491390",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 55.59,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {},
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": false
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "upstream",
+      "url": "https://github.com/DIDIAODELAOYING1/SCAU-/tree/1cddf672192387042fe53b8130649b08d68dd844/work/prepare.py",
+      "status": "沿用上游场景标记"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

@@ -1,0 +1,193 @@
+{
+  "sid": "osm:way:205502525",
+  "key": "205502525",
+  "name": "泰山宿舍区23号楼",
+  "kind": "学生公寓",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "OSM 地址",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "泰山",
+    "center_WGS84_lon_lat": [
+      113.3657255,
+      23.1564858
+    ],
+    "center_local_m": [
+      1311.652,
+      -478.994
+    ],
+    "center_UTM49N_m": [
+      742210.652,
+      2562810.006
+    ],
+    "footprint_area_m2": 644.45,
+    "footprint_principal_axis_grid_deg": 88.44
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          1299.03,
+          -470.31
+        ],
+        [
+          1334.61,
+          -469.34
+        ],
+        [
+          1334.8,
+          -476.18
+        ],
+        [
+          1329.84,
+          -476.32
+        ],
+        [
+          1329.97,
+          -480.97
+        ],
+        [
+          1321.39,
+          -481.2
+        ],
+        [
+          1321.59,
+          -488.63
+        ],
+        [
+          1292.18,
+          -489.43
+        ],
+        [
+          1291.83,
+          -476.62
+        ],
+        [
+          1299.19,
+          -476.43
+        ],
+        [
+          1299.03,
+          -470.31
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 6,
+  "height_input_m": 19.8,
+  "height_basis": "类型估算",
+  "roof": "程序化屋面，局部有设备体或坡屋盖，实景待核",
+  "window_arrangement": "依据边长与估计层数排列，非逐窗调查",
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 77,
+    "triangles": 420,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        1291.43,
+        -490.68,
+        -6.39
+      ],
+      [
+        1335.201,
+        -468.174,
+        16.472
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#5a7a80",
+      "#f8ecd8",
+      "#f5e5ca",
+      "#b0a692",
+      "#e2d4c1",
+      "#6e8b8e"
+    ],
+    "base_z_m": -5.16,
+    "modeled_top_from_datum_m": 21.63,
+    "minimum_vertex_offset_to_terrain_m": -1.032,
+    "top_minus_GIS_height_m": 1.83,
+    "bbox_extension_W_S_E_N_m": [
+      0.4,
+      1.25,
+      0.401,
+      1.166
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "603105947",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 2.14,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "603105948",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 5.09,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "603105946",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 6.32,
+      "bridge": false
+    },
+    {
+      "name": "紫荆路",
+      "osm_id": "853584756",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 16.68,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "865561500",
+      "class_OSM": "path",
+      "width_m": 2.3,
+      "centerline_distance_m": 26.57,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "林地乔木": 1,
+    "常绿乔木": 3,
+    "紫荆类": 1
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm:way:205502525",
+      "url": "https://www.openstreetmap.org/way/205502525",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验，层数与高度均按用途或面积估计",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

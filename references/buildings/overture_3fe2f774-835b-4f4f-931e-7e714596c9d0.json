@@ -1,0 +1,133 @@
+{
+  "sid": "overture:3fe2f774-835b-4f4f-931e-7e714596c9d0",
+  "key": "overture:3fe2f774-835b-4f4f-931e-7e714596c9d0",
+  "name": "启林建筑 652",
+  "kind": "其他建筑",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "模型编号",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "启林",
+    "center_WGS84_lon_lat": [
+      113.36739408,
+      23.16502043
+    ],
+    "center_local_m": [
+      1467.182,
+      469.146
+    ],
+    "center_UTM49N_m": [
+      742366.182,
+      2563758.146
+    ],
+    "footprint_area_m2": 54.07,
+    "footprint_principal_axis_grid_deg": 6.55
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          1464.26,
+          463.44
+        ],
+        [
+          1465.63,
+          475.37
+        ],
+        [
+          1470.1,
+          474.85
+        ],
+        [
+          1468.74,
+          462.93
+        ],
+        [
+          1464.26,
+          463.44
+        ]
+      ]
+    ]
+  },
+  "geography_source": "Overture Maps",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 1,
+  "height_input_m": 3.4,
+  "height_basis": "类型估算",
+  "roof": "程序化屋面，局部有设备体或坡屋盖，实景待核",
+  "window_arrangement": "依据边长与估计层数排列，非逐窗调查",
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 694,
+    "triangles": 36,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        1463.828,
+        462.498,
+        -10.268
+      ],
+      [
+        1470.532,
+        475.803,
+        -6.163
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#cc946f",
+      "#b0a692",
+      "#f1dbc0"
+    ],
+    "base_z_m": -9.56,
+    "modeled_top_from_datum_m": 3.4,
+    "minimum_vertex_offset_to_terrain_m": -0.505,
+    "top_minus_GIS_height_m": 0.0,
+    "bbox_extension_W_S_E_N_m": [
+      0.432,
+      0.432,
+      0.432,
+      0.433
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": "稻香四街",
+      "osm_id": "969710189",
+      "class_OSM": "living_street",
+      "width_m": 5.4,
+      "centerline_distance_m": 125.33,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 4,
+    "林地乔木": 1
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "overture:3fe2f774-835b-4f4f-931e-7e714596c9d0",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验，名称为模型编号，层数与高度均按用途或面积估计",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

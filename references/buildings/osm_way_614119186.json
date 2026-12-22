@@ -1,0 +1,193 @@
+{
+  "sid": "osm:way:614119186",
+  "key": "614119186",
+  "name": "艺术学院音乐楼",
+  "kind": "教学科研",
+  "aliases": "11号楼 / 音乐楼 / 琴房",
+  "unit": null,
+  "name_basis": "校方资料与地图对照",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "主区",
+    "center_WGS84_lon_lat": [
+      113.34561667,
+      23.16229851
+    ],
+    "center_local_m": [
+      -758.331,
+      131.541
+    ],
+    "center_UTM49N_m": [
+      740140.669,
+      2563420.541
+    ],
+    "footprint_area_m2": 753.03,
+    "footprint_principal_axis_grid_deg": 88.68
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -787.45,
+          137.41
+        ],
+        [
+          -729.41,
+          138.75
+        ],
+        [
+          -729.13,
+          126.43
+        ],
+        [
+          -752.5,
+          125.88
+        ],
+        [
+          -752.44,
+          123.1
+        ],
+        [
+          -765.89,
+          122.8
+        ],
+        [
+          -765.96,
+          125.58
+        ],
+        [
+          -787.15,
+          125.08
+        ],
+        [
+          -787.45,
+          137.41
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 4,
+  "height_input_m": 16.1,
+  "height_basis": "资料与外观估算",
+  "roof": null,
+  "window_arrangement": null,
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 134,
+    "triangles": 6072,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -787.834,
+        120.855,
+        23.375
+      ],
+      [
+        -728.746,
+        139.134,
+        42.383
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#fff6e5",
+      "#f2cb79",
+      "#eaeae1",
+      "#99a7a9",
+      "#426274",
+      "#526f79"
+    ],
+    "base_z_m": 23.99,
+    "modeled_top_from_datum_m": 18.39,
+    "minimum_vertex_offset_to_terrain_m": -0.41,
+    "top_minus_GIS_height_m": 2.29,
+    "bbox_extension_W_S_E_N_m": [
+      0.384,
+      1.945,
+      0.384,
+      0.384
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "875393847",
+      "class_OSM": "steps",
+      "width_m": 2.8,
+      "centerline_distance_m": 5.62,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "755197933",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 11.33,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "852603750",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 14.29,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "875393844",
+      "class_OSM": "steps",
+      "width_m": 2.8,
+      "centerline_distance_m": 20.04,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "875393846",
+      "class_OSM": "steps",
+      "width_m": 2.8,
+      "centerline_distance_m": 20.04,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "875393845",
+      "class_OSM": "steps",
+      "width_m": 2.8,
+      "centerline_distance_m": 20.12,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 8,
+    "林地乔木": 2,
+    "紫荆类": 1
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm:way:614119186",
+      "url": "https://www.openstreetmap.org/way/614119186",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

@@ -113,6 +113,9 @@ for i,t in P.items():
         d.update(name=n,name_src='OSM 附近地点匹配',kind='教学科研')
     elif n!=d['name'] and n not in d['aliases']:d['aliases'].append(n)
 academic_sites.update(matches)
+# 693383712 is explicitly a shelter in greater.osm. Its name remains a hypothesis.
+matches['693383712'][1].update(name='稻香草海南亭 · 华瑞亭推定',kind='校园地标',
+    levels=1,height_m=5.0,height_src='亭体估算',name_src='校方描述与地图位置推定',aliases=['华瑞亭'])
 matches['205495150'][1].update(name='泰山运动场主席台',kind='体育',levels=1,height_m=15.8,height_src='照片和形态估算',name_src='校方与地图对照',aliases=['泰山看台','东区主席台'])
 for b,rec in builds:
     if rec['sid'] in {'overture:f87a8ee6-47b4-4da3-be30-27700d3f4617','overture:fbd1057b-2aa3-43d7-baf4-01dfb48addb8'}:
@@ -181,6 +184,7 @@ for i,n,x,y,v,a,k,story in [
     ('southgate','南门牌坊',-123.78,-653.21,45,4,'校门','茶山牌坊位于综合体育馆西侧。前后两排石柱形成五个开间，柱顶和云板依据不同时期的照片简化。'),
     ('westgate','西南门',-676.47,-594.95,116,20,'校门','邻近地铁五山站，沿主路向北可到洪泽湖和红满堂。'),
     ('clock','泰山钟楼',656,-660,103,46,'地标','教四西侧的高塔，钟盘和塔身比例按照片估算。'),
+    ('bull','力耕不息 · 铜牛',-614,-388,12,24,'地标','又名拓荒牛。依据校巴说明和照片机位估放于鄱阳路北侧。校方手册另称北门，须现场确认。'),
     ('bell','钟亭',-1011.84,-208.43,78,20,'地标','绿瓦黄脊的六角亭，位于老建筑群旁。'),
     ('lawn','稻香草海',-485,-415,334,10,'草坪','行政楼南面的草地。以紫荆和黄花风铃木点缀周边步道。'),
     ('poyang','鄱阳湖',-399,-540,299,-12,'湖泊','儒园和儒亭分布在湖畔。'),

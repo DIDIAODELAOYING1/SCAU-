@@ -1,0 +1,137 @@
+[
+ {
+  "key": "brick",
+  "name": "红砖",
+  "tile_m": 2.88,
+  "amplitude_m": 0.005,
+  "roughness": 0.78,
+  "metalness": 0,
+  "atlasIndex": 0
+ },
+ {
+  "key": "tile",
+  "name": "绿色琉璃瓦",
+  "tile_m": 2.88,
+  "amplitude_m": 0.028,
+  "roughness": 0.31,
+  "metalness": 0,
+  "atlasIndex": 1
+ },
+ {
+  "key": "slate",
+  "name": "灰瓦",
+  "tile_m": 2.88,
+  "amplitude_m": 0.023,
+  "roughness": 0.63,
+  "metalness": 0,
+  "atlasIndex": 2
+ },
+ {
+  "key": "concrete",
+  "name": "浅色混凝土",
+  "tile_m": 2.88,
+  "amplitude_m": 0.003,
+  "roughness": 0.76,
+  "metalness": 0,
+  "atlasIndex": 3
+ },
+ {
+  "key": "cement",
+  "name": "水泥路面",
+  "tile_m": 2.88,
+  "amplitude_m": 0.006,
+  "roughness": 0.8,
+  "metalness": 0,
+  "atlasIndex": 4
+ },
+ {
+  "key": "asphalt",
+  "name": "沥青",
+  "tile_m": 2.88,
+  "amplitude_m": 0.005,
+  "roughness": 0.87,
+  "metalness": 0,
+  "atlasIndex": 5
+ },
+ {
+  "key": "paver",
+  "name": "步道砖",
+  "tile_m": 2.88,
+  "amplitude_m": 0.007,
+  "roughness": 0.76,
+  "metalness": 0,
+  "atlasIndex": 6
+ },
+ {
+  "key": "granite",
+  "name": "花岗石",
+  "tile_m": 2.88,
+  "amplitude_m": 0.002,
+  "roughness": 0.42,
+  "metalness": 0,
+  "atlasIndex": 7
+ },
+ {
+  "key": "metal",
+  "name": "金属栏杆",
+  "tile_m": 2.88,
+  "amplitude_m": 0.0006,
+  "roughness": 0.32,
+  "metalness": 0.9,
+  "atlasIndex": 8
+ },
+ {
+  "key": "glass",
+  "name": "幕墙玻璃",
+  "tile_m": 2.88,
+  "amplitude_m": 0.0002,
+  "roughness": 0.13,
+  "metalness": 0,
+  "atlasIndex": 9
+ },
+ {
+  "key": "water",
+  "name": "水面",
+  "tile_m": 2.88,
+  "amplitude_m": 0.023,
+  "roughness": 0.084,
+  "metalness": 0,
+  "atlasIndex": 10
+ },
+ {
+  "key": "grass",
+  "name": "草地",
+  "tile_m": 2.88,
+  "amplitude_m": 0.019,
+  "roughness": 0.86,
+  "metalness": 0,
+  "atlasIndex": 11
+ },
+ {
+  "key": "dirt",
+  "name": "泥土",
+  "tile_m": 2.88,
+  "amplitude_m": 0.009,
+  "roughness": 0.94,
+  "metalness": 0,
+  "atlasIndex": 12
+ },
+ {
+  "key": "bark",
+  "name": "树皮",
+  "tile_m": 2.88,
+  "amplitude_m": 0.018,
+  "roughness": 0.85,
+  "metalness": 0,
+  "atlasIndex": 13
+ },
+ {
+  "key": "leaf",
+  "name": "叶脉",
+  "tile_m": 2.88,
+  "amplitude_m": 0.007,
+  "roughness": 0.57,
+  "metalness": 0,
+  "atlasIndex": 14
+ }
+]

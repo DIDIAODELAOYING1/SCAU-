@@ -9,92 +9,22 @@ async function launch(){
 const raw=atob($('payload').textContent.trim()),bytes=new Uint8Array(raw.length)
 for(let j=0;j<raw.length;j++)bytes[j]=raw.charCodeAt(j)
 $('payload').remove()
+if(!window.DecompressionStream)throw Error('浏览器缺少 gzip 解码支持，请使用新版 Edge 或 Chrome。')
 const data=await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
 const len=new DataView(data).getUint32(0,true),meta=JSON.parse(new TextDecoder().decode(new Uint8Array(data,4,len)))
 const scene=new T.Scene(), cam=new T.PerspectiveCamera(),ray=new T.Raycaster(),rd=new T.WebGLRenderer({canvas:C,alpha:true,antialias:true,preserveDrawingBuffer:true,powerPreference:'high-performance'})
 cam.up.set(0,0,1);rd.setClearColor(0,0);rd.autoClear=true
 const loader=new T.TextureLoader(), [ao,plinth,glow]=await Promise.all(['__AO__','__BASE__','__GLOW__'].map(s=>loader.loadAsync('data:image/png;base64,'+s)))
-const smSize=Math.min(innerWidth<760?3072:6144,rd.capabilities.maxTextureSize),lightCam=new T.OrthographicCamera(-1600,1600,1600,-1600,20,7500)
+const lite=new URLSearchParams(location.search).has('lite')
+const smSize=Math.min(lite?1024:innerWidth<760?2048:4096,rd.capabilities.maxTextureSize),lightCam=new T.OrthographicCamera(-1600,1600,1600,-1600,20,7500)
 const sm=new T.WebGLRenderTarget(smSize,smSize,{depthTexture:new T.DepthTexture(smSize,smSize,T.UnsignedIntType)})
 const sun=vec(-.66,-.55,1.02).normalize(),dmat=new T.MeshBasicMaterial({side:T.DoubleSide})
 let sunMatrix=new T.Matrix4(),night=false,dirty=true,shadeDirty=true,labels=true,sel=null,flying=null,tour=false,paused=false,active=0,routeState=false,measuring=0
 const shared={shade:{value:sm.depthTexture},sunMatrix:{value:sunMatrix},light:{value:sun},ao:{value:ao},night:{value:0},heat:{value:0},size:{value:smSize},picked:{value:-5},fade:{value:1},showAO:{value:1}}
 shared.glow={value:glow}
-const material=new T.ShaderMaterial({uniforms:shared,side:T.DoubleSide,
-vertexShader:`attribute vec3 tint;attribute vec3 datum;
-varying vec3 wp;varying vec3 albedo;varying vec3 info;
-void main(){wp=position;albedo=tint;info=datum;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`,
-fragmentShader:`
-varying vec3 wp; varying vec3 albedo; varying vec3 info;
-uniform float size,night,heat,picked,fade,showAO;
-uniform vec3 light;uniform sampler2D shade,ao,glow;uniform mat4 sunMatrix;
-float shadow(vec3 p, float bias){
-vec3 q=(sunMatrix*vec4(p,1.)).xyz*.5+.5;
-if(min(min(q.x,q.y),min(1.-q.x,1.-q.y))<.002)return 1.;
-float sum=0.;
-for(int i=-1;i<=1;i++)for(int j=-1;j<=1;j++){
-float z=texelFetch(shade,ivec2(q.xy*size)+ivec2(i,j),0).r;
-sum+=step(q.z-bias,z);
-}
-return sum/9.;
-}
-void main(){
-vec3 n=normalize(cross(dFdx(wp),dFdy(wp)));float facing=dot(n,light),b=max(0.,facing);
-float lit=shadow(wp,(.48+2.2*sqrt(max(0.,1.-b*b))/max(b,.14))*fade);
-vec3 color=albedo;
-if(info.x>0. && heat>.5)color=mix(vec3(1.,.884,.56),vec3(.72,.18,.12),clamp((info.y-5.)/34.,0.,1.));
-float contact=1.;
-if(info.z>0.)contact=mix(1.,texture2D(ao,wp.xy/vec2(4320.,2640.)+.5).r,showAO);
-vec3 ambient=vec3(.594,.654,.723)+.077*n.z;
-vec3 base=color*(ambient+vec3(.47,.418,.328)*b*lit)*contact;
-if(info.z>1.5&&info.z<2.5)base=base*(.97+.028*sin(wp.y*2.+.9*sin(wp.x*.5)))+vec3(.02,.05,.05)*lit;
-if(info.z>2.5)base=color*(vec3(.58,.666,.708)+vec3(.56,.52,.41)*b*lit+.03*n.z);
-if(night>.0){
-vec3 dusk=base*vec3(.37,.52,.65)+vec3(.025,.047,.092);
-float lightpool=texture2D(glow,wp.xy/vec2(4320.,2640.)+.5).r;
-dusk+=vec3(.63,.335,.088)*lightpool*(info.z>2.5?.26:1.);
-if(color.r>.995&&abs(color.g-.87)<.02&&abs(color.b-.54)<.025)dusk=vec3(1.,.87,.5);
-if(info.x>0. && abs(n.z)<.6 && color.b>color.r+.05 && color.g>.37 && color.r<.58 && heat<.5){
-float ran=fract(sin(dot(floor(wp/vec3(5.,5.,3.6)),vec3(1.22,3.54,12.13)))*1301.65);
-if(ran>.44)dusk=mix(vec3(.99,.63,.28),vec3(1.,.89,.62),ran);
-}
-base=mix(base,dusk,night);
-}
-if(abs(info.x-picked)<.25)base=mix(base,vec3(1.,.79,.31),.11);
-gl_FragColor=vec4(base,1.);
-}`})
-let offset=4+len
-const sets={},pickedList=[],groups=meta.groups
-groups.forEach((g,k)=>{
- g.offset=offset;offset+=g.n*40;g.num=k+1
- let key=g.layer
- if(key==='icons')key='buildings'
- ;(sets[key]??=[]).push(g)
-})
-const meshes={},casters=[],all=[]
-for(let [key,gg] of Object.entries(sets)){
- const n=gg.reduce((s,g)=>s+g.n,0),geo=new T.BufferGeometry(),pos=new Float32Array(n*9),tint=new Uint8Array(n*9),id=new Float32Array(n*9)
- let off=0,flag=key==='trees'?3:key==='water'?2:['buildings','viaduct','city'].includes(key)?0:1
- for(let g of gg){
-   pos.set(new Float32Array(data,g.offset,g.n*9),off*9)
-   let col=new Uint8Array(data,g.offset+g.n*36,g.n*4)
-   for(let i=0;i<g.n;i++){
-    for(let j=0;j<3;j++){
-      let a=(off+i)*9+3*j
-      tint[a]=col[4*i];tint[a+1]=col[4*i+1];tint[a+2]=col[4*i+2]
-      id[a]=key==='buildings'||key==='sports'||g.key==='qilinfield'?g.num:0;id[a+1]=g.height_m||0;id[a+2]=flag
-    }
-   }
-   off+=g.n
- }
- geo.setAttribute('position',new T.BufferAttribute(pos,3));geo.setAttribute('tint',new T.BufferAttribute(tint,3,true));geo.setAttribute('datum',new T.BufferAttribute(id,3))
- const o=new T.Mesh(geo,material);o.name=key;o.geometry.computeBoundingSphere();meshes[key]=o;scene.add(o);all.push(o)
- if(['buildings','trees','city','viaduct'].includes(key)){casters.push(o);o.layers.enable(1)}
- if(key==='buildings')pickedList.push(o)
-}
-const floor=new T.Mesh(new T.PlaneGeometry(4320,2640),new T.MeshBasicMaterial({map:plinth,transparent:true,alphaMap:plinth,opacity:.34,color:0x35534a,depthWrite:false}))
-floor.position.set(13,15,-71);scene.add(floor)
-lightCam.layers.set(1)
+const compact=lite||innerWidth<740||navigator.deviceMemory<=4
+const auditMode=new URLSearchParams(location.search).has('audit')
+/*V2_SCENE*/
 const marks=meta.marks,lookup=new Map(marks.map(d=>[d.key,d])),places=[]
 for(let d of sets.buildings){
  let q=lookup.get(d.key||d.osm_id)
@@ -107,7 +37,7 @@ for(const q of meta.courts){lookup.set(q.key,q);places.push(q)}
 places.unshift(...marks)
 $('treecount').textContent=meta.trees.toLocaleString()
 $('citycount').textContent=meta.cityCount
-const extraNames={taishan:'泰山操场 泰山区运动场 东区运动场 东区操场 泰山足球场 泰山田径场 泰山看台',huashan:'华山操场 华山区运动场 华山足球场 华山田径场',liuyi:'六一操场 燕山运动场 六一区运动场 燕山操场 六一足球场 六一田径场',qilin:'启林操场 启林南操场 启林运动场 启林南足球场 蓝色跑道 启林南田径场',nonglin:'农林讲习所 农业讲习所 農林講習所 门楼 农讲所',qilinfield:'启林北实验田 启林北农场 试验田 实验田 农学院教学科研基地 农事训练中心农学站 智慧小院',zijing:'泰山大桥 紫荆大桥 高架桥 树木园到泰山 泰山桥 华南快速路跨线桥',s4:'华南快速路高架桥 华南快速干线 高架 立交 S4',317102401:'西园食堂 西园三楼',360207032:'华农酸奶馆 航天稻田 六气本草花境',canopy:'林荫道 竹柏',solarterms:'24节气',bauhinia:'花海 紫荆花',southgate:'正门 茶山牌坊 南门',westgate:'地铁口 西南门',ningyin:'宁荫湖',xihu:'星湖',zhaoyang:'邵阳湖',poyang:'鄱阳湖',lawn:'行政楼草坪',1492101744:'竞赛馆 体育中心 奥冠体育 华农体育馆 华农综合体育馆',614119155:'五号楼 5号楼 校史展览馆',360701428:'国立中山大学天文台'}
+const extraNames={taishan:'泰山操场 泰山区运动场 东区运动场 东区操场 泰山足球场 泰山田径场 泰山看台',huashan:'华山操场 华山区运动场 华山足球场 华山田径场',liuyi:'六一操场 燕山运动场 六一区运动场 燕山操场 六一足球场 六一田径场',qilin:'启林操场 启林南操场 启林运动场 启林南足球场 蓝色跑道 启林南田径场',nonglin:'农林讲习所 农业讲习所 農林講習所 门楼 农讲所',qilinfield:'启林北实验田 启林北农场 试验田 实验田 农学院教学科研基地 农事训练中心农学站 智慧小院',zijing:'泰山大桥 紫荆大桥 高架桥 树木园到泰山 泰山桥 华南快速路跨线桥',s4:'华南快速路高架桥 华南快速干线 高架 立交 S4',317102401:'西园食堂 西园三楼',360207032:'华农酸奶馆 航天稻田 六气本草花境',canopy:'林荫道 竹柏',solarterms:'24节气',bauhinia:'花海 紫荆花',205485830:'丁颖礼堂 教六',bull:'拓荒牛 铜牛',southgate:'正门 茶山牌坊 南门',westgate:'地铁口 西南门',ningyin:'宁荫湖',xihu:'星湖',zhaoyang:'邵阳湖',poyang:'鄱阳湖',lawn:'行政楼草坪',1492101744:'竞赛馆 体育中心 奥冠体育 华农体育馆 华农综合体育馆',614119155:'五号楼 5号楼 校史展览馆',360701428:'国立中山大学天文台'}
 places.forEach((d,i)=>{d.idx=i;d.keywords=[d.name,d.aliases,extraNames[d.key],d.src?.name,d.src?.zone,d.src?.kind,d.src?.osm_id].join(' ').replaceAll(' ','').toLowerCase()})
 let W,H,V={x:0,y:0,z:4,a:12,p:48,w:3550}
 const zones=[['全校',0,-118,4900,5,48],['主区',-466,-28,2200,8,52],['华山',-1135,140,1050,12,49],['六一',-85,491,915,-7,48],['启林',1092,287,1170,12,54],['泰山',966,-599,1180,-8,51]]
@@ -115,24 +45,25 @@ function fit(w){return w*Math.max(1,W/H*.51)}
 function state(k){let [n,x,y,w,a,p]=zones[k];if(k===0&&W/H<.8)return {x:115,y:42,z:4,a:88,p:58,w:Math.max(3100,W/H*5500)};if(k===1)w=Math.max(2280,W/H*1540);return {x,y,z:4,a,p,w:fit(w)}}
 function resize(){
  W=innerWidth;H=innerHeight
- rd.setPixelRatio(Math.min(Math.max(devicePixelRatio,1.25),2));rd.setSize(W,H,false);if(active>=0&&!tour&&!sel)V=state(active)
+ rd.setPixelRatio(lite?.72:Math.min(Math.max(devicePixelRatio,1.0),compact?1.5:1.25));rd.setSize(W,H,false);if(active>=0&&!tour&&!sel)V=state(active)
  dirty=shadeDirty=true
 }
 resize();window.onresize=resize
 function invalid(){dirty=true}
 function move(q,duration=850){
- let end={...V,...q};end.a=V.a+((end.a-V.a)%360+540)%360-180
+ leavePilot();let end={...V,...q};end.a=V.a+((end.a-V.a)%360+540)%360-180
  flying={end,start:{...V},time:performance.now(),duration};invalid()
 }
 function updateCamera(){
+ if(pilot){updateEye();return}
  const a=V.a*rad,p=V.p*rad,w=V.w,dist=w*(1.13+.72*clamp((w-260)/2000,0,1)),aspect=W/H
- cam.aspect=aspect;cam.fov=2*Math.atan(w/2/aspect/dist)/rad
+ cam.aspect=aspect;cam.fov=2*Math.atan(w/2/(photoActive?Math.min(aspect,compareAspect):aspect)/dist)/rad
  cam.near=Math.max(.15,dist*.026);cam.far=Math.max(5500,dist*2.4)
  cam.position.set(V.x+dist*Math.cos(p)*Math.sin(a),V.y-dist*Math.cos(p)*Math.cos(a),V.z+dist*Math.sin(p))
  cam.lookAt(V.x,V.y,V.z);cam.updateProjectionMatrix();cam.updateMatrixWorld()
 }
 function shadows(){
- const r=V.w>1650?2460:Math.max(V.w*1.12,190),p=V.w>1650?vec(0,0,0):vec(V.x,V.y,0)
+ const r=V.w>1650?2460:Math.max(V.w*1.24,132),p=V.w>1650?vec(0,0,0):vec(V.x,V.y,0)
  lightCam.up.set(0,0,1);lightCam.position.copy(p).addScaledVector(sun,3700);lightCam.lookAt(p)
  Object.assign(lightCam,{left:-r,right:r,top:r,bottom:-r});lightCam.updateProjectionMatrix();lightCam.updateMatrixWorld()
  sunMatrix.multiplyMatrices(lightCam.projectionMatrix,lightCam.matrixWorldInverse)
@@ -170,13 +101,15 @@ function updateOverlay(){
  if(!$('minimap').hidden){
  let c=$('minimap').firstElementChild.getContext('2d');c.clearRect(0,0,306,164);c.save();c.translate(153,78);c.scale(.092,-.092)
  for(let p of meta.outline){c.beginPath();for(let u of p)c.lineTo(...u);c.closePath();c.fillStyle='#c9ddbe';c.fill();c.lineWidth=9;c.strokeStyle='#7aab8a';c.stroke()}
+ c.lineWidth=7;c.strokeStyle='#f6f8eb';c.beginPath();for(const path of meta.roads){c.moveTo(...path[0]);for(const pt of path)c.lineTo(...pt)}c.stroke()
+ for(const ring of meta.water){c.fillStyle='#78a7b1';c.beginPath();for(const xy of ring)c.lineTo(...xy);c.fill()}
  c.translate(V.x,V.y);c.rotate(V.a*rad);c.lineWidth=18;c.strokeStyle='#bc623b';c.strokeRect(-V.w*.4,-V.w*H/W*.38,V.w*.8,V.w*H/W*.76);c.fillStyle='#ae4c28';c.beginPath();c.arc(0,0,30,0,7);c.fill();c.restore()
  }
 }
 let last=0
 function frame(now){
  requestAnimationFrame(frame)
- if(flying){
+ tick(now);if(flying){
   let {start,end,time,duration}=flying,u=clamp((now-time)/duration,0,1),k=u*u*(3-2*u)
   for(let j in V)V[j]=j==='w'?Math.exp(Math.log(start.w)*(1-k)+Math.log(end.w)*k):start[j]+(end[j]-start[j])*k
   if(u>=1){flying=null;shadeDirty=true}
@@ -184,6 +117,6 @@ function frame(now){
  }else if(tour&&!paused){V.a+=Math.min(80,now-last)*.0028;invalid()}
  last=now
  if(!dirty)return
- updateCamera();if(shadeDirty)shadows()
- rd.render(scene,cam);updateOverlay();dirty=false
+ updateCamera();renderWorld(now)
+ rd.render(scene,cam);if(!intro&&!pilot)updateOverlay();dirty=false
 }

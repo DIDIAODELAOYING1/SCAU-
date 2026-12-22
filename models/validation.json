@@ -1,0 +1,83 @@
+{
+  "blender": "5.3.0",
+  "blendSHA256": "b8ae0924b06b11d45c09d02bbf17d2221f7a27ff54d67089e664de03329202c8",
+  "scene": "华南农业大学 · 五山校区",
+  "packedImages": 33,
+  "cameras": 62,
+  "glb": [
+    {
+      "file": "Digital-SCAU.glb",
+      "sha256": "67999f8be8fe61f9016cc5f989f51b8d85fcc1a4799f4d2830bdd6b568ab3541",
+      "primitives": 1749,
+      "displayedTriangles": 12897494,
+      "embeddedJpegs": 33
+    },
+    {
+      "file": "07_紫荆桥.glb",
+      "sha256": "96592db310a3e7c6a77a15259e8cc7500fa6066dadfe3bb79b3de45348e5ff8a",
+      "primitives": 5,
+      "displayedTriangles": 22894,
+      "embeddedJpegs": 12
+    },
+    {
+      "file": "08_教六与丁颖礼堂.glb",
+      "sha256": "900745c152edfe034079773e33deea9f1aba4fb2711b817217f35e62baaf8283",
+      "primitives": 4,
+      "displayedTriangles": 22548,
+      "embeddedJpegs": 9
+    },
+    {
+      "file": "04_红满堂.glb",
+      "sha256": "b1b099b071a250d4504241772d5513bd727ae19a6a4882adafb53c7a0ea4a727",
+      "primitives": 3,
+      "displayedTriangles": 25114,
+      "embeddedJpegs": 6
+    },
+    {
+      "file": "03_五号楼校史馆.glb",
+      "sha256": "76a0bb206964cd2b5cc896c6a1fe62bc1e7e545723cdb1f7170581f64185a99f",
+      "primitives": 4,
+      "displayedTriangles": 43860,
+      "embeddedJpegs": 9
+    },
+    {
+      "file": "01_行政楼.glb",
+      "sha256": "7a7abf2deabd73714ee3ef995dac37442c45a07d0eb9a59fa0ea4a05e7220653",
+      "primitives": 6,
+      "displayedTriangles": 100824,
+      "embeddedJpegs": 15
+    },
+    {
+      "file": "05_图书馆总馆.glb",
+      "sha256": "e3572cb3331ed87a57f4015c7b02824bc24eac7ac4521895efd176c5c33bb158",
+      "primitives": 3,
+      "displayedTriangles": 20696,
+      "embeddedJpegs": 9
+    },
+    {
+      "file": "09_力耕不息铜牛.glb",
+      "sha256": "a17305a9786eacd708f432bf6c544b7a45938df4e9a547b6d42ccc6fbfeff31d",
+      "primitives": 2,
+      "displayedTriangles": 8232,
+      "embeddedJpegs": 3
+    },
+    {
+      "file": "02_南门牌坊.glb",
+      "sha256": "afb2dec97c5fcf79beec7aacfeac76466860808d1804055ab79284bb87971571",
+      "primitives": 3,
+      "displayedTriangles": 36780,
+      "embeddedJpegs": 9
+    },
+    {
+      "file": "06_泰山钟楼.glb",
+      "sha256": "1a529d7e5c95e9a2501025852272fd5514be4280ccf25800ed6186b9e2beabc4",
+      "primitives": 3,
+      "displayedTriangles": 1468,
+      "embeddedJpegs": 6
+    }
+  ],
+  "flight": {
+    "samples": 13,
+    "maxAnchorError_m": 0.0011688797916435845
+  }
+}

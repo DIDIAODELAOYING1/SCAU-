@@ -1,0 +1,129 @@
+{
+  "sid": "overture:d080bc9d-e15d-4c0c-8853-130e87b24a51",
+  "key": "overture:d080bc9d-e15d-4c0c-8853-130e87b24a51",
+  "name": "泰山建筑 380",
+  "kind": "其他建筑",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "模型编号",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "泰山",
+    "center_WGS84_lon_lat": [
+      113.35959007,
+      23.1550164
+    ],
+    "center_local_m": [
+      685.877,
+      -651.951
+    ],
+    "center_UTM49N_m": [
+      741584.877,
+      2562637.049
+    ],
+    "footprint_area_m2": 38.65,
+    "footprint_principal_axis_grid_deg": 135.19
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          686.26,
+          -656.29
+        ],
+        [
+          681.36,
+          -652.06
+        ],
+        [
+          685.91,
+          -647.54
+        ],
+        [
+          690.19,
+          -651.98
+        ],
+        [
+          686.26,
+          -656.29
+        ]
+      ]
+    ]
+  },
+  "geography_source": "Overture Maps",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 1,
+  "height_input_m": 3.4,
+  "height_basis": "类型估算",
+  "roof": "程序化屋面，局部有设备体或坡屋盖，实景待核",
+  "window_arrangement": "依据边长与估计层数排列，非逐窗调查",
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 426,
+    "triangles": 24,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        680.786,
+        -656.833,
+        15.899
+      ],
+      [
+        690.725,
+        -646.984,
+        19.299
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#65a59b",
+      "#f1dbc0"
+    ],
+    "base_z_m": 15.9,
+    "modeled_top_from_datum_m": 3.4,
+    "minimum_vertex_offset_to_terrain_m": 0.2,
+    "top_minus_GIS_height_m": 0.0,
+    "bbox_extension_W_S_E_N_m": [
+      0.574,
+      0.543,
+      0.535,
+      0.556
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "957193786",
+      "class_OSM": "steps",
+      "width_m": 2.8,
+      "centerline_distance_m": 1.97,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {},
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "overture:d080bc9d-e15d-4c0c-8853-130e87b24a51",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验，名称为模型编号，层数与高度均按用途或面积估计",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

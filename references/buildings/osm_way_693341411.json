@@ -1,0 +1,185 @@
+{
+  "sid": "osm:way:693341411",
+  "key": "693341411",
+  "name": "兽医学院办公楼",
+  "kind": "教学科研",
+  "aliases": "兽医办公室",
+  "unit": null,
+  "name_basis": "校方资料与地图对照",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "主区",
+    "center_WGS84_lon_lat": [
+      113.34354707,
+      23.16383947
+    ],
+    "center_local_m": [
+      -973.044,
+      298.814
+    ],
+    "center_UTM49N_m": [
+      739925.956,
+      2563587.814
+    ],
+    "footprint_area_m2": 722.09,
+    "footprint_principal_axis_grid_deg": 78.79
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -998.01,
+          301.46
+        ],
+        [
+          -950.48,
+          310.88
+        ],
+        [
+          -947.56,
+          297.95
+        ],
+        [
+          -954.42,
+          296.76
+        ],
+        [
+          -954.22,
+          294.6
+        ],
+        [
+          -995.06,
+          286.73
+        ],
+        [
+          -998.01,
+          301.46
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 3,
+  "height_input_m": 12.6,
+  "height_basis": "资料与外观估算",
+  "roof": null,
+  "window_arrangement": null,
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 136,
+    "triangles": 3586,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -998.422,
+        286.125,
+        17.715
+      ],
+      [
+        -947.174,
+        311.279,
+        33.309
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#a9563c",
+      "#f2cb79",
+      "#c7c9c4",
+      "#99a7a9",
+      "#5a6260",
+      "#426274"
+    ],
+    "base_z_m": 18.42,
+    "modeled_top_from_datum_m": 14.89,
+    "minimum_vertex_offset_to_terrain_m": -0.504,
+    "top_minus_GIS_height_m": 2.29,
+    "bbox_extension_W_S_E_N_m": [
+      0.412,
+      0.605,
+      0.386,
+      0.399
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "871350034",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 3.95,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "693294868",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 7.43,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "871350033",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 13.09,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "613986263",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 13.15,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "693383722",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 13.15,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "693294867",
+      "class_OSM": "steps",
+      "width_m": 2.8,
+      "centerline_distance_m": 17.84,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 8,
+    "紫荆类": 2,
+    "林地乔木": 1
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm:way:693341411",
+      "url": "https://www.openstreetmap.org/way/693341411",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

@@ -1,0 +1,256 @@
+{
+  "sid": "osm:way:614119150",
+  "key": "614119150",
+  "name": "主区建筑 079",
+  "kind": "学生公寓",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "模型编号",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "主区",
+    "center_WGS84_lon_lat": [
+      113.34307834,
+      23.16289565
+    ],
+    "center_local_m": [
+      -1019.367,
+      193.498
+    ],
+    "center_UTM49N_m": [
+      739879.633,
+      2563482.498
+    ],
+    "footprint_area_m2": 1401.49,
+    "footprint_principal_axis_grid_deg": 88.82
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -1038.75,
+          173.5
+        ],
+        [
+          -1039.0,
+          185.69
+        ],
+        [
+          -1019.01,
+          186.09
+        ],
+        [
+          -1019.06,
+          189.08
+        ],
+        [
+          -1014.88,
+          189.17
+        ],
+        [
+          -1015.06,
+          197.86
+        ],
+        [
+          -1019.27,
+          197.77
+        ],
+        [
+          -1019.34,
+          201.57
+        ],
+        [
+          -1053.31,
+          200.86
+        ],
+        [
+          -1053.54,
+          212.25
+        ],
+        [
+          -1004.32,
+          213.28
+        ],
+        [
+          -1004.09,
+          201.99
+        ],
+        [
+          -1004.05,
+          200.26
+        ],
+        [
+          -1001.64,
+          199.64
+        ],
+        [
+          -999.61,
+          198.22
+        ],
+        [
+          -998.2,
+          196.18
+        ],
+        [
+          -997.6,
+          193.79
+        ],
+        [
+          -997.86,
+          191.33
+        ],
+        [
+          -998.72,
+          189.49
+        ],
+        [
+          -1000.06,
+          187.96
+        ],
+        [
+          -1001.8,
+          186.89
+        ],
+        [
+          -1003.78,
+          186.36
+        ],
+        [
+          -991.81,
+          186.6
+        ],
+        [
+          -991.56,
+          174.46
+        ],
+        [
+          -1038.75,
+          173.5
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 6,
+  "height_input_m": 19.8,
+  "height_basis": "类型估算",
+  "roof": "程序化屋面，局部有设备体或坡屋盖，实景待核",
+  "window_arrangement": "依据边长与估计层数排列，非逐窗调查",
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 126,
+    "triangles": 800,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -1053.938,
+        172.346,
+        7.409
+      ],
+      [
+        -991.162,
+        214.4,
+        32.606
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#f8ecd8",
+      "#f5e5ca",
+      "#587a81",
+      "#b0a692",
+      "#ebdfc9",
+      "#f5e6cf"
+    ],
+    "base_z_m": 10.98,
+    "modeled_top_from_datum_m": 21.63,
+    "minimum_vertex_offset_to_terrain_m": -3.367,
+    "top_minus_GIS_height_m": 1.83,
+    "bbox_extension_W_S_E_N_m": [
+      0.398,
+      1.154,
+      0.398,
+      1.12
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "852603772",
+      "class_OSM": "living_street",
+      "width_m": 5.4,
+      "centerline_distance_m": 3.3,
+      "bridge": false
+    },
+    {
+      "name": "华农华山路",
+      "osm_id": "1062376768",
+      "class_OSM": "living_street",
+      "width_m": 5.4,
+      "centerline_distance_m": 5.72,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "693383719",
+      "class_OSM": "path",
+      "width_m": 2.3,
+      "centerline_distance_m": 8.51,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "865860595",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 9.82,
+      "bridge": false
+    },
+    {
+      "name": "华农华山路",
+      "osm_id": "613986269",
+      "class_OSM": "living_street",
+      "width_m": 5.4,
+      "centerline_distance_m": 12.54,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "1062376773",
+      "class_OSM": "steps",
+      "width_m": 2.8,
+      "centerline_distance_m": 12.54,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 15,
+    "紫荆类": 1
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm:way:614119150",
+      "url": "https://www.openstreetmap.org/way/614119150",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验，名称为模型编号，层数与高度均按用途或面积估计",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

@@ -1,0 +1,175 @@
+{
+  "sid": "osm:way:431796469",
+  "key": "431796469",
+  "name": "六一区研究生公寓2号楼",
+  "kind": "学生公寓",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "OSM 地址",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "六一",
+    "center_WGS84_lon_lat": [
+      113.35213968,
+      23.16504236
+    ],
+    "center_local_m": [
+      -95.166,
+      446.248
+    ],
+    "center_UTM49N_m": [
+      740803.834,
+      2563735.248
+    ],
+    "footprint_area_m2": 1991.49,
+    "footprint_principal_axis_grid_deg": 89.38
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -66.6,
+          429.01
+        ],
+        [
+          -123.35,
+          428.4
+        ],
+        [
+          -123.74,
+          463.48
+        ],
+        [
+          -66.98,
+          464.1
+        ],
+        [
+          -66.6,
+          429.01
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 6,
+  "height_input_m": 19.8,
+  "height_basis": "类型估算",
+  "roof": "程序化屋面，局部有设备体或坡屋盖，实景待核",
+  "window_arrangement": "依据边长与估计层数排列，非逐窗调查",
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 103,
+    "triangles": 350,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -125.157,
+        427.094,
+        9.005
+      ],
+      [
+        -65.179,
+        465.401,
+        34.309
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#f8ecd8",
+      "#dfb493",
+      "#748c91",
+      "#f5e6cf",
+      "#ebdfc9",
+      "#c8baa2"
+    ],
+    "base_z_m": 12.68,
+    "modeled_top_from_datum_m": 21.63,
+    "minimum_vertex_offset_to_terrain_m": -3.474,
+    "top_minus_GIS_height_m": 1.83,
+    "bbox_extension_W_S_E_N_m": [
+      1.417,
+      1.306,
+      1.421,
+      1.301
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "188244770",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 11.13,
+      "bridge": false
+    },
+    {
+      "name": "华农燕山路",
+      "osm_id": "188244785",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 11.17,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "188244800",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 19.23,
+      "bridge": false
+    },
+    {
+      "name": "昭阳路",
+      "osm_id": "188244807",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 19.73,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "969710165",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 21.15,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "188244786",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 29.57,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 23
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm:way:431796469",
+      "url": "https://www.openstreetmap.org/way/431796469",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验，层数与高度均按用途或面积估计",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

@@ -1,0 +1,12 @@
+{
+  "firstFramePollMs": 2192,
+  "tiles": 38,
+  "refs": 8,
+  "album": 57,
+  "portablePairs": 19,
+  "landingImages": 8,
+  "localPairs": 19,
+  "noWebGL": true,
+  "errors": [],
+  "passed": true
+}

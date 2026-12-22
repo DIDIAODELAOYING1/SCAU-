@@ -1,0 +1,176 @@
+{
+  "sid": "osm:way:693376766",
+  "key": "693376766",
+  "name": "黑山区11号楼",
+  "kind": "学生公寓",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "OSM 地址",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "主区",
+    "center_WGS84_lon_lat": [
+      113.35052835,
+      23.15601217
+    ],
+    "center_local_m": [
+      -244.044,
+      -556.663
+    ],
+    "center_UTM49N_m": [
+      740654.956,
+      2562732.337
+    ],
+    "footprint_area_m2": 574.41,
+    "footprint_principal_axis_grid_deg": 88.15
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -268.87,
+          -551.64
+        ],
+        [
+          -219.6,
+          -550.04
+        ],
+        [
+          -219.22,
+          -561.69
+        ],
+        [
+          -268.5,
+          -563.28
+        ],
+        [
+          -268.87,
+          -551.64
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 6,
+  "height_input_m": 19.8,
+  "height_basis": "类型估算",
+  "roof": "程序化屋面，局部有设备体或坡屋盖，实景待核",
+  "window_arrangement": "依据边长与估计层数排列，非逐窗调查",
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 151,
+    "triangles": 276,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -269.272,
+        -564.147,
+        7.176
+      ],
+      [
+        -218.817,
+        -549.177,
+        31.848
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#f8ecd8",
+      "#dfb493",
+      "#587a81",
+      "#f5e6cf",
+      "#c8baa2",
+      "#e2d4c1"
+    ],
+    "base_z_m": 9.95,
+    "modeled_top_from_datum_m": 21.9,
+    "minimum_vertex_offset_to_terrain_m": -2.573,
+    "top_minus_GIS_height_m": 2.1,
+    "bbox_extension_W_S_E_N_m": [
+      0.402,
+      0.867,
+      0.403,
+      0.863
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "902721293",
+      "class_OSM": "path",
+      "width_m": 2.3,
+      "centerline_distance_m": 1.55,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "902721294",
+      "class_OSM": "path",
+      "width_m": 2.3,
+      "centerline_distance_m": 1.99,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "902721295",
+      "class_OSM": "path",
+      "width_m": 2.3,
+      "centerline_distance_m": 3.53,
+      "bridge": false
+    },
+    {
+      "name": "丁颖南路",
+      "osm_id": "854849164",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 9.63,
+      "bridge": false
+    },
+    {
+      "name": "丁颖南路（非正式名称）",
+      "osm_id": "854849165",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 10.99,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "902721291",
+      "class_OSM": "path",
+      "width_m": 2.3,
+      "centerline_distance_m": 11.73,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "紫荆类": 3,
+    "常绿乔木": 3
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm:way:693376766",
+      "url": "https://www.openstreetmap.org/way/693376766",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验，层数与高度均按用途或面积估计",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

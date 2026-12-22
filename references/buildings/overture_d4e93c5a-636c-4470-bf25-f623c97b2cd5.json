@@ -1,0 +1,109 @@
+{
+  "sid": "overture:d4e93c5a-636c-4470-bf25-f623c97b2cd5",
+  "key": "overture:d4e93c5a-636c-4470-bf25-f623c97b2cd5",
+  "name": "启林建筑 638",
+  "kind": "其他建筑",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "模型编号",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "启林",
+    "center_WGS84_lon_lat": [
+      113.36506853,
+      23.16559833
+    ],
+    "center_local_m": [
+      1227.965,
+      529.286
+    ],
+    "center_UTM49N_m": [
+      742126.965,
+      2563818.286
+    ],
+    "footprint_area_m2": 10.13,
+    "footprint_principal_axis_grid_deg": 78.44
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          1229.2,
+          531.16
+        ],
+        [
+          1229.85,
+          528.05
+        ],
+        [
+          1226.72,
+          527.41
+        ],
+        [
+          1226.09,
+          530.53
+        ],
+        [
+          1229.2,
+          531.16
+        ]
+      ]
+    ]
+  },
+  "geography_source": "Overture Maps",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 1,
+  "height_input_m": 3.4,
+  "height_basis": "类型估算",
+  "roof": "程序化屋面，局部有设备体或坡屋盖，实景待核",
+  "window_arrangement": "依据边长与估计层数排列，非逐窗调查",
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": null,
+  "review": "照片显示门前空场，暂不拉伸",
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "205493501",
+      "class_OSM": "living_street",
+      "width_m": 5.4,
+      "centerline_distance_m": 25.97,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "205493505",
+      "class_OSM": "living_street",
+      "width_m": 5.4,
+      "centerline_distance_m": 30.6,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 1
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": false
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "overture:d4e93c5a-636c-4470-bf25-f623c97b2cd5",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "照片显示门前空场，暂不拉伸。现场轮廓、尺度、方向、外观及环境有待核验，名称为模型编号，层数与高度均按用途或面积估计",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

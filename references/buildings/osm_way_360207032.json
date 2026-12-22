@@ -1,0 +1,181 @@
+{
+  "sid": "osm:way:360207032",
+  "key": "360207032",
+  "name": "华农酸奶文化馆",
+  "kind": "教学科研",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "OSM 名称",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "主区",
+    "center_WGS84_lon_lat": [
+      113.34712375,
+      23.15705459
+    ],
+    "center_local_m": [
+      -594.616,
+      -446.822
+    ],
+    "center_UTM49N_m": [
+      740304.384,
+      2562842.178
+    ],
+    "footprint_area_m2": 693.7,
+    "footprint_principal_axis_grid_deg": 88.53
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -620.72,
+          -440.8
+        ],
+        [
+          -568.85,
+          -439.48
+        ],
+        [
+          -568.5,
+          -452.84
+        ],
+        [
+          -594.34,
+          -453.5
+        ],
+        [
+          -620.38,
+          -454.17
+        ],
+        [
+          -620.72,
+          -440.8
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 1,
+  "height_input_m": 9,
+  "height_basis": "建筑形态估算",
+  "roof": null,
+  "window_arrangement": null,
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": "由乙组膳堂改造。三段式庑殿顶下是红砖墙，馆前有六组本草花境和水稻展示田。",
+  "mesh": {
+    "group": 90,
+    "triangles": 5180,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -620.777,
+        -454.269,
+        11.546
+      ],
+      [
+        -568.455,
+        -439.375,
+        21.119
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#f6e5c4",
+      "#854634",
+      "#517c80",
+      "#dbc9ac",
+      "#378576",
+      "#d6aa56"
+    ],
+    "base_z_m": 12.12,
+    "modeled_top_from_datum_m": 9.0,
+    "minimum_vertex_offset_to_terrain_m": -0.373,
+    "top_minus_GIS_height_m": 0.0,
+    "bbox_extension_W_S_E_N_m": [
+      0.057,
+      0.099,
+      0.045,
+      0.105
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "1492124749",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 0.0,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "1492124748",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 1.03,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "1492124747",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 1.45,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "939233112",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 1.91,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "1021160079",
+      "class_OSM": "steps",
+      "width_m": 2.8,
+      "centerline_distance_m": 1.91,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "939233111",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 4.02,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "紫荆类": 6,
+    "林地乔木": 3,
+    "常绿乔木": 1
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm:way:360207032",
+      "url": "https://www.openstreetmap.org/way/360207032",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

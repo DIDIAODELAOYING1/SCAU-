@@ -1,0 +1,95 @@
+{
+  "sid": "mark:qilinfield",
+  "key": "qilinfield",
+  "name": "启林北试验田",
+  "kind": "农田",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "场景标记",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": null,
+    "center_WGS84_lon_lat": [
+      113.36327905,
+      23.16598374
+    ],
+    "center_local_m": [
+      1044.0,
+      569.0
+    ],
+    "center_UTM49N_m": [
+      741943.0,
+      2563858.0
+    ]
+  },
+  "footprint_local_m": null,
+  "geography_source": "上游标记与本版索引",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": null,
+  "height_input_m": null,
+  "height_basis": null,
+  "roof": null,
+  "window_arrangement": null,
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": "稻香园西侧的农田。启林北农场承担教学实习与科研。田界取自 OpenStreetMap，棚架、田垄、作物分区、水渠与农机位置为示意。",
+  "mesh": {
+    "group": 38,
+    "triangles": 76847,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        668.025,
+        499.917,
+        -11.753
+      ],
+      [
+        1245.648,
+        907.932,
+        -4.212
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#578049",
+      "#82a952",
+      "#85af60",
+      "#92a24a",
+      "#4f8248",
+      "#a7c64d"
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "986109448",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 62.28,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {},
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": false
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "field",
+      "url": "https://nxy.scau.edu.cn/2016/1209/c14476a299832/page.htm",
+      "status": "已读搜索索引中的正文摘录"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

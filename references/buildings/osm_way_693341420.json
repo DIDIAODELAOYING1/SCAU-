@@ -1,0 +1,164 @@
+{
+  "sid": "osm:way:693341420",
+  "key": "693341420",
+  "name": "华山学生公寓23号楼",
+  "kind": "学生公寓",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "OSM 地址",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "华山",
+    "center_WGS84_lon_lat": [
+      113.33928729,
+      23.16019244
+    ],
+    "center_local_m": [
+      -1402.826,
+      -112.171
+    ],
+    "center_UTM49N_m": [
+      739496.174,
+      2563176.829
+    ],
+    "footprint_area_m2": 739.21,
+    "footprint_principal_axis_grid_deg": 89.85
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -1431.3,
+          -105.85
+        ],
+        [
+          -1421.41,
+          -105.83
+        ],
+        [
+          -1373.48,
+          -105.7
+        ],
+        [
+          -1373.33,
+          -117.84
+        ],
+        [
+          -1431.3,
+          -119.25
+        ],
+        [
+          -1431.3,
+          -105.85
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 6,
+  "height_input_m": 19.8,
+  "height_basis": "类型估算",
+  "roof": "程序化屋面，局部有设备体或坡屋盖，实景待核",
+  "window_arrangement": "依据边长与估计层数排列，非逐窗调查",
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 143,
+    "triangles": 282,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -1431.69,
+        -120.188,
+        2.857
+      ],
+      [
+        -1372.935,
+        -104.184,
+        25.978
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#f8ecd8",
+      "#dfb493",
+      "#64868d",
+      "#f5e6cf",
+      "#b0a692",
+      "#c8baa2"
+    ],
+    "base_z_m": 4.35,
+    "modeled_top_from_datum_m": 21.63,
+    "minimum_vertex_offset_to_terrain_m": -1.291,
+    "top_minus_GIS_height_m": 1.83,
+    "bbox_extension_W_S_E_N_m": [
+      0.39,
+      0.938,
+      0.395,
+      1.516
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "693341422",
+      "class_OSM": "living_street",
+      "width_m": 5.4,
+      "centerline_distance_m": 4.15,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "613986270",
+      "class_OSM": "living_street",
+      "width_m": 5.4,
+      "centerline_distance_m": 10.94,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "865860586",
+      "class_OSM": "living_street",
+      "width_m": 5.4,
+      "centerline_distance_m": 28.06,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "871201138",
+      "class_OSM": "living_street",
+      "width_m": 5.4,
+      "centerline_distance_m": 28.06,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 8,
+    "林地乔木": 1
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm:way:693341420",
+      "url": "https://www.openstreetmap.org/way/693341420",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验，层数与高度均按用途或面积估计",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

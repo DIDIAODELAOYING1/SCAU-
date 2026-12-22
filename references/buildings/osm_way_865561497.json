@@ -1,0 +1,175 @@
+{
+  "sid": "osm:way:865561497",
+  "key": "865561497",
+  "name": "校医院行政楼",
+  "kind": "医疗",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "OSM 名称",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "主区",
+    "center_WGS84_lon_lat": [
+      113.35111666,
+      23.15871418
+    ],
+    "center_local_m": [
+      -188.62,
+      -256.398
+    ],
+    "center_UTM49N_m": [
+      740710.38,
+      2563032.602
+    ],
+    "footprint_area_m2": 468.19,
+    "footprint_principal_axis_grid_deg": 86.18
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -208.28,
+          -251.63
+        ],
+        [
+          -169.78,
+          -249.06
+        ],
+        [
+          -168.96,
+          -261.17
+        ],
+        [
+          -207.47,
+          -263.73
+        ],
+        [
+          -208.28,
+          -251.63
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 3,
+  "height_input_m": 11.1,
+  "height_basis": "类型估算",
+  "roof": "程序化屋面，局部有设备体或坡屋盖，实景待核",
+  "window_arrangement": "依据边长与估计层数排列，非逐窗调查",
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 180,
+    "triangles": 134,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -208.695,
+        -264.145,
+        7.839
+      ],
+      [
+        -168.545,
+        -248.645,
+        22.841
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#f1dbc0",
+      "#64868d",
+      "#c8baa2",
+      "#b0a692",
+      "#f8ecd8",
+      "#eee5d2"
+    ],
+    "base_z_m": 9.91,
+    "modeled_top_from_datum_m": 12.93,
+    "minimum_vertex_offset_to_terrain_m": -1.872,
+    "top_minus_GIS_height_m": 1.83,
+    "bbox_extension_W_S_E_N_m": [
+      0.415,
+      0.415,
+      0.415,
+      0.415
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "865561499",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 5.99,
+      "bridge": false
+    },
+    {
+      "name": "华农珠江路",
+      "osm_id": "852603764",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 8.43,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "854396411",
+      "class_OSM": "steps",
+      "width_m": 2.8,
+      "centerline_distance_m": 12.39,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "854396410",
+      "class_OSM": "living_street",
+      "width_m": 5.4,
+      "centerline_distance_m": 22.21,
+      "bridge": false
+    },
+    {
+      "name": "岳洲路",
+      "osm_id": "865860599",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 32.57,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "854103403",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 32.58,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 7
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm:way:865561497",
+      "url": "https://www.openstreetmap.org/way/865561497",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验，层数与高度均按用途或面积估计",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

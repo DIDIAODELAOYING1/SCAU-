@@ -1,0 +1,132 @@
+{
+  "sid": "mark:lionfountain",
+  "key": "lionfountain",
+  "name": "狮头喷水池",
+  "kind": "校园景观",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "场景标记",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": null,
+    "center_WGS84_lon_lat": [
+      113.343267,
+      23.15977432
+    ],
+    "center_local_m": [
+      -994.48,
+      -151.93
+    ],
+    "center_UTM49N_m": [
+      739904.52,
+      2563137.07
+    ]
+  },
+  "footprint_local_m": null,
+  "geography_source": "上游标记与本版索引",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": null,
+  "height_input_m": null,
+  "height_basis": null,
+  "roof": null,
+  "window_arrangement": null,
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": "1935 年建于 4 号楼后，池径约 6 米。八座圆筒承托三层莲花喷嘴，2019 年修复。狮首和水流按形态简化。",
+  "mesh": {
+    "group": 725,
+    "triangles": 5764,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -997.62,
+        -155.07,
+        12.029
+      ],
+      [
+        -991.34,
+        -148.79,
+        15.909
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#c7b69d",
+      "#958876",
+      "#e4d6b6",
+      "#baede4",
+      "#5f5449",
+      "#55a69f"
+    ],
+    "base_z_m": 12.64,
+    "modeled_top_from_datum_m": 3.27,
+    "minimum_vertex_offset_to_terrain_m": -0.663
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "693487416",
+      "class_OSM": "unclassified",
+      "width_m": 7.0,
+      "centerline_distance_m": 6.96,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "693487413",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 7.16,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "693487417",
+      "class_OSM": "unclassified",
+      "width_m": 7.0,
+      "centerline_distance_m": 7.93,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "693487414",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 16.04,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "1144274898",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 29.68,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 7
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": false
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "upstream",
+      "url": "https://github.com/DIDIAODELAOYING1/SCAU-/tree/1cddf672192387042fe53b8130649b08d68dd844/work/prepare.py",
+      "status": "沿用上游场景标记"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

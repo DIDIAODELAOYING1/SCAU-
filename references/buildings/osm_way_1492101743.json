@@ -1,0 +1,191 @@
+{
+  "sid": "osm:way:1492101743",
+  "key": "1492101743",
+  "name": "综合体育馆 · 游泳馆",
+  "kind": "体育",
+  "aliases": "奥冠体育 / 奥冠游泳馆",
+  "unit": null,
+  "name_basis": "校方与地图对照",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "主区",
+    "center_WGS84_lon_lat": [
+      113.3529056,
+      23.15522183
+    ],
+    "center_local_m": [
+      0.857,
+      -640.274
+    ],
+    "center_UTM49N_m": [
+      740899.857,
+      2562648.726
+    ],
+    "footprint_area_m2": 4455.15,
+    "footprint_principal_axis_grid_deg": 89.99
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -27.08,
+          -666.59
+        ],
+        [
+          -44.47,
+          -635.9
+        ],
+        [
+          -53.17,
+          -620.08
+        ],
+        [
+          -54.92,
+          -616.91
+        ],
+        [
+          -56.43,
+          -614.19
+        ],
+        [
+          27.82,
+          -614.17
+        ],
+        [
+          57.81,
+          -662.67
+        ],
+        [
+          57.74,
+          -665.62
+        ],
+        [
+          -27.08,
+          -666.59
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 2,
+  "height_input_m": 15.5,
+  "height_basis": "资料层数与形态估算",
+  "roof": null,
+  "window_arrangement": null,
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 315,
+    "triangles": 12784,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -58.0,
+        -668.425,
+        17.032
+      ],
+      [
+        58.78,
+        -597.892,
+        33.032
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#e1dcd0",
+      "#6e7878",
+      "#e5d7be",
+      "#d6c4a5",
+      "#ece3cd",
+      "#2c3e46"
+    ],
+    "base_z_m": 17.53,
+    "modeled_top_from_datum_m": 15.5,
+    "minimum_vertex_offset_to_terrain_m": -0.3,
+    "top_minus_GIS_height_m": 0.0,
+    "bbox_extension_W_S_E_N_m": [
+      1.57,
+      1.835,
+      0.97,
+      16.278
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "1492101757",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 0.0,
+      "bridge": true
+    },
+    {
+      "name": null,
+      "osm_id": "1492101754",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 1.31,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "1492101761",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 1.42,
+      "bridge": true
+    },
+    {
+      "name": null,
+      "osm_id": "1492101765",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 2.49,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "1492101764",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 7.43,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "1492101759",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 7.54,
+      "bridge": true
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "紫荆类": 1
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm:way:1492101743",
+      "url": "https://www.openstreetmap.org/way/1492101743",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

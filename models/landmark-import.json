@@ -1,0 +1,77 @@
+{
+  "importer": "trimesh 5.2.2",
+  "items": {
+    "zijing": {
+      "file": "07_紫荆桥.glb",
+      "triangles": 22894,
+      "boundingBoxError_m": 0.0,
+      "meshes": 5
+    },
+    "205485830": {
+      "file": "08_教六与丁颖礼堂.glb",
+      "triangles": 22548,
+      "boundingBoxError_m": 0.0,
+      "meshes": 4
+    },
+    "205489317": {
+      "file": "04_红满堂.glb",
+      "triangles": 25114,
+      "boundingBoxError_m": 0.0,
+      "meshes": 3
+    },
+    "614119155": {
+      "file": "03_五号楼校史馆.glb",
+      "triangles": 43860,
+      "boundingBoxError_m": 0.0,
+      "meshes": 4
+    },
+    "614119172": {
+      "file": "01_行政楼.glb",
+      "triangles": 100824,
+      "boundingBoxError_m": 0.0,
+      "meshes": 6
+    },
+    "614119184": {
+      "file": "05_图书馆总馆.glb",
+      "triangles": 20696,
+      "boundingBoxError_m": 7.62939453125e-06,
+      "meshes": 3
+    },
+    "bull": {
+      "file": "09_力耕不息铜牛.glb",
+      "triangles": 8232,
+      "boundingBoxError_m": 0.0,
+      "meshes": 2
+    },
+    "southgate": {
+      "file": "02_南门牌坊.glb",
+      "triangles": 36780,
+      "boundingBoxError_m": 0.0,
+      "meshes": 3
+    },
+    "clock": {
+      "file": "06_泰山钟楼.glb",
+      "triangles": 1468,
+      "boundingBoxError_m": 0.0,
+      "meshes": 3
+    }
+  },
+  "campus": {
+    "file": "Digital-SCAU.glb",
+    "skip_materials": true,
+    "trianglesStored": 2117948,
+    "trianglesDisplayed": 12897494,
+    "boundsGLTF": [
+      [
+        -2021.0,
+        -70.0,
+        -1221.0
+      ],
+      [
+        2021.0,
+        60.0649995803833,
+        1221.0
+      ]
+    ]
+  }
+}

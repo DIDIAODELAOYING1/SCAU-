@@ -1,0 +1,168 @@
+{
+  "sid": "osm:way:205502460",
+  "key": "205502460",
+  "name": "泰山学生公寓6号楼",
+  "kind": "学生公寓",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "OSM 地址",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "泰山",
+    "center_WGS84_lon_lat": [
+      113.36196327,
+      23.15475512
+    ],
+    "center_local_m": [
+      929.42,
+      -676.952
+    ],
+    "center_UTM49N_m": [
+      741828.42,
+      2562612.048
+    ],
+    "footprint_area_m2": 1148.93,
+    "footprint_principal_axis_grid_deg": 89.19
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          902.41,
+          -666.64
+        ],
+        [
+          956.13,
+          -665.88
+        ],
+        [
+          956.43,
+          -687.26
+        ],
+        [
+          902.72,
+          -688.03
+        ],
+        [
+          902.41,
+          -666.64
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 6,
+  "height_input_m": 19.8,
+  "height_basis": "类型估算",
+  "roof": "程序化屋面，局部有设备体或坡屋盖，实景待核",
+  "window_arrangement": "依据边长与估计层数排列，非逐窗调查",
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 72,
+    "triangles": 336,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        900.945,
+        -689.265,
+        -0.97
+      ],
+      [
+        957.899,
+        -664.641,
+        24.065
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#f8ecd8",
+      "#efdcc3",
+      "#748c91",
+      "#f5e6cf",
+      "#c8baa2",
+      "#eee5d2"
+    ],
+    "base_z_m": 1.86,
+    "modeled_top_from_datum_m": 22.21,
+    "minimum_vertex_offset_to_terrain_m": -2.635,
+    "top_minus_GIS_height_m": 2.41,
+    "bbox_extension_W_S_E_N_m": [
+      1.465,
+      1.235,
+      1.469,
+      1.239
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": "泰山公寓一路",
+      "osm_id": "205493509",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 5.36,
+      "bridge": false
+    },
+    {
+      "name": "泰山公寓二路",
+      "osm_id": "205493514",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 12.18,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "853584758",
+      "class_OSM": "steps",
+      "width_m": 2.8,
+      "centerline_distance_m": 24.16,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "853584757",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 27.49,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "853584759",
+      "class_OSM": "steps",
+      "width_m": 2.8,
+      "centerline_distance_m": 27.49,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 7,
+    "林地乔木": 1
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm:way:205502460",
+      "url": "https://www.openstreetmap.org/way/205502460",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验，层数与高度均按用途或面积估计",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

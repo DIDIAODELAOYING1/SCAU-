@@ -1,0 +1,159 @@
+{
+  "sid": "osm:way:857432476",
+  "key": "857432476",
+  "name": "校友会 · 13号楼",
+  "kind": "教学科研",
+  "aliases": "13号楼 / 校友会办公室 / 十三号楼",
+  "unit": null,
+  "name_basis": "校方资料与地图对照",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "主区",
+    "center_WGS84_lon_lat": [
+      113.34659445,
+      23.15856834
+    ],
+    "center_local_m": [
+      -651.53,
+      -280.023
+    ],
+    "center_UTM49N_m": [
+      740247.47,
+      2563008.977
+    ],
+    "footprint_area_m2": 268.29,
+    "footprint_principal_axis_grid_deg": 89.77
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -664.87,
+          -275.04
+        ],
+        [
+          -638.22,
+          -274.94
+        ],
+        [
+          -638.18,
+          -285.0
+        ],
+        [
+          -664.84,
+          -285.11
+        ],
+        [
+          -664.87,
+          -275.04
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 1,
+  "height_input_m": 8.1,
+  "height_basis": "资料与外观估算",
+  "roof": null,
+  "window_arrangement": null,
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": "原员生娱乐场，现为校友会办公场所。入口绿瓦和退台高窗临近洪泽湖。",
+  "mesh": {
+    "group": 173,
+    "triangles": 1866,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -664.89,
+        -287.148,
+        9.541
+      ],
+      [
+        -638.17,
+        -274.492,
+        18.455
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#4c9073",
+      "#b4a18a",
+      "#718443",
+      "#87503c",
+      "#57927a",
+      "#397967"
+    ],
+    "base_z_m": 10.36,
+    "modeled_top_from_datum_m": 8.09,
+    "minimum_vertex_offset_to_terrain_m": -0.615,
+    "top_minus_GIS_height_m": -0.01,
+    "bbox_extension_W_S_E_N_m": [
+      0.02,
+      2.038,
+      0.01,
+      0.448
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "859118680",
+      "class_OSM": "steps",
+      "width_m": 2.8,
+      "centerline_distance_m": 1.36,
+      "bridge": false
+    },
+    {
+      "name": "华农洪泽路",
+      "osm_id": "858352689",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 12.86,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "859118679",
+      "class_OSM": "steps",
+      "width_m": 2.8,
+      "centerline_distance_m": 13.0,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "859118678",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 14.66,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 4
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm:way:857432476",
+      "url": "https://www.openstreetmap.org/way/857432476",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

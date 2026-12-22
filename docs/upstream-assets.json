@@ -1,0 +1,56 @@
+[
+  {
+    "name": "SCAU-Wushan-1080p.mp4",
+    "size": 123070738,
+    "digest": "sha256:cc6d9b47d141819eaf16a94f5db037b4a767aedf8ab15ab432f6ce6a19ef9f14",
+    "browser_download_url": "https://github.com/DIDIAODELAOYING1/SCAU-/releases/download/v1.0.0/SCAU-Wushan-1080p.mp4"
+  },
+  {
+    "name": "SCAU-Wushan-4K.mp4",
+    "size": 575788092,
+    "digest": "sha256:aa451dddf8f6f71e0d14d9524fb05742cea973589f34f27996eaad7266729e04",
+    "browser_download_url": "https://github.com/DIDIAODELAOYING1/SCAU-/releases/download/v1.0.0/SCAU-Wushan-4K.mp4"
+  },
+  {
+    "name": "SCAU-Wushan-Flight.zip",
+    "size": 28917499,
+    "digest": "sha256:6e8ea4fdc8d4bdf5a7ba190d5b62ea9dd3885ceacdf0fbc5a0793cf937f32882",
+    "browser_download_url": "https://github.com/DIDIAODELAOYING1/SCAU-/releases/download/v1.0.0/SCAU-Wushan-Flight.zip"
+  },
+  {
+    "name": "SCAU-Wushan-GIS.zip",
+    "size": 1018672,
+    "digest": "sha256:6485ed1856ac9ad1ff32ff95d446fa64272e6a302c463b1bb8da399f69998114",
+    "browser_download_url": "https://github.com/DIDIAODELAOYING1/SCAU-/releases/download/v1.0.0/SCAU-Wushan-GIS.zip"
+  },
+  {
+    "name": "SCAU-Wushan-Project.zip",
+    "size": 489824440,
+    "digest": "sha256:712df74bfdc9d4b0ef86a6dcedf755f325f3650047804b1168969779edf32ebe",
+    "browser_download_url": "https://github.com/DIDIAODELAOYING1/SCAU-/releases/download/v1.0.0/SCAU-Wushan-Project.zip"
+  },
+  {
+    "name": "SCAU-Wushan.blend",
+    "size": 49648558,
+    "digest": "sha256:98013fb6bbedcd6365fc10304401855990decc10bd12210de2fb30b3a9ea3fcb",
+    "browser_download_url": "https://github.com/DIDIAODELAOYING1/SCAU-/releases/download/v1.0.0/SCAU-Wushan.blend"
+  },
+  {
+    "name": "SCAU-Wushan.glb",
+    "size": 127271000,
+    "digest": "sha256:94c6f9bec9513ebdd3bb000a88ae543d0b08dbf64086039b124e035e9a99a6e5",
+    "browser_download_url": "https://github.com/DIDIAODELAOYING1/SCAU-/releases/download/v1.0.0/SCAU-Wushan.glb"
+  },
+  {
+    "name": "SCAU-Wushan.html",
+    "size": 53762242,
+    "digest": "sha256:225beeea0a634ad61c331a44c3fb19084c83cbc86a431c839712934815fea927",
+    "browser_download_url": "https://github.com/DIDIAODELAOYING1/SCAU-/releases/download/v1.0.0/SCAU-Wushan.html"
+  },
+  {
+    "name": "SHA256SUMS.txt",
+    "size": 687,
+    "digest": "sha256:8be1fbccfe24b5488ff5c1366d2499886e7a02d99f5872082217a82110fd7910",
+    "browser_download_url": "https://github.com/DIDIAODELAOYING1/SCAU-/releases/download/v1.0.0/SHA256SUMS.txt"
+  }
+]

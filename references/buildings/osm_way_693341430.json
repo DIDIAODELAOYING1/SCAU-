@@ -1,0 +1,181 @@
+{
+  "sid": "osm:way:693341430",
+  "key": "693341430",
+  "name": "感恩亭",
+  "kind": "其他建筑",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "校方与地图对照",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "主区",
+    "center_WGS84_lon_lat": [
+      113.34423393,
+      23.16300506
+    ],
+    "center_local_m": [
+      -901.209,
+      207.522
+    ],
+    "center_UTM49N_m": [
+      739997.791,
+      2563496.522
+    ],
+    "footprint_area_m2": 29.9,
+    "footprint_principal_axis_grid_deg": 177.02
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -902.84,
+          210.49
+        ],
+        [
+          -900.23,
+          210.63
+        ],
+        [
+          -898.35,
+          209.13
+        ],
+        [
+          -898.3,
+          206.22
+        ],
+        [
+          -899.72,
+          204.6
+        ],
+        [
+          -902.6,
+          204.45
+        ],
+        [
+          -903.82,
+          205.49
+        ],
+        [
+          -904.11,
+          208.77
+        ],
+        [
+          -902.84,
+          210.49
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 1,
+  "height_input_m": 5,
+  "height_basis": "资料层数与形态估算",
+  "roof": null,
+  "window_arrangement": null,
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 150,
+    "triangles": 102,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -903.747,
+        205.323,
+        19.313
+      ],
+      [
+        -898.673,
+        209.717,
+        24.623
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#fbecd6",
+      "#bd994e",
+      "#336f67",
+      "#387c72"
+    ],
+    "base_z_m": 19.31,
+    "modeled_top_from_datum_m": 5.31,
+    "minimum_vertex_offset_to_terrain_m": 0.27,
+    "top_minus_GIS_height_m": 0.31,
+    "bbox_extension_W_S_E_N_m": [
+      -0.363,
+      -0.873,
+      -0.373,
+      -0.913
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "693341428",
+      "class_OSM": "steps",
+      "width_m": 2.8,
+      "centerline_distance_m": 0.0,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "693341429",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 0.0,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "857432456",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 0.0,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "613986263",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 20.94,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "755197934",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 23.13,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 7
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm:way:693341430",
+      "url": "https://www.openstreetmap.org/way/693341430",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

@@ -1,0 +1,203 @@
+{
+  "sid": "osm:way:875393865",
+  "key": "875393865",
+  "name": "公共管理学院",
+  "kind": "学院院楼",
+  "aliases": "公管学院 / 公管楼",
+  "unit": "公共管理学院",
+  "name_basis": "校方资料与地图对照",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "主区",
+    "center_WGS84_lon_lat": [
+      113.34692296,
+      23.1598115
+    ],
+    "center_local_m": [
+      -620.103,
+      -141.78
+    ],
+    "center_UTM49N_m": [
+      740278.897,
+      2563147.22
+    ],
+    "footprint_area_m2": 1188.42,
+    "footprint_principal_axis_grid_deg": 90.77
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -639.88,
+          -116.21
+        ],
+        [
+          -600.45,
+          -116.73
+        ],
+        [
+          -601.06,
+          -161.43
+        ],
+        [
+          -649.54,
+          -160.78
+        ],
+        [
+          -649.36,
+          -147.7
+        ],
+        [
+          -610.56,
+          -148.22
+        ],
+        [
+          -610.25,
+          -124.94
+        ],
+        [
+          -640.0,
+          -124.54
+        ],
+        [
+          -639.88,
+          -116.21
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 3,
+  "height_input_m": 13,
+  "height_basis": "资料与外观估算",
+  "roof": null,
+  "window_arrangement": null,
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": "农博馆东侧，三面楼翼围合出面向西侧的院落。",
+  "mesh": {
+    "group": 185,
+    "triangles": 6348,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -649.864,
+        -166.232,
+        13.325
+      ],
+      [
+        -600.126,
+        -115.886,
+        27.248
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#f2e4cb",
+      "#f2cb79",
+      "#526f79",
+      "#426274",
+      "#99a7a9",
+      "#769396"
+    ],
+    "base_z_m": 13.87,
+    "modeled_top_from_datum_m": 13.38,
+    "minimum_vertex_offset_to_terrain_m": -0.343,
+    "top_minus_GIS_height_m": 0.38,
+    "bbox_extension_W_S_E_N_m": [
+      0.324,
+      4.802,
+      0.324,
+      0.324
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "693341413",
+      "class_OSM": "path",
+      "width_m": 2.3,
+      "centerline_distance_m": 6.19,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "860508651",
+      "class_OSM": "steps",
+      "width_m": 2.8,
+      "centerline_distance_m": 11.17,
+      "bridge": false
+    },
+    {
+      "name": "粤汉路",
+      "osm_id": "857432475",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 13.11,
+      "bridge": false
+    },
+    {
+      "name": "粤汉路",
+      "osm_id": "852603766",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 13.55,
+      "bridge": false
+    },
+    {
+      "name": "华农珠江路",
+      "osm_id": "613986246",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 33.5,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "693296581",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 33.57,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "紫荆类": 1,
+    "常绿乔木": 14,
+    "林地乔木": 6
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm-875393865",
+      "url": "https://www.openstreetmap.org/way/875393865",
+      "status": "上游索引"
+    },
+    {
+      "source_id": "faculty-875393865-0",
+      "url": "https://ggglxy.scau.edu.cn/",
+      "status": "上游索引"
+    },
+    {
+      "source_id": "osm:way:875393865",
+      "url": "https://www.openstreetmap.org/way/875393865",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

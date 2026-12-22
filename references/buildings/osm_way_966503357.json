@@ -1,0 +1,176 @@
+{
+  "sid": "osm:way:966503357",
+  "key": "966503357",
+  "name": "嵩山区42号楼",
+  "kind": "住宅",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "OSM 地址",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "主区",
+    "center_WGS84_lon_lat": [
+      113.35059572,
+      23.16192522
+    ],
+    "center_local_m": [
+      -247.717,
+      98.418
+    ],
+    "center_UTM49N_m": [
+      740651.283,
+      2563387.418
+    ],
+    "footprint_area_m2": 453.11,
+    "footprint_principal_axis_grid_deg": 76.61
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -268.87,
+          99.09
+        ],
+        [
+          -229.18,
+          108.54
+        ],
+        [
+          -226.57,
+          97.74
+        ],
+        [
+          -266.26,
+          88.3
+        ],
+        [
+          -268.87,
+          99.09
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 7,
+  "height_input_m": 20.0,
+  "height_basis": "OSM 高度",
+  "roof": null,
+  "window_arrangement": null,
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 222,
+    "triangles": 190,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -269.341,
+        87.831,
+        16.367
+      ],
+      [
+        -226.099,
+        109.009,
+        39.876
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#64868d",
+      "#f8ead8",
+      "#f8ecd8",
+      "#c8baa2",
+      "#eee5d2",
+      "#b0a692"
+    ],
+    "base_z_m": 18.05,
+    "modeled_top_from_datum_m": 21.83,
+    "minimum_vertex_offset_to_terrain_m": -1.479,
+    "top_minus_GIS_height_m": 1.83,
+    "bbox_extension_W_S_E_N_m": [
+      0.471,
+      0.469,
+      0.471,
+      0.469
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "854396417",
+      "class_OSM": "living_street",
+      "width_m": 5.4,
+      "centerline_distance_m": 9.27,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "856284160",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 9.97,
+      "bridge": true
+    },
+    {
+      "name": null,
+      "osm_id": "856284161",
+      "class_OSM": "steps",
+      "width_m": 2.8,
+      "centerline_distance_m": 10.04,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "856284162",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 11.4,
+      "bridge": false
+    },
+    {
+      "name": "华农黄河东路",
+      "osm_id": "852603765",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 20.24,
+      "bridge": false
+    },
+    {
+      "name": "华农黄河东路",
+      "osm_id": "188244772",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 28.16,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 13,
+    "林地乔木": 1
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm:way:966503357",
+      "url": "https://www.openstreetmap.org/way/966503357",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

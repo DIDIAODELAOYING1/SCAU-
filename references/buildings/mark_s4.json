@@ -1,0 +1,78 @@
+{
+  "sid": "mark:s4",
+  "key": "s4",
+  "name": "华南快速高架段",
+  "kind": "城市高架",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "场景标记",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": null,
+    "center_WGS84_lon_lat": [
+      113.35847703,
+      23.16157879
+    ],
+    "center_local_m": [
+      560.1,
+      73.1
+    ],
+    "center_UTM49N_m": [
+      741459.1,
+      2563362.1
+    ]
+  },
+  "footprint_local_m": null,
+  "geography_source": "上游标记与本版索引",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": null,
+  "height_input_m": null,
+  "height_basis": null,
+  "roof": null,
+  "window_arrangement": null,
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": "在主区与启林之间，华南快速以双向桥面跨过校区接驳道。匝道和桥墩按地图关系示意。",
+  "mesh": null,
+  "review": null,
+  "roads": [
+    {
+      "name": "启林连接道",
+      "osm_id": "871775482",
+      "class_OSM": "residential",
+      "width_m": 8.0,
+      "centerline_distance_m": 68.07,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "小乔木": 1
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": false
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "bridge",
+      "url": "https://www.china-qiao.com/ql20/gzql/gzql067.htm",
+      "status": "已读搜索索引中的正文摘录"
+    },
+    {
+      "source_id": "mark:s4",
+      "url": "https://www.openstreetmap.org/way/123630289",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

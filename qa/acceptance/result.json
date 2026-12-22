@@ -1,0 +1,67 @@
+{
+ "desktop": {
+  "errors": [],
+  "entry": "index.html",
+  "intro": true,
+  "render": {
+   "frame": 40,
+   "calls": 54,
+   "triangles": 1479011,
+   "points": 12818,
+   "lines": 0
+  },
+  "collision": {
+   "openWater": true,
+   "bridges": true,
+   "gate": true,
+   "office": true
+  },
+  "search": true,
+  "readableButton": true,
+  "refCount": 8,
+  "matchedViews": 4,
+  "weather": 7,
+  "season": 4,
+  "walk_m": 1.755,
+  "flightUp_m": 11.360470054084097,
+  "units": 26,
+  "schools": 6,
+  "courts": 70,
+  "route": "约 667 米\n沿路网步行约 9 分钟。起终点距所选位置约 5 米和 31 米，这两段未计入。线路含台阶，门禁及施工情况以现场为准。",
+  "screen": "五山校园-鸟瞰.png",
+  "hash": "614119172",
+  "pass": true
+ },
+ "touch": {
+  "errors": [],
+  "entry": "index.html",
+  "intro": true,
+  "render": {
+   "frame": 66,
+   "calls": 53,
+   "triangles": 1344181,
+   "points": 5916,
+   "lines": 0
+  },
+  "collision": {
+   "openWater": true,
+   "bridges": true,
+   "gate": true,
+   "office": true
+  },
+  "search": true,
+  "readableButton": true,
+  "refCount": 8,
+  "matchedViews": 4,
+  "weather": 7,
+  "season": 4,
+  "walk_m": 1.726,
+  "flightUp_m": 11.26640297752261,
+  "units": 26,
+  "schools": 6,
+  "courts": 70,
+  "route": "约 667 米\n沿路网步行约 9 分钟。起终点距所选位置约 5 米和 31 米，这两段未计入。线路含台阶，门禁及施工情况以现场为准。",
+  "hash": "614119172",
+  "pass": true
+ }
+}

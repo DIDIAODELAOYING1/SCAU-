@@ -169,6 +169,9 @@ def _library(m, points):
                         _panel(m,at,c-.40*width,c+.40*width,bottom+.78,bottom+storey-.58,.05,
                                ('#62828b','#52717b','#75919a','#638994')[(j+2*k)%4])
                         _panel(m,at,c-.045,c+.045,bottom+.78,bottom+storey-.58,.08,'#e8dcca')
+                        if width>2:
+                            _post(m,at,theta,c,bottom+.69,width*.846,.30,.102,.165,'#d2c2ac')
+                            _post(m,at,theta,c,bottom+storey-1.24,width*.802,.072,.058,.11,'#446068')
                 for j in range(count+1):
                     s = max(.12, min(length-.12,j*width))
                     if length>13 and j%3 == 0:

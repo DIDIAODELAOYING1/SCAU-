@@ -1,0 +1,141 @@
+{
+  "sid": "mark:linfeng",
+  "key": "linfeng",
+  "name": "林风亭",
+  "kind": "校园景观",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "场景标记",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": null,
+    "center_WGS84_lon_lat": [
+      113.35390417,
+      23.15591113
+    ],
+    "center_local_m": [
+      101.9,
+      -562.27
+    ],
+    "center_UTM49N_m": [
+      741000.9,
+      2562726.73
+    ]
+  },
+  "footprint_local_m": null,
+  "geography_source": "上游标记与本版索引",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": null,
+  "height_input_m": null,
+  "height_basis": null,
+  "roof": null,
+  "window_arrangement": null,
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": "树木园正门西侧山坡上的凉亭，由林学与风景园林学院校友于 2018 年捐建。图中位置和檐饰按周边台阶与校方介绍示意。",
+  "mesh": {
+    "group": 723,
+    "triangles": 6556,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        98.146,
+        -566.595,
+        21.324
+      ],
+      [
+        106.757,
+        -557.945,
+        30.239
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#dbab52",
+      "#a43c31",
+      "#f3dfb8",
+      "#276265",
+      "#347963",
+      "#316e5e"
+    ],
+    "base_z_m": 22.77,
+    "modeled_top_from_datum_m": 7.47,
+    "minimum_vertex_offset_to_terrain_m": -2.258
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "856024877",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 6.3,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "856024876",
+      "class_OSM": "steps",
+      "width_m": 2.8,
+      "centerline_distance_m": 6.43,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "854103391",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 14.9,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "1492101771",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 20.37,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "1492101770",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 20.42,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "1492101768",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 23.69,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "紫荆类": 2,
+    "常绿乔木": 3
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": false
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "upstream",
+      "url": "https://github.com/DIDIAODELAOYING1/SCAU-/tree/1cddf672192387042fe53b8130649b08d68dd844/work/prepare.py",
+      "status": "沿用上游场景标记"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

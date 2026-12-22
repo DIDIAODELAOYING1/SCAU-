@@ -1,0 +1,269 @@
+{
+  "sid": "osm:way:205485830",
+  "key": "205485830",
+  "name": "第六教学大楼",
+  "kind": "教学楼",
+  "aliases": "教六 / 教6 / 继续教育学院 / 广州都柏林国际生命科学与技术学院 / 六教 / 第六教学楼 / 丁颖礼堂 / 学术交流中心 / 都柏林学院 / 国际教育学院 / 第6教学楼 / 6教",
+  "unit": "继续教育学院|国际教育学院|广州都柏林国际生命科学与技术学院",
+  "name_basis": "校方资料与地图对照",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "主区",
+    "center_WGS84_lon_lat": [
+      113.35083013,
+      23.15682447
+    ],
+    "center_local_m": [
+      -214.587,
+      -466.188
+    ],
+    "center_UTM49N_m": [
+      740684.413,
+      2562822.812
+    ],
+    "footprint_area_m2": 5350.44,
+    "footprint_principal_axis_grid_deg": 88.26
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -255.19,
+          -476.9
+        ],
+        [
+          -256.77,
+          -469.62
+        ],
+        [
+          -255.89,
+          -462.31
+        ],
+        [
+          -251.86,
+          -455.92
+        ],
+        [
+          -265.38,
+          -441.02
+        ],
+        [
+          -247.23,
+          -440.85
+        ],
+        [
+          -247.33,
+          -430.99
+        ],
+        [
+          -184.32,
+          -429.08
+        ],
+        [
+          -184.13,
+          -449.12
+        ],
+        [
+          -170.58,
+          -449.24
+        ],
+        [
+          -172.49,
+          -463.34
+        ],
+        [
+          -175.67,
+          -476.14
+        ],
+        [
+          -182.26,
+          -491.77
+        ],
+        [
+          -194.66,
+          -510.24
+        ],
+        [
+          -203.69,
+          -501.82
+        ],
+        [
+          -215.05,
+          -515.23
+        ],
+        [
+          -255.19,
+          -476.9
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": "模型主入口朝西南",
+  "entrance_direction": "西南台阶与侧门",
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 5,
+  "height_input_m": 21,
+  "height_basis": "资料与外观估算",
+  "roof": "阶梯礼堂与圆形采光屋盖、深挑檐",
+  "window_arrangement": "教六入口横向玻璃带，弧形楼翼有孔窗。",
+  "verified_window_count": null,
+  "main_colors": "砖红、银灰、浅褐",
+  "facade_material": "砖饰面、金属、玻璃",
+  "description_from_scene": "南门内的学术交流中心，设有丁颖礼堂。主入口有宽阔的台阶和跨越水面的长挑檐。",
+  "mesh": {
+    "group": 52,
+    "triangles": 22548,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -271.404,
+        -526.74,
+        11.609
+      ],
+      [
+        -170.521,
+        -429.026,
+        37.689
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#53636a",
+      "#fbf0d6",
+      "#f1eee1",
+      "#dae2e5",
+      "#eab58f",
+      "#b75f45"
+    ],
+    "base_z_m": 12.77,
+    "modeled_top_from_datum_m": 24.92,
+    "minimum_vertex_offset_to_terrain_m": -0.805,
+    "top_minus_GIS_height_m": 3.92,
+    "bbox_extension_W_S_E_N_m": [
+      6.024,
+      11.51,
+      0.059,
+      0.054
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "854849168",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 0.52,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "854849170",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 6.16,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "854849169",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 11.39,
+      "bridge": false
+    },
+    {
+      "name": "鄱阳路",
+      "osm_id": "856284164",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 12.23,
+      "bridge": false
+    },
+    {
+      "name": "丁颖南路",
+      "osm_id": "854849164",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 14.39,
+      "bridge": false
+    },
+    {
+      "name": "丁颖西路",
+      "osm_id": "854849163",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 19.74,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "紫荆类": 3,
+    "常绿乔木": 11
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "map19",
+      "url": "https://www.scau.edu.cn/_upload/article/files/91/7b/44ce55df4b02a79ed9c344cb8705/2fbcfa2e-c34a-4dd2-a780-c524d80e6128.pdf",
+      "status": "已读取 PDF 正文和页面图像"
+    },
+    {
+      "source_id": "study",
+      "url": "https://www.sohu.com/a/331521663_750868",
+      "status": "已读搜索索引中的正文摘录"
+    },
+    {
+      "source_id": "study2",
+      "url": "https://www.thepaper.cn/newsDetail_forward_9841528",
+      "status": "已读搜索索引中的正文摘录"
+    },
+    {
+      "source_id": "ding",
+      "url": "https://xzbgs.scau.edu.cn/2017/1013/c25a64805/page.htm",
+      "status": "已读搜索索引中的正文摘录"
+    },
+    {
+      "source_id": "ding-location",
+      "url": "https://scau.edu.cn/2026/0410/c1332a431701/page.htm",
+      "status": "已读搜索索引中的正文摘录"
+    },
+    {
+      "source_id": "osm-205485830",
+      "url": "https://www.openstreetmap.org/way/205485830",
+      "status": "上游索引"
+    },
+    {
+      "source_id": "faculty-205485830-0",
+      "url": "https://jxjy.scau.edu.cn/",
+      "status": "上游索引"
+    },
+    {
+      "source_id": "faculty-205485830-1",
+      "url": "https://cie.scau.edu.cn/",
+      "status": "上游索引"
+    },
+    {
+      "source_id": "faculty-205485830-2",
+      "url": "https://gdic.scau.edu.cn/",
+      "status": "上游索引"
+    },
+    {
+      "source_id": "osm:way:205485830",
+      "url": "https://www.openstreetmap.org/way/205485830",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "丁颖礼堂位于教六，三层观众席并非整楼层数。单体导出保留所在建筑，内部座席与声学空间未建",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

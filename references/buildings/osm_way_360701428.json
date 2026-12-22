@@ -1,0 +1,189 @@
+{
+  "sid": "osm:way:360701428",
+  "key": "360701428",
+  "name": "国立中山大学天文台",
+  "kind": "校园地标",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "校方与地图对照",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "主区",
+    "center_WGS84_lon_lat": [
+      113.34542516,
+      23.16284034
+    ],
+    "center_local_m": [
+      -778.913,
+      191.242
+    ],
+    "center_UTM49N_m": [
+      740120.087,
+      2563480.242
+    ],
+    "footprint_area_m2": 688.96,
+    "footprint_principal_axis_grid_deg": 87.39
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -811.25,
+          195.86
+        ],
+        [
+          -769.67,
+          200.54
+        ],
+        [
+          -769.0,
+          195.8
+        ],
+        [
+          -753.48,
+          196.05
+        ],
+        [
+          -753.09,
+          181.5
+        ],
+        [
+          -768.45,
+          180.8
+        ],
+        [
+          -768.52,
+          185.11
+        ],
+        [
+          -774.33,
+          183.39
+        ],
+        [
+          -778.55,
+          185.99
+        ],
+        [
+          -780.27,
+          191.0
+        ],
+        [
+          -786.54,
+          191.06
+        ],
+        [
+          -791.54,
+          185.93
+        ],
+        [
+          -797.65,
+          185.53
+        ],
+        [
+          -801.57,
+          188.29
+        ],
+        [
+          -810.23,
+          187.41
+        ],
+        [
+          -811.25,
+          195.86
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 3,
+  "height_input_m": 16,
+  "height_basis": "资料层数与形态估算",
+  "roof": null,
+  "window_arrangement": null,
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": "原国立中山大学天文台。两座圆顶观测室是这座灰色小楼最醒目的特征。",
+  "mesh": {
+    "group": 91,
+    "triangles": 2836,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -811.25,
+        180.698,
+        21.949
+      ],
+      [
+        -752.883,
+        200.54,
+        40.232
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#476c75",
+      "#80999b",
+      "#f5e7cc",
+      "#d9cbb4",
+      "#c2bfb3",
+      "#31494d"
+    ],
+    "base_z_m": 23.98,
+    "modeled_top_from_datum_m": 16.25,
+    "minimum_vertex_offset_to_terrain_m": -1.833,
+    "top_minus_GIS_height_m": 0.25,
+    "bbox_extension_W_S_E_N_m": [
+      0.0,
+      0.102,
+      0.207,
+      0.0
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "755197933",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 26.83,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "613986259",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 28.5,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 10,
+    "林地乔木": 2,
+    "紫荆类": 2
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm:way:360701428",
+      "url": "https://www.openstreetmap.org/way/360701428",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

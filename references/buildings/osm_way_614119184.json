@@ -1,0 +1,402 @@
+{
+  "sid": "osm:way:614119184",
+  "key": "614119184",
+  "name": "图书馆总馆",
+  "kind": "教学科研",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "校方与地图对照",
+  "grade": "B",
+  "grade_basis": "有地图轮廓并经多项实景参考比对，尺寸仍有估计",
+  "location": {
+    "zone": "主区",
+    "center_WGS84_lon_lat": [
+      113.34824812,
+      23.16019833
+    ],
+    "center_local_m": [
+      -485.071,
+      -96.744
+    ],
+    "center_UTM49N_m": [
+      740413.929,
+      2563192.256
+    ],
+    "footprint_area_m2": 8267.12,
+    "footprint_principal_axis_grid_deg": 167.21
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -555.17,
+          -109.71
+        ],
+        [
+          -556.55,
+          -103.63
+        ],
+        [
+          -558.67,
+          -104.11
+        ],
+        [
+          -560.45,
+          -96.27
+        ],
+        [
+          -558.33,
+          -95.79
+        ],
+        [
+          -559.14,
+          -92.16
+        ],
+        [
+          -545.01,
+          -88.99
+        ],
+        [
+          -549.1,
+          -70.95
+        ],
+        [
+          -567.68,
+          -75.11
+        ],
+        [
+          -571.26,
+          -59.3
+        ],
+        [
+          -543.44,
+          -53.06
+        ],
+        [
+          -544.54,
+          -48.23
+        ],
+        [
+          -542.74,
+          -47.82
+        ],
+        [
+          -543.96,
+          -42.44
+        ],
+        [
+          -505.84,
+          -33.9
+        ],
+        [
+          -504.13,
+          -41.45
+        ],
+        [
+          -530.62,
+          -47.38
+        ],
+        [
+          -528.2,
+          -58.04
+        ],
+        [
+          -531.47,
+          -58.77
+        ],
+        [
+          -528.82,
+          -70.45
+        ],
+        [
+          -521.78,
+          -68.86
+        ],
+        [
+          -520.07,
+          -76.43
+        ],
+        [
+          -495.54,
+          -70.92
+        ],
+        [
+          -496.73,
+          -65.67
+        ],
+        [
+          -482.93,
+          -62.58
+        ],
+        [
+          -483.34,
+          -60.77
+        ],
+        [
+          -475.59,
+          -59.02
+        ],
+        [
+          -475.99,
+          -57.24
+        ],
+        [
+          -468.86,
+          -55.64
+        ],
+        [
+          -468.29,
+          -58.17
+        ],
+        [
+          -447.29,
+          -53.46
+        ],
+        [
+          -447.87,
+          -50.93
+        ],
+        [
+          -442.2,
+          -49.67
+        ],
+        [
+          -436.23,
+          -75.99
+        ],
+        [
+          -442.89,
+          -77.49
+        ],
+        [
+          -443.38,
+          -75.29
+        ],
+        [
+          -454.78,
+          -77.84
+        ],
+        [
+          -450.02,
+          -98.85
+        ],
+        [
+          -439.26,
+          -96.44
+        ],
+        [
+          -439.76,
+          -94.22
+        ],
+        [
+          -432.28,
+          -92.54
+        ],
+        [
+          -417.96,
+          -155.64
+        ],
+        [
+          -459.7,
+          -165.01
+        ],
+        [
+          -465.35,
+          -140.14
+        ],
+        [
+          -468.81,
+          -140.91
+        ],
+        [
+          -473.71,
+          -119.28
+        ],
+        [
+          -470.25,
+          -118.5
+        ],
+        [
+          -474.54,
+          -99.59
+        ],
+        [
+          -486.49,
+          -102.28
+        ],
+        [
+          -484.37,
+          -111.66
+        ],
+        [
+          -517.79,
+          -119.16
+        ],
+        [
+          -521.64,
+          -102.19
+        ],
+        [
+          -555.17,
+          -109.71
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": "南偏东约 13°",
+  "entrance_direction": "模型南偏东台阶",
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 4,
+  "height_input_m": 19,
+  "height_basis": "资料层数与形态估算",
+  "roof": "主馆分区平顶、宽挑檐和采光顶。档案楼、信息楼分别保留地图轮廓。",
+  "window_arrangement": "模型入口六组格窗，红色立柱分隔。实际中央透空网格更密。",
+  "verified_window_count": null,
+  "main_colors": "红、米白、绿灰",
+  "facade_material": "砖饰面、浅色格栅、玻璃",
+  "description_from_scene": "总馆在行政楼以北、宁荫湖以南。主楼四层，信息楼三层，后座五层。",
+  "mesh": {
+    "group": 132,
+    "triangles": 20696,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -572.169,
+        -165.918,
+        15.748
+      ],
+      [
+        -417.05,
+        -32.993,
+        35.09
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#446068",
+      "#d2c2ac",
+      "#e8dcca",
+      "#a4533a",
+      "#75919a",
+      "#62828b"
+    ],
+    "base_z_m": 16.34,
+    "modeled_top_from_datum_m": 18.75,
+    "minimum_vertex_offset_to_terrain_m": -0.392,
+    "top_minus_GIS_height_m": -0.25,
+    "bbox_extension_W_S_E_N_m": [
+      0.909,
+      0.908,
+      0.91,
+      0.907
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "865561490",
+      "class_OSM": "pedestrian",
+      "width_m": 4.0,
+      "centerline_distance_m": 0.36,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "865561491",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 2.73,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "957193790",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 8.82,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "957193792",
+      "class_OSM": "steps",
+      "width_m": 2.8,
+      "centerline_distance_m": 12.23,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "957193791",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 12.92,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "957193788",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 17.45,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "紫荆类": 7,
+    "常绿乔木": 29,
+    "林地乔木": 3
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [
+    {
+      "id": "photo-lib",
+      "url": "https://commons.wikimedia.org/wiki/File:华南农业大学_图书馆_-_panoramio.jpg",
+      "date": "2009-09-23",
+      "view": "主馆正面，中央白色挑檐和浅色透空方格，砖红柱，侧翼为绿色窗，白色外楼梯及宽入口石阶。",
+      "file": "references/library/lib.jpg",
+      "camera_tag_lon_lat": [
+        113.348603,
+        23.158512
+      ],
+      "projection_solved": false
+    }
+  ],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "map19",
+      "url": "https://www.scau.edu.cn/_upload/article/files/91/7b/44ce55df4b02a79ed9c344cb8705/2fbcfa2e-c34a-4dd2-a780-c524d80e6128.pdf",
+      "status": "已读取 PDF 正文和页面图像"
+    },
+    {
+      "source_id": "lib-pdf",
+      "url": "https://lib.scau.edu.cn/_upload/article/files/dc/af/132752ab4c32ae0f3d8ea983be9e/7fab7d2f-5e6a-4d20-be00-9784852adc08.pdf#page=6",
+      "status": "已读取 PDF 正文和页面图像"
+    },
+    {
+      "source_id": "lib-intro",
+      "url": "https://lib.scau.edu.cn/2020/0529/c11449a247000/page.htm",
+      "status": "已读搜索索引中的正文摘录"
+    },
+    {
+      "source_id": "photo-lib",
+      "url": "https://commons.wikimedia.org/wiki/File:华南农业大学_图书馆_-_panoramio.jpg",
+      "status": "目视核对照片和文件说明"
+    },
+    {
+      "source_id": "osm:way:614119184",
+      "url": "https://www.openstreetmap.org/way/614119184",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "主馆楼层、东侧外梯、入口平台级差和格栅分格。全馆面积含分馆",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

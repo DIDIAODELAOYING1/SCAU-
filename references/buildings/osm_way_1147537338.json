@@ -1,0 +1,217 @@
+{
+  "sid": "osm:way:1147537338",
+  "key": "1147537338",
+  "name": "六一建筑 243",
+  "kind": "学生公寓",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "模型编号",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "六一",
+    "center_WGS84_lon_lat": [
+      113.34912471,
+      23.16519798
+    ],
+    "center_local_m": [
+      -404.226,
+      458.499
+    ],
+    "center_UTM49N_m": [
+      740494.774,
+      2563747.499
+    ],
+    "footprint_area_m2": 2446.53,
+    "footprint_principal_axis_grid_deg": 88.94
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -444.5,
+          468.65
+        ],
+        [
+          -437.52,
+          468.79
+        ],
+        [
+          -437.71,
+          479.19
+        ],
+        [
+          -426.82,
+          479.4
+        ],
+        [
+          -426.86,
+          481.57
+        ],
+        [
+          -420.07,
+          481.69
+        ],
+        [
+          -420.12,
+          484.45
+        ],
+        [
+          -375.43,
+          485.25
+        ],
+        [
+          -375.25,
+          474.92
+        ],
+        [
+          -379.75,
+          474.84
+        ],
+        [
+          -379.16,
+          442.03
+        ],
+        [
+          -374.26,
+          442.12
+        ],
+        [
+          -374.02,
+          429.14
+        ],
+        [
+          -420.54,
+          428.28
+        ],
+        [
+          -420.91,
+          448.52
+        ],
+        [
+          -391.68,
+          449.05
+        ],
+        [
+          -391.98,
+          465.37
+        ],
+        [
+          -417.44,
+          464.9
+        ],
+        [
+          -417.37,
+          460.73
+        ],
+        [
+          -434.45,
+          460.41
+        ],
+        [
+          -434.28,
+          451.5
+        ],
+        [
+          -444.18,
+          451.32
+        ],
+        [
+          -444.5,
+          468.65
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 6,
+  "height_input_m": 19.8,
+  "height_basis": "类型估算",
+  "roof": "程序化屋面，局部有设备体或坡屋盖，实景待核",
+  "window_arrangement": "依据边长与估计层数排列，非逐窗调查",
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 290,
+    "triangles": 1060,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -445.97,
+        427.08,
+        7.755
+      ],
+      [
+        -373.623,
+        486.478,
+        33.057
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#f8ecd8",
+      "#f1dec2",
+      "#748c91",
+      "#b0a692",
+      "#dbd4c7",
+      "#f5e6cf"
+    ],
+    "base_z_m": 11.43,
+    "modeled_top_from_datum_m": 21.63,
+    "minimum_vertex_offset_to_terrain_m": -3.472,
+    "top_minus_GIS_height_m": 1.83,
+    "bbox_extension_W_S_E_N_m": [
+      1.47,
+      1.2,
+      0.397,
+      1.228
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": "华农紫薇路",
+      "osm_id": "188246618",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 22.34,
+      "bridge": false
+    },
+    {
+      "name": "华农紫薇路",
+      "osm_id": "884012012",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 32.47,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 22,
+    "林地乔木": 2,
+    "黄花风铃木类": 1
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm:way:1147537338",
+      "url": "https://www.openstreetmap.org/way/1147537338",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验，名称为模型编号，层数与高度均按用途或面积估计",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

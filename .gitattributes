@@ -5,4 +5,7 @@
 *.qgz binary
 *.gpkg binary
 *.gz binary
+*.mp4 binary
+*.glb binary
 /index.html -text -diff
+/tiles/*.js -text -diff

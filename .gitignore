@@ -24,3 +24,6 @@ Thumbs.db
 /work/*.npz
 /work/*.pkl
 *.qgz~
+
+!/media/Digital-SCAU-720p.mp4
+/work/gis.pickle

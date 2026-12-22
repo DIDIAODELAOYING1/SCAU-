@@ -1,0 +1,200 @@
+{
+  "sid": "osm:way:918104236",
+  "key": "918104236",
+  "name": "伟南楼",
+  "kind": "教学科研",
+  "aliases": "22-1号楼",
+  "unit": null,
+  "name_basis": "OSM 名称",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "主区",
+    "center_WGS84_lon_lat": [
+      113.34457255,
+      23.1636964
+    ],
+    "center_local_m": [
+      -867.762,
+      284.658
+    ],
+    "center_UTM49N_m": [
+      740031.238,
+      2563573.658
+    ],
+    "footprint_area_m2": 375.33,
+    "footprint_principal_axis_grid_deg": 76.26
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -885.37,
+          279.52
+        ],
+        [
+          -863.68,
+          284.81
+        ],
+        [
+          -864.98,
+          290.07
+        ],
+        [
+          -869.09,
+          289.06
+        ],
+        [
+          -871.07,
+          297.1
+        ],
+        [
+          -856.53,
+          300.65
+        ],
+        [
+          -854.66,
+          293.06
+        ],
+        [
+          -860.15,
+          291.72
+        ],
+        [
+          -856.76,
+          278.0
+        ],
+        [
+          -883.39,
+          271.49
+        ],
+        [
+          -885.37,
+          279.52
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 4,
+  "height_input_m": 14.8,
+  "height_basis": "类型估算",
+  "roof": "程序化屋面，局部有设备体或坡屋盖，实景待核",
+  "window_arrangement": "依据边长与估计层数排列，非逐窗调查",
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 190,
+    "triangles": 324,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -885.842,
+        271.019,
+        18.398
+      ],
+      [
+        -854.188,
+        301.121,
+        34.527
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#f8ecd8",
+      "#587a81",
+      "#e2ad87",
+      "#b0a692",
+      "#dbd4c7",
+      "#b8ab94"
+    ],
+    "base_z_m": 19.73,
+    "modeled_top_from_datum_m": 14.8,
+    "minimum_vertex_offset_to_terrain_m": -1.129,
+    "top_minus_GIS_height_m": 0.0,
+    "bbox_extension_W_S_E_N_m": [
+      0.472,
+      0.471,
+      0.472,
+      0.471
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "918104235",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 2.32,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "755197935",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 6.91,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "871201140",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 7.04,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "693383721",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 7.51,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "693383722",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 7.51,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "918104237",
+      "class_OSM": "path",
+      "width_m": 2.3,
+      "centerline_distance_m": 11.87,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 3,
+    "紫荆类": 1
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm:way:918104236",
+      "url": "https://www.openstreetmap.org/way/918104236",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验，层数与高度均按用途或面积估计",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

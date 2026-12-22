@@ -1,0 +1,27 @@
+{
+  "file": "Digital-SCAU-720p.mp4",
+  "bytes": 37075015,
+  "duration_s": 54.0,
+  "video": "H.264",
+  "resolution": [
+    1280,
+    720
+  ],
+  "fps": 30,
+  "frames": 1620,
+  "repeated_frames": 0,
+  "mean_luma_range": [
+    65.43853081597223,
+    189.92366536458334
+  ],
+  "frame_difference_min_median_max": [
+    0.11344401041666667,
+    14.109185112847221,
+    34.09198676215278
+  ],
+  "audio": "AAC stereo 48000 Hz",
+  "audio_duration_s": 54.0,
+  "audio_rms": 0.11918134242296219,
+  "sha256": "e06ffa95e4bc45f3ce60627785c8e7c6c03612906eca2ea79badaa9852b83f27",
+  "source_sha256": "09b3034db3c21b14c9f0260420b765376000963b7b0fdb916c7108256a039d3f"
+}

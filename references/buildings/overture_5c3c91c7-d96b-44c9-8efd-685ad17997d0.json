@@ -1,0 +1,159 @@
+{
+  "sid": "overture:5c3c91c7-d96b-44c9-8efd-685ad17997d0",
+  "key": "overture:5c3c91c7-d96b-44c9-8efd-685ad17997d0",
+  "name": "主区建筑 547",
+  "kind": "其他建筑",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "模型编号",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "主区",
+    "center_WGS84_lon_lat": [
+      113.34934191,
+      23.15798802
+    ],
+    "center_local_m": [
+      -369.094,
+      -339.765
+    ],
+    "center_UTM49N_m": [
+      740529.906,
+      2562949.235
+    ],
+    "footprint_area_m2": 67.5,
+    "footprint_principal_axis_grid_deg": 8.81
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -366.07,
+          -344.78
+        ],
+        [
+          -373.49,
+          -343.64
+        ],
+        [
+          -372.11,
+          -334.74
+        ],
+        [
+          -364.7,
+          -335.9
+        ],
+        [
+          -366.07,
+          -344.78
+        ]
+      ]
+    ]
+  },
+  "geography_source": "Overture Maps",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 1,
+  "height_input_m": 3.7,
+  "height_basis": "类型估算",
+  "roof": "程序化屋面，局部有设备体或坡屋盖，实景待核",
+  "window_arrangement": "依据边长与估计层数排列，非逐窗调查",
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 592,
+    "triangles": 60,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -373.935,
+        -345.225,
+        8.11
+      ],
+      [
+        -364.255,
+        -334.294,
+        13.449
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#f4e7d1",
+      "#cc946f",
+      "#b0a692",
+      "#5a7a80",
+      "#b8ab94"
+    ],
+    "base_z_m": 9.75,
+    "modeled_top_from_datum_m": 3.7,
+    "minimum_vertex_offset_to_terrain_m": -1.439,
+    "top_minus_GIS_height_m": -0.0,
+    "bbox_extension_W_S_E_N_m": [
+      0.445,
+      0.445,
+      0.445,
+      0.446
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": "华农巢湖路",
+      "osm_id": "855268103",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 11.43,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "855268105",
+      "class_OSM": "path",
+      "width_m": 2.3,
+      "centerline_distance_m": 15.76,
+      "bridge": false
+    },
+    {
+      "name": "华农巢湖路",
+      "osm_id": "852603763",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 16.73,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "614119168",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 16.75,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "紫荆类": 5,
+    "常绿乔木": 2
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "overture:5c3c91c7-d96b-44c9-8efd-685ad17997d0",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验，名称为模型编号，层数与高度均按用途或面积估计",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

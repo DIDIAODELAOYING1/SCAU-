@@ -1,0 +1,201 @@
+{
+  "sid": "osm:way:693481413",
+  "key": "693481413",
+  "name": "惠泽亭",
+  "kind": "其他建筑",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "校方与地图对照",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "主区",
+    "center_WGS84_lon_lat": [
+      113.34498256,
+      23.15810947
+    ],
+    "center_local_m": [
+      -815.802,
+      -333.51
+    ],
+    "center_UTM49N_m": [
+      740083.198,
+      2562955.49
+    ],
+    "footprint_area_m2": 16.36,
+    "footprint_principal_axis_grid_deg": 21.21
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -815.03,
+          -335.68
+        ],
+        [
+          -815.81,
+          -335.81
+        ],
+        [
+          -816.59,
+          -335.67
+        ],
+        [
+          -817.29,
+          -335.27
+        ],
+        [
+          -817.8,
+          -334.66
+        ],
+        [
+          -818.08,
+          -333.92
+        ],
+        [
+          -818.08,
+          -333.12
+        ],
+        [
+          -817.81,
+          -332.38
+        ],
+        [
+          -817.35,
+          -331.81
+        ],
+        [
+          -816.75,
+          -331.42
+        ],
+        [
+          -816.05,
+          -331.23
+        ],
+        [
+          -815.32,
+          -331.26
+        ],
+        [
+          -814.65,
+          -331.53
+        ],
+        [
+          -814.08,
+          -331.97
+        ],
+        [
+          -813.69,
+          -332.59
+        ],
+        [
+          -813.51,
+          -333.28
+        ],
+        [
+          -813.55,
+          -334.0
+        ],
+        [
+          -813.81,
+          -334.67
+        ],
+        [
+          -814.33,
+          -335.28
+        ],
+        [
+          -815.03,
+          -335.68
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 1,
+  "height_input_m": 5,
+  "height_basis": "资料层数与形态估算",
+  "roof": null,
+  "window_arrangement": null,
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 157,
+    "triangles": 102,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -818.337,
+        -335.707,
+        7.188
+      ],
+      [
+        -813.263,
+        -331.313,
+        12.498
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#fbecd6",
+      "#bd994e",
+      "#336f67",
+      "#387c72"
+    ],
+    "base_z_m": 7.19,
+    "modeled_top_from_datum_m": 5.31,
+    "minimum_vertex_offset_to_terrain_m": 0.2,
+    "top_minus_GIS_height_m": 0.31,
+    "bbox_extension_W_S_E_N_m": [
+      0.257,
+      -0.103,
+      0.247,
+      -0.083
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "693487420",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 0.39,
+      "bridge": false
+    },
+    {
+      "name": "华农长江路",
+      "osm_id": "858352692",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 24.42,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 3
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm:way:693481413",
+      "url": "https://www.openstreetmap.org/way/693481413",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

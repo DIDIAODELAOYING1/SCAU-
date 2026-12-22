@@ -1,0 +1,200 @@
+{
+  "sid": "osm:way:1492101745",
+  "key": "1492101745",
+  "name": "综合体育馆 · 训练馆",
+  "kind": "体育",
+  "aliases": "奥冠体育 / 奥冠训练馆",
+  "unit": null,
+  "name_basis": "校方与地图对照",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "主区",
+    "center_WGS84_lon_lat": [
+      113.35556363,
+      23.15525546
+    ],
+    "center_local_m": [
+      273.042,
+      -632.148
+    ],
+    "center_UTM49N_m": [
+      741172.042,
+      2562656.852
+    ],
+    "footprint_area_m2": 3210.98,
+    "footprint_principal_axis_grid_deg": 89.86
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          233.31,
+          -653.37
+        ],
+        [
+          232.66,
+          -618.03
+        ],
+        [
+          244.81,
+          -618.01
+        ],
+        [
+          244.79,
+          -611.33
+        ],
+        [
+          316.7,
+          -611.16
+        ],
+        [
+          316.71,
+          -613.61
+        ],
+        [
+          311.62,
+          -613.63
+        ],
+        [
+          311.63,
+          -618.17
+        ],
+        [
+          317.67,
+          -618.16
+        ],
+        [
+          304.0,
+          -653.23
+        ],
+        [
+          233.31,
+          -653.37
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 2,
+  "height_input_m": 15,
+  "height_basis": "资料层数与形态估算",
+  "roof": null,
+  "window_arrangement": null,
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 317,
+    "triangles": 10868,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        227.0,
+        -655.28,
+        17.032
+      ],
+      [
+        317.67,
+        -599.992,
+        32.742
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#6e7878",
+      "#f4f0df",
+      "#e1dcd0",
+      "#e5d7be",
+      "#d6c4a5",
+      "#ece3cd"
+    ],
+    "base_z_m": 17.53,
+    "modeled_top_from_datum_m": 15.21,
+    "minimum_vertex_offset_to_terrain_m": -0.583,
+    "top_minus_GIS_height_m": 0.21,
+    "bbox_extension_W_S_E_N_m": [
+      5.66,
+      1.91,
+      0.0,
+      11.168
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "1492101769",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 0.99,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "1492101772",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 2.77,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "1492101742",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 4.9,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "1492101775",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 5.63,
+      "bridge": false
+    },
+    {
+      "name": "华农紫荆路",
+      "osm_id": "852603759",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 17.4,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "1492101774",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 21.82,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "紫荆类": 1,
+    "常绿乔木": 5
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm:way:1492101745",
+      "url": "https://www.openstreetmap.org/way/1492101745",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

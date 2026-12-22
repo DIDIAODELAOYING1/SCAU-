@@ -1,0 +1,174 @@
+{
+  "sid": "overture:d70582d8-5468-4f08-9035-b6f056adfcec",
+  "key": "overture:d70582d8-5468-4f08-9035-b6f056adfcec",
+  "name": "主区建筑 340",
+  "kind": "其他建筑",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "模型编号",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "主区",
+    "center_WGS84_lon_lat": [
+      113.34439475,
+      23.16255303
+    ],
+    "center_local_m": [
+      -883.932,
+      157.718
+    ],
+    "center_UTM49N_m": [
+      740015.068,
+      2563446.718
+    ],
+    "footprint_area_m2": 120.94,
+    "footprint_principal_axis_grid_deg": 89.08
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -873.95,
+          154.83
+        ],
+        [
+          -893.82,
+          154.52
+        ],
+        [
+          -893.92,
+          160.6
+        ],
+        [
+          -874.05,
+          160.92
+        ],
+        [
+          -873.95,
+          154.83
+        ]
+      ]
+    ]
+  },
+  "geography_source": "Overture Maps",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 2,
+  "height_input_m": 7.4,
+  "height_basis": "类型估算",
+  "roof": "程序化屋面，局部有设备体或坡屋盖，实景待核",
+  "window_arrangement": "依据边长与估计层数排列，非逐窗调查",
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 386,
+    "triangles": 72,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -894.316,
+        154.124,
+        15.078
+      ],
+      [
+        -873.554,
+        161.316,
+        23.389
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#ecdfc9",
+      "#748c91",
+      "#b0a692",
+      "#eee5d2",
+      "#b8ab94"
+    ],
+    "base_z_m": 15.99,
+    "modeled_top_from_datum_m": 7.4,
+    "minimum_vertex_offset_to_terrain_m": -0.711,
+    "top_minus_GIS_height_m": 0.0,
+    "bbox_extension_W_S_E_N_m": [
+      0.396,
+      0.396,
+      0.396,
+      0.396
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "693341428",
+      "class_OSM": "steps",
+      "width_m": 2.8,
+      "centerline_distance_m": 5.17,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "613986263",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 23.97,
+      "bridge": false
+    },
+    {
+      "name": "华农华山路",
+      "osm_id": "613986269",
+      "class_OSM": "living_street",
+      "width_m": 5.4,
+      "centerline_distance_m": 28.47,
+      "bridge": false
+    },
+    {
+      "name": "华农华山路",
+      "osm_id": "613986264",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 28.59,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "871201139",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 29.52,
+      "bridge": false
+    },
+    {
+      "name": "华农华山路",
+      "osm_id": "1062376768",
+      "class_OSM": "living_street",
+      "width_m": 5.4,
+      "centerline_distance_m": 29.52,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 4
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "overture:d70582d8-5468-4f08-9035-b6f056adfcec",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验，名称为模型编号，层数与高度均按用途或面积估计",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

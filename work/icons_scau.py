@@ -172,18 +172,21 @@ def _administration(f):
 
 
 def _historic(f):
+    from twin_heritage import historic_roof,west_porch,historic_windows
     b=f.box
     # This U opens to the west, as visible in the digitised footprint.
     f.block(0,8.11,52.55,22.54,11.78,3,15,6,BRICK,1.05,(0,2))
     b(0,8.11,4.36,53,23.17,.37,IVORY)
     b(0,8.11,11.77,53.4,23.6,.43,RED)
-    f.roof(0,8.11,12.56,56.43,25.28,3.53)
+    historic_roof(f,0,8.11,12.56,56.43,25.28,3.53)
+    historic_windows(f,0,8.11,52.55,22.54,11.78,1.05,15,6,(0,2))
     for sign in (-1,1):
         x=sign*36.55
         f.block(x,-.5,20.8,37.86,10.78,3,5,10,BRICK,1.02)
         b(x,-.5,4.33,21.23,38.3,.29,IVORY)
         b(x,-.5,10.8,21.76,38.83,.43,RED)
-        f.roof(x,-.5,11.56,41.39,23.95,3.15,pi/2)
+        historic_roof(f,x,-.5,11.56,41.39,23.95,3.15,pi/2)
+        historic_windows(f,x,-.5,20.8,37.86,10.78,1.02,5,10,(0,1,2,3))
         for j in (-1,1):
             b(x+j*9.73,-19.63,.98,.75,.52,9.77,ROSE)
         # Shaded gallery with balustrade.
@@ -196,20 +199,7 @@ def _historic(f):
             b(x+(j-1.5)*4.66,-4.85,4.57,.43,.42,7.22,RED)
     # Projecting six-column porch, shallow canopy and broad ceremonial stair.
     b(0,-6.44,0,23.91,6.7,1.55,STONE)
-    b(0,-3.55,1.55,21.6,1.37,4.17,SHADOW)
-    for k in range(6):
-        x=(k-2.5)*4.15
-        b(x,-8.75,1.55,1,1,.5,IVORY)
-        b(x,-8.75,2.05,.79,.79,3.2,RED)
-        b(x,-8.75,5.22,1.14,1.13,.52,GOLD)
-    b(0,-6.65,5.67,23.42,6.53,.91,RED)
-    b(0,-10,5.9,7.17,.21,.88,SHADOW)
-    b(0,-10.13,6.68,7.35,.28,.14,GOLD)
-    f.roof(0,-6.45,6.97,25.36,9.6,2.12)
-    f.steps(0,-9.79,20.2,9,.35,.172)
-    for j in range(2,10):
-        for sign in (-1,1):
-            b(sign*10.51,-9.79-(9.5-j)*.35,j*.172,.39,.4,.71,IVORY)
+    west_porch(f)
 
 
 def _museum(f):
@@ -270,6 +260,19 @@ def _hall(f):
     f.lathe(0,0,[(.073,12.62,shadow),(.067,12.79,lip),(.025,14.0,shadow),(0,14.05,lip)],10)
     for i in range(n):
         a0=(i-.5)*pitch
+        # Geometric clerestory mullions, cap joints and shaped drip edges.
+        for k in range(4):
+            post(a0+pitch*(k+.5)/4,11.134,6.91,.115,.044,1.32,'#b4c0bd')
+        for j in range(20):
+            p,q=2.08+j*.49,2.08+(j+1)*.49
+            H=lambda r:8.613+3.24*(1-(r/11.94)**2)
+            arcstrip(a0-.0017,a0+.0017,p,H(p),q,H(q),'#c2c5c0')
+        for h in (1.01,4.97,6.77,8.31):
+            r=14.75 if h<6 else 11.35
+            for j in range(6):
+                arcstrip(a0+pitch*j/6,a0+pitch*(j+1)/6,r,h,r,h+.046,'#babeb7')
+        post(a0,14.96,1.01,.11,.12,4.04,'#ced2c8')
+        for z in (1.24,2.93,4.66):post(a0,14.96,z,.14,.18,.055,'#888f8c')
         post(a0,1.86,11.84,.19,.085,.37,white)
         post(a0,11.16,6.83,.27,.31,1.53,white)
         post(a0+.5*pitch,11.13,6.88,.13,.083,1.4,trim)
@@ -353,6 +356,10 @@ _BUILDERS = {
 
 
 def build(m, id, points):
+    if str(id)=='693383712':
+        from twin_heritage import pavilion
+        pavilion(Frame(m,points,pi))
+        return True
     spec = _BUILDERS.get(str(id))
     if spec is None:
         return False

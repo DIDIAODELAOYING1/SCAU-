@@ -1,0 +1,221 @@
+{
+  "sid": "osm:way:1492101744",
+  "key": "1492101744",
+  "name": "综合体育馆 · 竞赛馆",
+  "kind": "体育",
+  "aliases": "奥冠体育 / 奥冠竞赛馆",
+  "unit": null,
+  "name_basis": "校方与地图对照",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "主区",
+    "center_WGS84_lon_lat": [
+      113.35455191,
+      23.15507323
+    ],
+    "center_local_m": [
+      169.744,
+      -654.009
+    ],
+    "center_UTM49N_m": [
+      741068.744,
+      2562634.991
+    ],
+    "footprint_area_m2": 8961.76,
+    "footprint_principal_axis_grid_deg": 88.73
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          115.07,
+          -619.72
+        ],
+        [
+          141.4,
+          -618.77
+        ],
+        [
+          141.29,
+          -612.23
+        ],
+        [
+          223.42,
+          -610.25
+        ],
+        [
+          225.14,
+          -687.76
+        ],
+        [
+          211.25,
+          -688.0
+        ],
+        [
+          211.42,
+          -694.81
+        ],
+        [
+          113.35,
+          -696.41
+        ],
+        [
+          113.29,
+          -694.05
+        ],
+        [
+          119.73,
+          -693.91
+        ],
+        [
+          119.61,
+          -688.89
+        ],
+        [
+          112.83,
+          -689.05
+        ],
+        [
+          114.68,
+          -631.99
+        ],
+        [
+          115.07,
+          -619.72
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 4,
+  "height_input_m": 23.7,
+  "height_basis": "设计资料",
+  "roof": null,
+  "window_arrangement": null,
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": "沿紫荆路由西向东依次是游泳馆、竞赛馆和训练馆。金色折板幕墙下设步行骑楼，树伞广场位于前两馆之间。",
+  "mesh": {
+    "group": 316,
+    "triangles": 19666,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        111.82,
+        -697.16,
+        17.032
+      ],
+      [
+        237.5,
+        -599.992,
+        43.404
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#6e7878",
+      "#e1dcd0",
+      "#f4f0df",
+      "#e5d7be",
+      "#d6c4a5",
+      "#ece3cd"
+    ],
+    "base_z_m": 17.53,
+    "modeled_top_from_datum_m": 25.87,
+    "minimum_vertex_offset_to_terrain_m": -0.3,
+    "top_minus_GIS_height_m": 2.17,
+    "bbox_extension_W_S_E_N_m": [
+      1.01,
+      0.75,
+      12.36,
+      10.258
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "1492101783",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 0.81,
+      "bridge": true
+    },
+    {
+      "name": null,
+      "osm_id": "1492101772",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 1.39,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "1492101774",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 1.56,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "1492101773",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 2.01,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "1492101762",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 2.93,
+      "bridge": true
+    },
+    {
+      "name": null,
+      "osm_id": "1492101763",
+      "class_OSM": "steps",
+      "width_m": 2.8,
+      "centerline_distance_m": 2.93,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 3
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "arena",
+      "url": "https://scau.edu.cn/2023/0522/c1534a347149/page.htm",
+      "status": "已读搜索索引中的正文摘录"
+    },
+    {
+      "source_id": "arena-design",
+      "url": "https://www.archiposition.com/items/9628ce9147",
+      "status": "已读网页正文"
+    },
+    {
+      "source_id": "osm:way:1492101744",
+      "url": "https://www.openstreetmap.org/way/1492101744",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

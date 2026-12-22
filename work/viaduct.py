@@ -32,7 +32,10 @@ def grade(xx,yy,zz,G):
 
 def ease(u):
     u=max(0,min(u,1));return u*u*(3.-2*u)
-def bridge_level(s):return 18.20+6.8*ease(s/91)+.98*math.sin(s/244*pi)-1.60*ease((s-184)/60)
+def bridge_level(s):
+    # Taishan's sports apron is lower than the estimated east approach in v1.
+    # Descend continuously to the final road + 0.394 m render separation.
+    return 18.20+6.8*ease(s/91)+.98*math.sin(s/244*pi)-10.087*ease((s-98)/146)
 def route_z(x,y,height):
     u=x-321
     if 0<u<244.4 and abs(y-(-589.8+.028*u))<10.4:return bridge_level(u)+.72

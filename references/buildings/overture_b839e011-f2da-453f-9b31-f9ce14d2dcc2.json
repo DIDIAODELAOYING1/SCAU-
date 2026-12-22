@@ -1,0 +1,131 @@
+{
+  "sid": "overture:b839e011-f2da-453f-9b31-f9ce14d2dcc2",
+  "key": "overture:b839e011-f2da-453f-9b31-f9ce14d2dcc2",
+  "name": "启林建筑 432",
+  "kind": "其他建筑",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "模型编号",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "启林",
+    "center_WGS84_lon_lat": [
+      113.36252063,
+      23.16584935
+    ],
+    "center_local_m": [
+      966.566,
+      552.853
+    ],
+    "center_UTM49N_m": [
+      741865.566,
+      2563841.853
+    ],
+    "footprint_area_m2": 36.04,
+    "footprint_principal_axis_grid_deg": 36.2
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          967.22,
+          548.66
+        ],
+        [
+          962.37,
+          552.2
+        ],
+        [
+          965.92,
+          557.05
+        ],
+        [
+          970.76,
+          553.5
+        ],
+        [
+          967.22,
+          548.66
+        ]
+      ]
+    ]
+  },
+  "geography_source": "Overture Maps",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 1,
+  "height_input_m": 3.4,
+  "height_basis": "类型估算",
+  "roof": "程序化屋面，局部有设备体或坡屋盖，实景待核",
+  "window_arrangement": "依据边长与估计层数排列，非逐窗调查",
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 477,
+    "triangles": 24,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        961.825,
+        548.115,
+        -7.097
+      ],
+      [
+        971.305,
+        557.595,
+        -3.697
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#65a59b",
+      "#ecdfc9"
+    ],
+    "base_z_m": -7.1,
+    "modeled_top_from_datum_m": 3.4,
+    "minimum_vertex_offset_to_terrain_m": 0.226,
+    "top_minus_GIS_height_m": -0.0,
+    "bbox_extension_W_S_E_N_m": [
+      0.545,
+      0.545,
+      0.545,
+      0.545
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "986109448",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 88.23,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 2
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "overture:b839e011-f2da-453f-9b31-f9ce14d2dcc2",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验，名称为模型编号，层数与高度均按用途或面积估计",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

@@ -1,0 +1,246 @@
+{
+  "sid": "osm:way:205495146",
+  "key": "205495146",
+  "name": "第四教学大楼",
+  "kind": "教学楼",
+  "aliases": "111号楼 / 教四 / 教4 / 图书馆泰山分馆 / 四教 / 第四教学楼 / 电饭煲 / 泰山钟楼 / 第4教学楼 / 4教",
+  "unit": null,
+  "name_basis": "校方资料与地图对照",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "泰山",
+    "center_WGS84_lon_lat": [
+      113.36006572,
+      23.15447435
+    ],
+    "center_local_m": [
+      735.568,
+      -711.204
+    ],
+    "center_UTM49N_m": [
+      741634.568,
+      2562577.796
+    ],
+    "footprint_area_m2": 3540.45,
+    "footprint_principal_axis_grid_deg": 103.95
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          643.85,
+          -692.81
+        ],
+        [
+          658.07,
+          -689.3
+        ],
+        [
+          682.24,
+          -687.81
+        ],
+        [
+          711.4,
+          -690.07
+        ],
+        [
+          739.31,
+          -696.29
+        ],
+        [
+          743.39,
+          -697.2
+        ],
+        [
+          774.35,
+          -708.72
+        ],
+        [
+          803.17,
+          -723.01
+        ],
+        [
+          824.81,
+          -735.78
+        ],
+        [
+          814.47,
+          -750.48
+        ],
+        [
+          800.75,
+          -743.27
+        ],
+        [
+          775.13,
+          -730.9
+        ],
+        [
+          743.75,
+          -719.05
+        ],
+        [
+          710.48,
+          -709.54
+        ],
+        [
+          679.1,
+          -706.22
+        ],
+        [
+          645.07,
+          -708.41
+        ],
+        [
+          643.85,
+          -692.81
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 6,
+  "height_input_m": 23,
+  "height_basis": "资料与外观估算",
+  "roof": null,
+  "window_arrangement": null,
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": "泰山。弧形主楼与东区实验楼之间有三座圆形阶梯教室，西边是钟楼。",
+  "mesh": {
+    "group": 58,
+    "triangles": 17478,
+    "degenerate_triangles": 2,
+    "bounds_local_m": [
+      [
+        643.55,
+        -750.865,
+        15.399
+      ],
+      [
+        825.21,
+        -682.978,
+        41.038
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#f4f3e9",
+      "#dce1e0",
+      "#486b80",
+      "#345569",
+      "#f6b532",
+      "#405f72"
+    ],
+    "base_z_m": 15.9,
+    "modeled_top_from_datum_m": 25.14,
+    "minimum_vertex_offset_to_terrain_m": -0.3,
+    "top_minus_GIS_height_m": 2.14,
+    "bbox_extension_W_S_E_N_m": [
+      0.3,
+      0.385,
+      0.4,
+      4.832
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "884012649",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 5.67,
+      "bridge": false
+    },
+    {
+      "name": "华农泰山一路",
+      "osm_id": "205493508",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 6.5,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "205493507",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 12.09,
+      "bridge": false
+    },
+    {
+      "name": "华农泰山一路",
+      "osm_id": "853584754",
+      "class_OSM": "living_street",
+      "width_m": 5.4,
+      "centerline_distance_m": 13.83,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "957193786",
+      "class_OSM": "steps",
+      "width_m": 2.8,
+      "centerline_distance_m": 29.52,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 10,
+    "小乔木": 1
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "map19",
+      "url": "https://www.scau.edu.cn/_upload/article/files/91/7b/44ce55df4b02a79ed9c344cb8705/2fbcfa2e-c34a-4dd2-a780-c524d80e6128.pdf",
+      "status": "已读取 PDF 正文和页面图像"
+    },
+    {
+      "source_id": "vi-clock",
+      "url": "https://www.scau.edu.cn/_upload/article/files/80/d6/cf7f2fd04977a519a060ea0c0b3b/9723c6b7-bb7f-4720-84a4-e5991fe0b410.pdf#page=70",
+      "status": "已读取 PDF 正文和页面图像"
+    },
+    {
+      "source_id": "lib-pdf",
+      "url": "https://lib.scau.edu.cn/_upload/article/files/dc/af/132752ab4c32ae0f3d8ea983be9e/7fab7d2f-5e6a-4d20-be00-9784852adc08.pdf#page=6",
+      "status": "已读取 PDF 正文和页面图像"
+    },
+    {
+      "source_id": "study",
+      "url": "https://www.sohu.com/a/331521663_750868",
+      "status": "已读搜索索引中的正文摘录"
+    },
+    {
+      "source_id": "study2",
+      "url": "https://www.thepaper.cn/newsDetail_forward_9841528",
+      "status": "已读搜索索引中的正文摘录"
+    },
+    {
+      "source_id": "osm-205495146",
+      "url": "https://www.openstreetmap.org/way/205495146",
+      "status": "上游索引"
+    },
+    {
+      "source_id": "osm:way:205495146",
+      "url": "https://www.openstreetmap.org/way/205495146",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

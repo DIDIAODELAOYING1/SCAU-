@@ -1,0 +1,167 @@
+{
+  "sid": "osm:way:902721290",
+  "key": "902721290",
+  "name": "职工宿舍",
+  "kind": "学生公寓",
+  "aliases": "5-12号楼",
+  "unit": null,
+  "name_basis": "OSM 名称",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "主区",
+    "center_WGS84_lon_lat": [
+      113.34446757,
+      23.16058697
+    ],
+    "center_local_m": [
+      -872.967,
+      -59.935
+    ],
+    "center_UTM49N_m": [
+      740026.033,
+      2563229.065
+    ],
+    "footprint_area_m2": 176.13,
+    "footprint_principal_axis_grid_deg": 80.98
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -883.32,
+          -57.01
+        ],
+        [
+          -864.05,
+          -53.95
+        ],
+        [
+          -862.61,
+          -62.86
+        ],
+        [
+          -881.89,
+          -65.92
+        ],
+        [
+          -883.32,
+          -57.01
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 6,
+  "height_input_m": 19.8,
+  "height_basis": "类型估算",
+  "roof": "程序化屋面，局部有设备体或坡屋盖，实景待核",
+  "window_arrangement": "依据边长与估计层数排列，非逐窗调查",
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 186,
+    "triangles": 208,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -883.767,
+        -66.366,
+        12.408
+      ],
+      [
+        -862.163,
+        -53.504,
+        33.343
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#f8ecd8",
+      "#748c91",
+      "#dfb493",
+      "#f5e6cf",
+      "#ebdfc9",
+      "#b0a692"
+    ],
+    "base_z_m": 13.54,
+    "modeled_top_from_datum_m": 19.8,
+    "minimum_vertex_offset_to_terrain_m": -0.935,
+    "top_minus_GIS_height_m": 0.0,
+    "bbox_extension_W_S_E_N_m": [
+      0.447,
+      0.446,
+      0.447,
+      0.446
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "858352693",
+      "class_OSM": "steps",
+      "width_m": 2.8,
+      "centerline_distance_m": 5.24,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "613986251",
+      "class_OSM": "path",
+      "width_m": 2.3,
+      "centerline_distance_m": 5.76,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "693294871",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 6.23,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "860508652",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 7.7,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "613986250",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 22.33,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 6
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm:way:902721290",
+      "url": "https://www.openstreetmap.org/way/902721290",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验，层数与高度均按用途或面积估计",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

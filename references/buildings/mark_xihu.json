@@ -1,0 +1,89 @@
+{
+  "sid": "mark:xihu",
+  "key": "xihu",
+  "name": "西湖",
+  "kind": "湖泊",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "场景标记",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": null,
+    "center_WGS84_lon_lat": [
+      113.34137768,
+      23.16315118
+    ],
+    "center_local_m": [
+      -1194.0,
+      219.0
+    ],
+    "center_UTM49N_m": [
+      739705.0,
+      2563508.0
+    ]
+  },
+  "footprint_local_m": null,
+  "geography_source": "上游标记与本版索引",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": null,
+  "height_input_m": null,
+  "height_basis": null,
+  "roof": null,
+  "window_arrangement": null,
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": "又称星湖，位于华山宿舍区。",
+  "mesh": null,
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "613986272",
+      "class_OSM": "living_street",
+      "width_m": 5.4,
+      "centerline_distance_m": 14.38,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "613986242",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 30.96,
+      "bridge": true
+    },
+    {
+      "name": null,
+      "osm_id": "613986241",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 31.05,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 1
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": false
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "upstream",
+      "url": "https://github.com/DIDIAODELAOYING1/SCAU-/tree/1cddf672192387042fe53b8130649b08d68dd844/work/prepare.py",
+      "status": "沿用上游场景标记"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

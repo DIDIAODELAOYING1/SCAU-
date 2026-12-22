@@ -1,0 +1,160 @@
+{
+  "sid": "mark:southgate",
+  "key": "southgate",
+  "name": "南门牌坊",
+  "kind": "校门",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "场景标记",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": null,
+    "center_WGS84_lon_lat": [
+      113.35168701,
+      23.15512325
+    ],
+    "center_local_m": [
+      -123.78,
+      -653.21
+    ],
+    "center_UTM49N_m": [
+      740775.22,
+      2562635.79
+    ]
+  },
+  "footprint_local_m": null,
+  "geography_source": "上游标记与本版索引",
+  "model_orientation": "南北通行",
+  "entrance_direction": "南北双向",
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": null,
+  "height_input_m": null,
+  "height_basis": null,
+  "roof": "五开间独立瓦顶，中心高、外侧低。",
+  "window_arrangement": "双排石柱，前后各六，柱头花苞。",
+  "verified_window_count": null,
+  "main_colors": "浅石色、金色、深绿",
+  "facade_material": "仿古石饰面、琉璃瓦",
+  "description_from_scene": "茶山牌坊位于综合体育馆西侧。前后两排石柱形成五个开间，柱顶和云板依据不同时期的照片简化。",
+  "mesh": {
+    "group": 719,
+    "triangles": 36780,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -139.67,
+        -659.375,
+        5.633
+      ],
+      [
+        -107.89,
+        -647.045,
+        20.373
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#efe5d2",
+      "#e1d5bf",
+      "#b6a893",
+      "#46744c",
+      "#cbbb9f",
+      "#fbf0dc"
+    ],
+    "base_z_m": 5.88,
+    "modeled_top_from_datum_m": 14.49,
+    "minimum_vertex_offset_to_terrain_m": -0.225
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": "岳洲路",
+      "osm_id": "854849167",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 5.24,
+      "bridge": false
+    },
+    {
+      "name": "岳洲路",
+      "osm_id": "614119176",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 5.25,
+      "bridge": false
+    },
+    {
+      "name": "南门外环岛",
+      "osm_id": "205482909",
+      "class_OSM": "tertiary_link",
+      "width_m": 7.4,
+      "centerline_distance_m": 12.07,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "1492101764",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 15.49,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {},
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": false
+  },
+  "photos": [
+    {
+      "id": "photo-gate",
+      "url": "https://commons.wikimedia.org/wiki/File:华南农业大学_新建南校门牌楼_-_panoramio.jpg",
+      "date": "2009-10-30",
+      "view": "正立面，五开间，双排柱，浅石色，金字，绿色瓦，柱顶花苞，柱脚卷云。",
+      "file": "references/main-gate/gate.jpg",
+      "camera_tag_lon_lat": [
+        113.351773,
+        23.15499
+      ],
+      "projection_solved": true
+    }
+  ],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "map19",
+      "url": "https://www.scau.edu.cn/_upload/article/files/91/7b/44ce55df4b02a79ed9c344cb8705/2fbcfa2e-c34a-4dd2-a780-c524d80e6128.pdf",
+      "status": "已读取 PDF 正文和页面图像"
+    },
+    {
+      "source_id": "vi-gate",
+      "url": "https://www.scau.edu.cn/_upload/article/files/80/d6/cf7f2fd04977a519a060ea0c0b3b/9723c6b7-bb7f-4720-84a4-e5991fe0b410.pdf#page=67",
+      "status": "已读取 PDF 正文和页面图像"
+    },
+    {
+      "source_id": "gate-led",
+      "url": "https://dzxy.scau.edu.cn/_t432/2023/0421/c7000a343513/page.psp",
+      "status": "已读搜索索引中的正文摘录"
+    },
+    {
+      "source_id": "gate-history",
+      "url": "https://www.thepaper.cn/newsDetail_forward_15325348",
+      "status": "已读搜索索引中的正文摘录"
+    },
+    {
+      "source_id": "arena",
+      "url": "https://scau.edu.cn/2023/0522/c1534a347149/page.htm",
+      "status": "已读搜索索引中的正文摘录"
+    },
+    {
+      "source_id": "photo-gate",
+      "url": "https://commons.wikimedia.org/wiki/File:华南农业大学_新建南校门牌楼_-_panoramio.jpg",
+      "status": "目视核对照片和文件说明"
+    }
+  ],
+  "pending": "校方手册约 20 米跨度未给测点。模型外柱中心距 27.74 米，须复测，勿把整体路面宽视作牌坊跨度",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

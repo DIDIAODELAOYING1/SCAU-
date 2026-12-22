@@ -1,0 +1,183 @@
+{
+  "sid": "osm:way:859509432",
+  "key": "859509432",
+  "name": "泰山宿舍区22号楼",
+  "kind": "学生公寓",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "OSM 地址",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "泰山",
+    "center_WGS84_lon_lat": [
+      113.36519951,
+      23.1562548
+    ],
+    "center_local_m": [
+      1258.194,
+      -505.456
+    ],
+    "center_UTM49N_m": [
+      742157.194,
+      2562783.544
+    ],
+    "footprint_area_m2": 644.26,
+    "footprint_principal_axis_grid_deg": 88.42
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          1245.57,
+          -496.78
+        ],
+        [
+          1281.15,
+          -495.8
+        ],
+        [
+          1281.34,
+          -502.64
+        ],
+        [
+          1276.39,
+          -502.78
+        ],
+        [
+          1276.51,
+          -507.43
+        ],
+        [
+          1267.93,
+          -507.66
+        ],
+        [
+          1268.13,
+          -515.09
+        ],
+        [
+          1238.72,
+          -515.89
+        ],
+        [
+          1238.37,
+          -503.09
+        ],
+        [
+          1245.73,
+          -502.89
+        ],
+        [
+          1245.57,
+          -496.78
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 6,
+  "height_input_m": 19.8,
+  "height_basis": "类型估算",
+  "roof": "程序化屋面，局部有设备体或坡屋盖，实景待核",
+  "window_arrangement": "依据边长与估计层数排列，非逐窗调查",
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 174,
+    "triangles": 420,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        1237.97,
+        -517.14,
+        -5.481
+      ],
+      [
+        1281.741,
+        -494.639,
+        18.045
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#587a81",
+      "#f8ecd8",
+      "#efdcc3",
+      "#b0a692",
+      "#eee5d2",
+      "#6e8b8e"
+    ],
+    "base_z_m": -3.58,
+    "modeled_top_from_datum_m": 21.63,
+    "minimum_vertex_offset_to_terrain_m": -1.696,
+    "top_minus_GIS_height_m": 1.83,
+    "bbox_extension_W_S_E_N_m": [
+      0.4,
+      1.25,
+      0.401,
+      1.161
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "603105949",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 2.54,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "603105946",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 4.94,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "603105948",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 6.2,
+      "bridge": false
+    },
+    {
+      "name": "紫荆路",
+      "osm_id": "853584756",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 14.69,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 3
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm:way:859509432",
+      "url": "https://www.openstreetmap.org/way/859509432",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验，层数与高度均按用途或面积估计",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

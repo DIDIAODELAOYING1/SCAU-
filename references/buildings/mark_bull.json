@@ -1,0 +1,138 @@
+{
+  "sid": "mark:bull",
+  "key": "bull",
+  "name": "力耕不息 · 铜牛",
+  "kind": "地标",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "场景标记",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": null,
+    "center_WGS84_lon_lat": [
+      113.34694379,
+      23.15758832
+    ],
+    "center_local_m": [
+      -614.0,
+      -388.0
+    ],
+    "center_UTM49N_m": [
+      740285.0,
+      2562901.0
+    ]
+  },
+  "footprint_local_m": null,
+  "geography_source": "上游标记与本版索引",
+  "model_orientation": "模型牛首朝西",
+  "entrance_direction": "无",
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": null,
+  "height_input_m": null,
+  "height_basis": null,
+  "roof": "无",
+  "window_arrangement": "无",
+  "verified_window_count": null,
+  "main_colors": "古铜、深灰、赭黄",
+  "facade_material": "青铜、石材",
+  "description_from_scene": "又名拓荒牛。依据校巴说明和照片机位估放于鄱阳路北侧。校方手册另称北门，须现场确认。",
+  "mesh": {
+    "group": 714,
+    "triangles": 8232,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -617.075,
+        -391.087,
+        6.299
+      ],
+      [
+        -610.925,
+        -386.455,
+        9.482
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#70573b",
+      "#96744b",
+      "#473a2f",
+      "#243c39",
+      "#625b4c",
+      "#514a3d"
+    ],
+    "base_z_m": 7.03,
+    "modeled_top_from_datum_m": 2.45,
+    "minimum_vertex_offset_to_terrain_m": -0.689
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": "鄱阳路",
+      "osm_id": "614119182",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 9.01,
+      "bridge": false
+    },
+    {
+      "name": "粤汉路",
+      "osm_id": "857432473",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 25.67,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "紫荆类": 1,
+    "常绿乔木": 4,
+    "黄花风铃木类": 1
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": false
+  },
+  "photos": [
+    {
+      "id": "photo-cow",
+      "url": "https://commons.wikimedia.org/wiki/File:华南农业大学_力耕不息塑像_-_panoramio.jpg",
+      "date": "2012-08-23",
+      "view": "低头向前的牛、肩背负轭、深色石台和题字石，棕榈和行政楼在背景。",
+      "file": "references/lakes/cow.jpg",
+      "camera_tag_lon_lat": [
+        113.346829,
+        23.157563
+      ],
+      "projection_solved": false
+    }
+  ],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "vi-bull",
+      "url": "https://www.scau.edu.cn/_upload/article/files/80/d6/cf7f2fd04977a519a060ea0c0b3b/9723c6b7-bb7f-4720-84a4-e5991fe0b410.pdf#page=71",
+      "status": "已读取 PDF 正文和页面图像"
+    },
+    {
+      "source_id": "lake",
+      "url": "https://scau.edu.cn/2025/0225/c18780a399826/page.htm",
+      "status": "已读校方正文并目视核对配图"
+    },
+    {
+      "source_id": "bus",
+      "url": "https://m.thepaper.cn/newsDetail_forward_25650057",
+      "status": "已读网页正文"
+    },
+    {
+      "source_id": "photo-cow",
+      "url": "https://commons.wikimedia.org/wiki/File:华南农业大学_力耕不息塑像_-_panoramio.jpg",
+      "status": "目视核对照片和文件说明"
+    }
+  ],
+  "pending": "校方手册写北门，公交文稿及洪泽湖照片支持湖岸。模型在路口以西估位。朝向、负轭、眼鼻、题石轮廓、平台长宽待核",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

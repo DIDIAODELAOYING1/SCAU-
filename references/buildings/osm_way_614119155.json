@@ -1,0 +1,233 @@
+{
+  "sid": "osm:way:614119155",
+  "key": "614119155",
+  "name": "5号楼 · 校史馆",
+  "kind": "校园地标",
+  "aliases": "5号楼 / 五号楼 / 校史展览馆 / 物理天文教室",
+  "unit": null,
+  "name_basis": "校方与地图对照",
+  "grade": "B",
+  "grade_basis": "有地图轮廓并经多项实景参考比对，尺寸仍有估计",
+  "location": {
+    "zone": "主区",
+    "center_WGS84_lon_lat": [
+      113.34411423,
+      23.15981943
+    ],
+    "center_local_m": [
+      -907.787,
+      -145.536
+    ],
+    "center_UTM49N_m": [
+      739991.213,
+      2563143.464
+    ],
+    "footprint_area_m2": 2765.93,
+    "footprint_principal_axis_grid_deg": 174.93
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -934.65,
+          -100.89
+        ],
+        [
+          -896.69,
+          -97.55
+        ],
+        [
+          -894.68,
+          -120.19
+        ],
+        [
+          -893.5,
+          -120.09
+        ],
+        [
+          -889.22,
+          -168.37
+        ],
+        [
+          -890.62,
+          -168.5
+        ],
+        [
+          -888.61,
+          -191.17
+        ],
+        [
+          -926.34,
+          -194.49
+        ],
+        [
+          -928.16,
+          -174.14
+        ],
+        [
+          -911.71,
+          -172.69
+        ],
+        [
+          -916.35,
+          -120.36
+        ],
+        [
+          -932.8,
+          -121.8
+        ],
+        [
+          -934.65,
+          -100.89
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": "西偏南约 5°",
+  "entrance_direction": "西侧院落",
+  "documented_storeys": 3,
+  "storeys_reference": "five",
+  "modeled_storeys": 3,
+  "height_input_m": 15,
+  "height_basis": "资料层数与形态估算",
+  "roof": "正厅与垂直两翼为坡顶，门廊另覆上翘绿瓦顶。",
+  "window_arrangement": "朱柱六根分五开间，正中单门与浅色题额。窗带分三扇并加横格，数量按开间推定。",
+  "verified_window_count": null,
+  "main_colors": "砖红、墨绿、浅赭、朱红",
+  "facade_material": "红砖、石阶、瓦、木色或金属窗棂",
+  "description_from_scene": "三层红砖建筑，向西开口的两翼围合出入口庭院。沿台阶上行，正面是有出檐的柱廊。",
+  "mesh": {
+    "group": 129,
+    "triangles": 43860,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -936.432,
+        -196.278,
+        15.818
+      ],
+      [
+        -886.428,
+        -95.746,
+        33.31
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#41805a",
+      "#255942",
+      "#a74a39",
+      "#b7aea1",
+      "#93513d",
+      "#633531"
+    ],
+    "base_z_m": 16.36,
+    "modeled_top_from_datum_m": 16.95,
+    "minimum_vertex_offset_to_terrain_m": -0.342,
+    "top_minus_GIS_height_m": 1.95,
+    "bbox_extension_W_S_E_N_m": [
+      1.782,
+      1.788,
+      2.182,
+      1.804
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": "华农长江路",
+      "osm_id": "858352692",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 23.41,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "693487413",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 25.24,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "1144274899",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 26.76,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "693487417",
+      "class_OSM": "unclassified",
+      "width_m": 7.0,
+      "centerline_distance_m": 34.83,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 20,
+    "黄花风铃木类": 1,
+    "林地乔木": 1
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [
+    {
+      "id": "photo-five",
+      "url": "https://commons.wikimedia.org/wiki/File:South_China_Agricultural_University_Building_No._5.jpg",
+      "date": "2017-08-22",
+      "view": "西立面，双段大台阶，门廊六根朱红柱，五个开间，浅匾，翼部栏杆，棕榈。",
+      "file": "references/building-5/five.jpg",
+      "camera_tag_lon_lat": null,
+      "projection_solved": true
+    }
+  ],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "map19",
+      "url": "https://www.scau.edu.cn/_upload/article/files/91/7b/44ce55df4b02a79ed9c344cb8705/2fbcfa2e-c34a-4dd2-a780-c524d80e6128.pdf",
+      "status": "已读取 PDF 正文和页面图像"
+    },
+    {
+      "source_id": "vi-history",
+      "url": "https://www.scau.edu.cn/_upload/article/files/80/d6/cf7f2fd04977a519a060ea0c0b3b/9723c6b7-bb7f-4720-84a4-e5991fe0b410.pdf#page=68",
+      "status": "已读取 PDF 正文和页面图像"
+    },
+    {
+      "source_id": "five",
+      "url": "https://scau.edu.cn/2025/0220/c18774a399783/page.htm",
+      "status": "已读校方正文并目视核对配图"
+    },
+    {
+      "source_id": "five-vr",
+      "url": "https://scau.edu.cn/2026/0609/c18014a436897/page.htm",
+      "status": "已读校方正文并目视核对配图"
+    },
+    {
+      "source_id": "vr-current",
+      "url": "https://www.720yun.com/vr/1d5jepwOOv9",
+      "status": "已查看开场球形画面"
+    },
+    {
+      "source_id": "photo-five",
+      "url": "https://commons.wikimedia.org/wiki/File:South_China_Agricultural_University_Building_No._5.jpg",
+      "status": "目视核对照片和文件说明"
+    },
+    {
+      "source_id": "osm:way:614119155",
+      "url": "https://www.openstreetmap.org/way/614119155",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "主阶总级数、瓦当文字、背立面、园林与题额原字形",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

@@ -1,0 +1,167 @@
+{
+  "sid": "osm:way:614119152",
+  "key": "614119152",
+  "name": "3号楼 · 农学馆",
+  "kind": "教学科研",
+  "aliases": "3号楼 / 农学馆 / 建筑学系",
+  "unit": null,
+  "name_basis": "校方资料与地图对照",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "华山",
+    "center_WGS84_lon_lat": [
+      113.3421235,
+      23.16053912
+    ],
+    "center_local_m": [
+      -1112.96,
+      -69.1
+    ],
+    "center_UTM49N_m": [
+      739786.04,
+      2563219.9
+    ],
+    "footprint_area_m2": 833.15,
+    "footprint_principal_axis_grid_deg": 174.8
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -1125.33,
+          -50.55
+        ],
+        [
+          -1104.14,
+          -48.65
+        ],
+        [
+          -1100.59,
+          -87.65
+        ],
+        [
+          -1121.78,
+          -89.55
+        ],
+        [
+          -1125.33,
+          -50.55
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 3,
+  "height_input_m": 14.3,
+  "height_basis": "资料与外观估算",
+  "roof": null,
+  "window_arrangement": null,
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 127,
+    "triangles": 4708,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -1128.126,
+        -90.642,
+        12.875
+      ],
+      [
+        -1099.831,
+        -47.558,
+        27.787
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#d09883",
+      "#4c9073",
+      "#b4a18a",
+      "#40616b",
+      "#f6eddb",
+      "#c58b76"
+    ],
+    "base_z_m": 13.39,
+    "modeled_top_from_datum_m": 14.4,
+    "minimum_vertex_offset_to_terrain_m": -0.312,
+    "top_minus_GIS_height_m": 0.1,
+    "bbox_extension_W_S_E_N_m": [
+      2.796,
+      1.092,
+      0.759,
+      1.092
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "1207119040",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 1.88,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "614119151",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 11.01,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "1207094787",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 12.29,
+      "bridge": false
+    },
+    {
+      "name": "华农淮河东路",
+      "osm_id": "865860593",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 15.98,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "852603768",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 29.44,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 13
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm:way:614119152",
+      "url": "https://www.openstreetmap.org/way/614119152",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

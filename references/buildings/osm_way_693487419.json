@@ -1,0 +1,176 @@
+{
+  "sid": "osm:way:693487419",
+  "key": "693487419",
+  "name": "主区建筑 112",
+  "kind": "教学科研",
+  "aliases": "18号楼",
+  "unit": null,
+  "name_basis": "模型编号",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "主区",
+    "center_WGS84_lon_lat": [
+      113.34577658,
+      23.159779
+    ],
+    "center_local_m": [
+      -737.458,
+      -147.272
+    ],
+    "center_UTM49N_m": [
+      740161.542,
+      2563141.728
+    ],
+    "footprint_area_m2": 945.01,
+    "footprint_principal_axis_grid_deg": 89.25
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -757.35,
+          -124.0
+        ],
+        [
+          -745.99,
+          -123.85
+        ],
+        [
+          -745.72,
+          -144.34
+        ],
+        [
+          -708.83,
+          -143.86
+        ],
+        [
+          -708.64,
+          -158.62
+        ],
+        [
+          -756.88,
+          -159.25
+        ],
+        [
+          -757.35,
+          -124.0
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 4,
+  "height_input_m": 14.8,
+  "height_basis": "类型估算",
+  "roof": "程序化屋面，局部有设备体或坡屋盖，实景待核",
+  "window_arrangement": "依据边长与估计层数排列，非逐窗调查",
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 159,
+    "triangles": 324,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -758.732,
+        -160.552,
+        11.039
+      ],
+      [
+        -708.245,
+        -123.455,
+        29.987
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#f8ecd8",
+      "#efd0ab",
+      "#748c91",
+      "#dbd4c7",
+      "#b0a692",
+      "#c8baa2"
+    ],
+    "base_z_m": 13.36,
+    "modeled_top_from_datum_m": 16.63,
+    "minimum_vertex_offset_to_terrain_m": -2.118,
+    "top_minus_GIS_height_m": 1.83,
+    "bbox_extension_W_S_E_N_m": [
+      1.382,
+      1.302,
+      0.395,
+      0.395
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": "华农洪泽路",
+      "osm_id": "860508653",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 10.13,
+      "bridge": false
+    },
+    {
+      "name": "华农洪泽路",
+      "osm_id": "613986249",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 22.5,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "613986250",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 25.87,
+      "bridge": false
+    },
+    {
+      "name": "华农珠江路",
+      "osm_id": "613986246",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 33.63,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "859118676",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 33.79,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 14,
+    "黄花风铃木类": 1
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm:way:693487419",
+      "url": "https://www.openstreetmap.org/way/693487419",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验，名称为模型编号，层数与高度均按用途或面积估计",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

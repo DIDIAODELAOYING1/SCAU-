@@ -1,0 +1,248 @@
+{
+  "sid": "osm:relation:8503651",
+  "key": "8503651",
+  "name": "数学与信息学院、软件学院",
+  "kind": "学院院楼",
+  "aliases": "58号楼 / 资源与环境学院测绘与遥感系地理信息系 / 数信学院 / 数信楼 / 数学与信息学院 / 软件学院 / 信息楼东翼 / 计算机学院",
+  "unit": "数学与信息学院、软件学院",
+  "name_basis": "校方资料与地图对照",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "主区",
+    "center_WGS84_lon_lat": [
+      113.34598605,
+      23.16351937
+    ],
+    "center_local_m": [
+      -722.679,
+      267.381
+    ],
+    "center_UTM49N_m": [
+      740176.321,
+      2563556.381
+    ],
+    "footprint_area_m2": 3234.37,
+    "footprint_principal_axis_grid_deg": 178.73
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -694.26,
+          305.54
+        ],
+        [
+          -693.79,
+          284.39
+        ],
+        [
+          -700.08,
+          284.26
+        ],
+        [
+          -699.97,
+          279.34
+        ],
+        [
+          -692.68,
+          279.5
+        ],
+        [
+          -692.17,
+          256.67
+        ],
+        [
+          -697.3,
+          256.57
+        ],
+        [
+          -697.18,
+          251.41
+        ],
+        [
+          -693.57,
+          251.49
+        ],
+        [
+          -693.17,
+          233.44
+        ],
+        [
+          -694.0,
+          231.58
+        ],
+        [
+          -695.76,
+          230.36
+        ],
+        [
+          -753.97,
+          229.08
+        ],
+        [
+          -754.01,
+          230.96
+        ],
+        [
+          -754.88,
+          270.39
+        ],
+        [
+          -755.63,
+          304.19
+        ],
+        [
+          -694.26,
+          305.54
+        ]
+      ],
+      [
+        [
+          -749.26,
+          283.18
+        ],
+        [
+          -748.53,
+          250.55
+        ],
+        [
+          -707.66,
+          251.44
+        ],
+        [
+          -708.38,
+          284.08
+        ],
+        [
+          -749.26,
+          283.18
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 10,
+  "height_input_m": 35,
+  "height_basis": "OSM 高度",
+  "roof": null,
+  "window_arrangement": null,
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": "58 号楼东翼。两院合署，院楼环抱中央天井，主立面采用浅色框架与蓝色竖向窗格。",
+  "mesh": {
+    "group": 335,
+    "triangles": 16146,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -760.43,
+        224.811,
+        14.368
+      ],
+      [
+        -691.843,
+        305.867,
+        53.185
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#f2e4cb",
+      "#99a7a9",
+      "#f2cb79",
+      "#fff6e5",
+      "#426274",
+      "#526f79"
+    ],
+    "base_z_m": 15.08,
+    "modeled_top_from_datum_m": 38.11,
+    "minimum_vertex_offset_to_terrain_m": -0.507,
+    "top_minus_GIS_height_m": 3.11,
+    "bbox_extension_W_S_E_N_m": [
+      4.8,
+      4.269,
+      0.327,
+      0.327
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "613986259",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 3.17,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "852603751",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 4.44,
+      "bridge": false
+    },
+    {
+      "name": "华农紫薇西路",
+      "osm_id": "613986261",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 15.41,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "852603749",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 30.76,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "858352688",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 31.75,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 12,
+    "林地乔木": 4
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm-8503651",
+      "url": "https://www.openstreetmap.org/relation/8503651",
+      "status": "上游索引"
+    },
+    {
+      "source_id": "faculty-8503651-0",
+      "url": "https://info.scau.edu.cn/",
+      "status": "上游索引"
+    },
+    {
+      "source_id": "osm:relation:8503651",
+      "url": "https://www.openstreetmap.org/relation/8503651",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

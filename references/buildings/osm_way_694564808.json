@@ -1,0 +1,273 @@
+{
+  "sid": "osm:way:694564808",
+  "key": "694564808",
+  "name": "华山学生公寓2号楼",
+  "kind": "学生公寓",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "OSM 地址",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "华山",
+    "center_WGS84_lon_lat": [
+      113.34110245,
+      23.16281883
+    ],
+    "center_local_m": [
+      -1221.596,
+      181.733
+    ],
+    "center_UTM49N_m": [
+      739677.404,
+      2563470.733
+    ],
+    "footprint_area_m2": 906.73,
+    "footprint_principal_axis_grid_deg": 74.58
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -1257.68,
+          172.42
+        ],
+        [
+          -1255.27,
+          175.25
+        ],
+        [
+          -1249.0,
+          179.49
+        ],
+        [
+          -1240.74,
+          184.31
+        ],
+        [
+          -1239.44,
+          182.72
+        ],
+        [
+          -1234.68,
+          185.32
+        ],
+        [
+          -1225.5,
+          189.25
+        ],
+        [
+          -1216.55,
+          190.83
+        ],
+        [
+          -1207.15,
+          192.07
+        ],
+        [
+          -1206.46,
+          194.52
+        ],
+        [
+          -1187.59,
+          193.82
+        ],
+        [
+          -1186.31,
+          193.03
+        ],
+        [
+          -1185.83,
+          191.6
+        ],
+        [
+          -1186.34,
+          189.61
+        ],
+        [
+          -1188.52,
+          189.3
+        ],
+        [
+          -1189.02,
+          181.0
+        ],
+        [
+          -1203.9,
+          181.76
+        ],
+        [
+          -1204.12,
+          178.69
+        ],
+        [
+          -1208.01,
+          178.26
+        ],
+        [
+          -1219.22,
+          176.55
+        ],
+        [
+          -1222.93,
+          176.04
+        ],
+        [
+          -1229.15,
+          173.69
+        ],
+        [
+          -1235.53,
+          170.7
+        ],
+        [
+          -1236.66,
+          172.58
+        ],
+        [
+          -1244.38,
+          168.49
+        ],
+        [
+          -1249.39,
+          164.35
+        ],
+        [
+          -1254.27,
+          169.14
+        ],
+        [
+          -1256.18,
+          169.11
+        ],
+        [
+          -1258.08,
+          169.62
+        ],
+        [
+          -1258.38,
+          171.06
+        ],
+        [
+          -1257.68,
+          172.42
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 6,
+  "height_input_m": 19.8,
+  "height_basis": "类型估算",
+  "roof": "程序化屋面，局部有设备体或坡屋盖，实景待核",
+  "window_arrangement": "依据边长与估计层数排列，非逐窗调查",
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 161,
+    "triangles": 802,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -1258.798,
+        163.826,
+        7.339
+      ],
+      [
+        -1185.424,
+        195.844,
+        30.687
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#748c91",
+      "#f8ecd8",
+      "#dfb493",
+      "#b0a692",
+      "#e4d5bd",
+      "#6e8b8e"
+    ],
+    "base_z_m": 9.06,
+    "modeled_top_from_datum_m": 21.63,
+    "minimum_vertex_offset_to_terrain_m": -1.518,
+    "top_minus_GIS_height_m": 1.83,
+    "bbox_extension_W_S_E_N_m": [
+      0.418,
+      0.524,
+      0.406,
+      1.324
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "613986272",
+      "class_OSM": "living_street",
+      "width_m": 5.4,
+      "centerline_distance_m": 7.39,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "613986241",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 10.01,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "613986242",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 18.38,
+      "bridge": true
+    },
+    {
+      "name": null,
+      "osm_id": "614119191",
+      "class_OSM": "cycleway",
+      "width_m": 3.0,
+      "centerline_distance_m": 21.2,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "865860589",
+      "class_OSM": "steps",
+      "width_m": 2.8,
+      "centerline_distance_m": 22.7,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 16,
+    "黄花风铃木类": 1,
+    "林地乔木": 1
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm:way:694564808",
+      "url": "https://www.openstreetmap.org/way/694564808",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验，层数与高度均按用途或面积估计",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

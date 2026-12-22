@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>同机位对照 · 华南农业大学</title>
+<style>
+:root { --ink:#163d34; --muted:#63756d; --deep:#0c5846; --line:#d6dfd9; --bg:#f4f6f1; --split:50%; }
+* { box-sizing:border-box }
+body { margin:0; font:14px/1.5 "Microsoft YaHei","PingFang SC",system-ui,sans-serif; color:var(--ink); background:var(--bg); }
+button,select,input,a { font:inherit; color:inherit; -webkit-tap-highlight-color:transparent }
+button,select { background:none; border:0; cursor:pointer }
+button:focus-visible,select:focus-visible,a:focus-visible { outline:3px solid #0e8765; outline-offset:3px }
+button:hover,a:hover { color:var(--deep); background:#e7eee8 }
+svg { fill:none; stroke:currentColor; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; width:20px; height:20px; display:block; flex:none }
+main { margin:auto; width:min(94vw,1540px,max(756px,calc((100dvh - 170px)*16/9))); padding:clamp(12px,2.5vh,26px) 0 max(14px,env(safe-area-inset-bottom)) }
+header,footer,.brand,.back,.picker,.mode,.note { display:flex; align-items:center }
+header,footer { justify-content:space-between; gap:12px }
+header { margin-bottom:16px }
+.brand { gap:13px }
+.brand>svg { width:43px; height:43px; color:var(--deep); stroke-width:1.5 }
+h1 { margin:0; font-size:21px; font-weight:650; letter-spacing:1px; line-height:1.35 }
+.small { color:var(--muted); font-size:12px; letter-spacing:1px }
+.back { gap:7px; background:#fcfdfb; border:1px solid var(--line); border-radius:24px; padding:10px 15px; text-decoration:none; white-space:nowrap }
+.back svg { width:17px }
+.picker,.mode { border:1px solid var(--line); background:#fff; border-radius:12px }
+.picker { gap:4px; overflow:visible; padding:3px }
+.picker button { display:grid; place-items:center; width:40px; height:38px; border-radius:9px }
+.selectWrap { position:relative; display:flex; align-items:center }
+.selectWrap svg { pointer-events:none; position:absolute; right:10px; width:16px }
+select { min-width:220px; padding:8px 35px 8px 14px; border-left:1px solid var(--line); border-right:1px solid var(--line); border-radius:0; appearance:none; font-weight:600; text-align:center }
+figure { margin:0; margin-inline:auto; position:relative; isolation:isolate; width:100%; aspect-ratio:16/9; background:#dbe3da; overflow:hidden; border-radius:15px; box-shadow:0 3px 16px #1738260d; user-select:none; touch-action:pan-y }
+figure.portrait { aspect-ratio:390/844; width:min(100%,max(220px,calc((100dvh - 177px)*390/844))) }
+.layer { position:absolute; inset:0; width:100%; height:100%; object-fit:contain; pointer-events:none }
+#original { clip-path:inset(0 calc(100% - var(--split)) 0 0) }
+.tag { position:absolute; top:16px; padding:6px 13px; border:1px solid #ffffff40; border-radius:18px; color:white; line-height:1.45; pointer-events:none; background:#172622ce; backdrop-filter:blur(10px); font-size:13px; letter-spacing:.4px; white-space:nowrap }
+#leftLabel { left:16px }
+#rightLabel { right:16px; background:#0a5244e6 }
+#bar { position:absolute; left:var(--split); transform:translateX(-50%); height:100%; width:2px; background:white; box-shadow:0 0 6px #16312466; pointer-events:none }
+#bar span { display:grid; place-items:center; position:absolute; top:50%; transform:translate(-50%,-50%); left:50%; width:43px; height:43px; background:white; border-radius:50%; box-shadow:0 1px 10px #112e254d }
+#bar svg { width:25px; height:25px; color:var(--deep); stroke-width:2 }
+#split { position:absolute; margin:0; width:100%; height:100%; inset:0; opacity:0; cursor:ew-resize; touch-action:pan-y; appearance:none }
+#split::-webkit-slider-thumb { appearance:none; width:1px; height:100% }
+#split::-moz-range-thumb { border:0; width:1px; height:100% }
+figure:has(#split:focus-visible) { outline:3px solid #26866f; outline-offset:3px }
+figure:has(#split:active) #bar span { background:#e2f8eb }
+#warning { position:absolute; inset:0; place-items:center; background:#e2eae2; padding:20px; text-align:center }
+#warning:not([hidden]) { display:grid }
+footer { margin-top:16px }
+.note { gap:8px; color:var(--muted); font-size:13px }
+.note svg { width:18px }
+.count { display:flex; gap:9px; align-items:baseline; font-variant-numeric:tabular-nums; font-size:14px; color:var(--muted); min-width:85px }
+.count b { font-size:22px; font-weight:600; color:var(--deep) }
+.mode { padding:3px; gap:3px }
+.mode button { padding:8px 15px; border-radius:9px; font-size:13px; white-space:nowrap }
+.mode button[aria-pressed=true] { background:var(--deep); color:#fff }
+#strip { display:none; gap:8px; padding:5px 1px; overflow-x:auto; scrollbar-width:thin; scrollbar-color:#c3d2ca transparent }
+#strip button { width:106px; flex:0 0 106px; font-size:12px; padding:2px 1px; text-align:left; border-radius:8px }
+#strip img { display:block; width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:7px; background:#dce5df; margin-bottom:5px }
+#strip button[aria-current=true] { font-weight:bold }
+#strip button[aria-current=true] img { outline:2px solid var(--deep); outline-offset:-2px }
+#strip span { display:block; overflow:hidden; text-overflow:ellipsis; white-space:nowrap }
+#strip b { font-size:11px; color:var(--muted); font-variant-numeric:tabular-nums; margin-right:5px; font-weight:400 }
+@media(max-width:870px) {
+ main { width:94vw }
+ .brand>svg { display:none }
+ h1 { font-size:19px }
+ select { min-width:175px }
+ .back { padding:8px 11px }
+ .desk { display:none }
+}
+@media(max-width:700px), (max-aspect-ratio:1/1) {
+ main { padding-top:max(15px,env(safe-area-inset-top)) }
+ header { flex-wrap:wrap; margin-bottom:12px; gap:16px }
+ .brand>svg { display:block; width:35px; height:35px }
+ .brand { gap:8px }
+ h1 { font-size:19px }
+ .small { font-size:11px }
+ .back { font-size:13px; padding:10px }
+ .picker { order:3; width:100%; justify-content:space-between }
+ .selectWrap { flex:auto }
+ select { width:100%; min-width:0; font-size:15px }
+ .picker button { height:40px; width:43px }
+ figure { border-radius:10px }
+ figure.portrait { width:min(100%,max(200px,calc((100dvh - 250px)*390/844))) }
+ .tag { font-size:11px; padding:4px 8px; top:10px }
+ #leftLabel { left:10px }
+ #rightLabel { right:10px }
+ #bar span { width:36px; height:36px }
+ footer { flex-wrap:wrap; gap:14px 4px; margin:14px 0 19px }
+ .note { order:3; width:100%; font-size:12px }
+ #strip { display:flex }
+ .mode button { padding:9px 13px }
+}
+@media(max-width:359px) { .brand>svg { display:none } .mode button { padding-inline:10px } }
+@media(max-height:510px) and (orientation:landscape) {
+ main { padding:7px 0; width:97vw }
+ header { gap:5px; margin:0 0 6px; flex-wrap:nowrap }
+ .small,.brand>svg,.note,.count { display:none }
+ .brand h1 { font-size:15px }
+ .picker { order:initial; width:auto; padding:1px }
+ .picker button { height:32px }
+ select { padding-block:5px; font-size:13px }
+ .back { font-size:12px; padding:5px 8px }
+ figure { width:min(100%,calc((100dvh - 62px)*16/9)) }
+ figure.portrait { width:calc((100dvh - 62px)*390/844) }
+ footer { display:none }
+ .tag { font-size:11px; padding:3px 8px; top:9px }
+ #leftLabel { left:8px }
+ #rightLabel { right:8px }
+ #strip { display:none }
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+ <div class="brand">
+  <svg aria-hidden="true" viewBox="0 0 44 44"><path d="M2 34h40M5 31V17m8 14V13m18 18V13m8 18V17M2 18l11-2m18 0 11 2M9 11l6-1 2-2h10l2 2 6 1M13 14h18M5 21h8m18 0h8M13 18h18M10 31h6m12 0h6"/><path d="M17 30v-7h10v7M8 38h28"/></svg>
+  <div><h1>同机位对照</h1><div class="small">华南农业大学 · 五山校区</div></div>
+ </div>
+ <div class="picker">
+  <button id="prev" aria-label="上一个机位" title="上一个机位（上方向键）"><svg viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg></button>
+  <div class="selectWrap"><select id="camera" aria-label="选择机位"></select><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></div>
+  <button id="next" aria-label="下一个机位" title="下一个机位（下方向键）"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button>
+ </div>
+ <a class="back" href="index.html#614119172"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg>返回三维校园</a>
+</header>
+<figure id="frame" aria-label="原版和新版的同机位截图">
+ <img class="layer" id="revised" alt="">
+ <img class="layer" id="original" alt="">
+ <span class="tag" id="leftLabel">原版沙盘</span>
+ <span class="tag" id="rightLabel">新版校园</span>
+ <i id="bar" aria-hidden="true"><span><svg viewBox="0 0 24 24"><path d="m8 8-4 4 4 4m8-8 4 4-4 4"/></svg></span></i>
+ <input id="split" type="range" min="0" max="100" step="1" value="50" aria-label="原版所占比例">
+ <div id="warning" role="status" hidden></div>
+</figure>
+<footer>
+ <div class="count" aria-live="polite"><b id="current">01</b><span>/</span>19</div>
+ <div class="note"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18M7 8l-4 4 4 4m10-8 4 4-4 4M12 4v16"/></svg>左右拖动查看差异<span class="desk">·　↑ ↓ 切换机位　·　← → 移动分割线</span></div>
+ <div class="mode" role="group" aria-label="显示方式">
+  <button data-ratio="100">原版</button><button data-ratio="50">对半</button><button data-ratio="0">新版</button>
+ </div>
+</footer>
+<nav id="strip" aria-label="机位缩略图"></nav>
+</main>
+<script>
+'use strict';
+const shots=[
+ ['01-top','全校俯视'],['02-aerial','全校鸟瞰 · 45°'],['03-office','行政楼正面'],['04-corner','行政楼斜侧面'],
+ ['05-gate','南门牌坊'],['06-museum','五号楼 · 校史馆'],['07-hall','红满堂'],['08-bridge','紫荆桥'],
+ ['09-dorm','宿舍区'],['10-study','教学区'],['11-lake','洪泽湖'],['12-farm','启林北试验田'],
+ ['13-ground','地面视角'],['14-night','行政楼夜景'],['15-portrait','手机竖屏'],['16-lawn','稻香草海'],['17-wetland','行政楼东侧水域'],['18-ningyin','宁荫湖'],
+ ['19-poyang','鄱阳湖 · 湿地公园方向']
+];
+const byId=id=>document.getElementById(id);
+const frame=byId('frame'),camera=byId('camera'),split=byId('split'),strip=byId('strip'),left=byId('original'),right=byId('revised'),warning=byId('warning');
+let index=2,sequence=0;
+const count=n=>String(n+1).padStart(2,'0');
+const src=(stage,i)=>'qa/'+stage+'/'+shots[i][0]+'.jpg';
+const triggers=[...document.querySelectorAll('[data-ratio]')];
+function reveal(v){
+ split.value=String(v);
+ const n=Number(split.value);
+ frame.style.setProperty('--split',n+'%');
+ split.setAttribute('aria-valuetext','原版 '+n+'%，新版 '+(100-n)+'%');
+ byId('bar').hidden=n===0||n===100;
+ const width=frame.clientWidth;
+ byId('leftLabel').hidden=width*n/100<byId('leftLabel').offsetWidth+34||n===0;
+ byId('rightLabel').hidden=width*(100-n)/100<byId('rightLabel').offsetWidth+34||n===100;
+ triggers.forEach(btn=>btn.setAttribute('aria-pressed',Number(btn.dataset.ratio)===n));
+}
+function fetchShot(url){
+ return new Promise((resolve,reject)=>{
+  const image=new Image();
+  image.onload=()=>resolve(image);
+  image.onerror=()=>reject(new Error(url));
+  image.src=url;
+ });
+}
+async function change(i){
+ index=(i+shots.length)%shots.length;
+ const current=index,serial=++sequence,[key,title]=shots[index];
+ camera.value=String(index);
+ byId('current').textContent=count(index);
+ document.title=title+' · 校园同机位对照';
+ frame.dataset.ready='false';
+ frame.classList.toggle('portrait',key==='15-portrait');
+ warning.textContent='正在载入'+title+'…'; warning.hidden=false;
+ const button=strip.children[index];
+ for(const item of strip.children) item.setAttribute('aria-current',String(item===button));
+ if(strip.clientWidth) strip.scrollLeft=Math.max(0,button.offsetLeft-strip.offsetLeft-(strip.clientWidth-button.offsetWidth)/2);
+ try{
+  let stage='final';
+  const next=fetchShot(src('final',current)).catch(()=>{stage='pass2';return fetchShot(src('pass2',current))});
+  const [a,b]=await Promise.all([fetchShot(src('original',current)),next]);
+  if(sequence!==serial) return;
+  if(a.naturalWidth!==b.naturalWidth||a.naturalHeight!==b.naturalHeight) throw new Error('尺寸不符');
+  left.src=a.src; right.src=b.src;
+  left.alt=title+' · 原版沙盘'; right.alt=title+(stage==='final'?' · 新版校园':' · 第二轮预览');
+  byId('rightLabel').textContent=stage==='final'?'新版校园':'第二轮预览';
+  await Promise.all([left.decode(),right.decode()]);
+  if(sequence!==serial)return;
+  frame.dataset.stage=stage;
+  frame.dataset.ready='true';
+  warning.hidden=true;
+  reveal(split.value);
+ }catch(err){
+  if(sequence!==serial)return;
+  frame.dataset.ready='error';
+  warning.textContent=err.message==='尺寸不符'?'两版截图尺寸不同，无法对齐。':'此机位缺少截图，请保留网页旁的 qa 文件夹。';
+ }
+}
+shots.forEach(([key,title],i)=>{
+ camera.add(new Option(title,i));
+ const btn=document.createElement('button'),img=document.createElement('img'),label=document.createElement('span'),number=document.createElement('b');
+ img.loading='lazy'; img.alt=''; img.src=src('original',i);
+ number.textContent=count(i); label.append(number,title); btn.append(img,label); btn.title=title;
+ btn.onclick=()=>change(i); strip.append(btn);
+});
+byId('prev').onclick=()=>change(index-1);
+byId('next').onclick=()=>change(index+1);
+camera.onchange=()=>change(Number(camera.value));
+split.oninput=()=>reveal(split.value);
+triggers.forEach(btn=>btn.onclick=()=>reveal(btn.dataset.ratio));
+document.addEventListener('keydown',e=>{
+ if(e.target===camera||e.altKey||e.ctrlKey||e.metaKey)return;
+ const k=e.key;
+ if(k==='ArrowUp'||k==='ArrowDown')change(index+(k==='ArrowUp'?-1:1));
+ else if(k==='ArrowLeft'||k==='ArrowRight')reveal(Number(split.value)+(k==='ArrowLeft'?-1:1)*(e.shiftKey?10:2));
+ else if(k==='Home'||k==='End')reveal(k==='Home'?0:100);
+ else return;
+ e.preventDefault();
+});
+window.addEventListener('resize',()=>reveal(split.value));
+change(index);
+</script>
+</body>
+</html>

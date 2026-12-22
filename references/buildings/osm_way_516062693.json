@@ -1,0 +1,193 @@
+{
+  "sid": "osm:way:516062693",
+  "key": "516062693",
+  "name": "主区建筑 059",
+  "kind": "学生公寓",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "模型编号",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "主区",
+    "center_WGS84_lon_lat": [
+      113.34738039,
+      23.15665412
+    ],
+    "center_local_m": [
+      -567.614,
+      -490.757
+    ],
+    "center_UTM49N_m": [
+      740331.386,
+      2562798.243
+    ],
+    "footprint_area_m2": 909.36,
+    "footprint_principal_axis_grid_deg": 87.92
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -590.83,
+          -479.61
+        ],
+        [
+          -582.88,
+          -479.32
+        ],
+        [
+          -582.75,
+          -483.0
+        ],
+        [
+          -555.59,
+          -482.02
+        ],
+        [
+          -555.77,
+          -477.23
+        ],
+        [
+          -545.93,
+          -476.87
+        ],
+        [
+          -545.09,
+          -500.17
+        ],
+        [
+          -590.03,
+          -501.8
+        ],
+        [
+          -590.83,
+          -479.61
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 6,
+  "height_input_m": 19.8,
+  "height_basis": "类型估算",
+  "roof": "程序化屋面，局部有设备体或坡屋盖，实景待核",
+  "window_arrangement": "依据边长与估计层数排列，非逐窗调查",
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 106,
+    "triangles": 442,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -592.101,
+        -502.657,
+        12.062
+      ],
+      [
+        -543.839,
+        -476.466,
+        34.625
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#f8ecd8",
+      "#dfb493",
+      "#748c91",
+      "#f5e6cf",
+      "#b0a692",
+      "#e2d4c1"
+    ],
+    "base_z_m": 12.99,
+    "modeled_top_from_datum_m": 21.63,
+    "minimum_vertex_offset_to_terrain_m": -0.733,
+    "top_minus_GIS_height_m": 1.83,
+    "bbox_extension_W_S_E_N_m": [
+      1.271,
+      0.857,
+      1.251,
+      0.404
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "1492124750",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 3.04,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "887008130",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 6.41,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "1492124749",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 8.4,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "1492124751",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 9.7,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "1492124748",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 11.31,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "939233110",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 16.92,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "紫荆类": 4,
+    "林地乔木": 4,
+    "常绿乔木": 2
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm:way:516062693",
+      "url": "https://www.openstreetmap.org/way/516062693",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验，名称为模型编号，层数与高度均按用途或面积估计",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

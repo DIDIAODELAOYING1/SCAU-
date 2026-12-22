@@ -1,0 +1,191 @@
+{
+  "sid": "osm:way:205495143",
+  "key": "205495143",
+  "name": "教四圆形阶梯教室 · 东",
+  "kind": "教学科研",
+  "aliases": "电饭煲",
+  "unit": null,
+  "name_basis": "校方资料与地图对照",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "泰山",
+    "center_WGS84_lon_lat": [
+      113.36053612,
+      23.15469738
+    ],
+    "center_local_m": [
+      783.348,
+      -685.718
+    ],
+    "center_UTM49N_m": [
+      741682.348,
+      2562603.282
+    ],
+    "footprint_area_m2": 1447.62,
+    "footprint_principal_axis_grid_deg": 174.63
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          771.51,
+          -668.61
+        ],
+        [
+          777.76,
+          -664.15
+        ],
+        [
+          787.08,
+          -662.63
+        ],
+        [
+          796.2,
+          -665.76
+        ],
+        [
+          801.52,
+          -672.23
+        ],
+        [
+          803.88,
+          -682.3
+        ],
+        [
+          801.32,
+          -693.55
+        ],
+        [
+          795.45,
+          -704.02
+        ],
+        [
+          786.43,
+          -707.99
+        ],
+        [
+          777.24,
+          -708.73
+        ],
+        [
+          768.38,
+          -703.96
+        ],
+        [
+          763.95,
+          -693.87
+        ],
+        [
+          762.95,
+          -683.24
+        ],
+        [
+          766.25,
+          -674.76
+        ],
+        [
+          771.51,
+          -668.61
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 1,
+  "height_input_m": 9.8,
+  "height_basis": "资料与外观估算",
+  "roof": null,
+  "window_arrangement": null,
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 57,
+    "triangles": 4040,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        762.95,
+        -708.73,
+        15.399
+      ],
+      [
+        803.88,
+        -662.63,
+        25.786
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#f4f3e9",
+      "#36576b",
+      "#486b80",
+      "#cacfcc",
+      "#bcb5a9",
+      "#e2d7bf"
+    ],
+    "base_z_m": 15.9,
+    "modeled_top_from_datum_m": 9.89,
+    "minimum_vertex_offset_to_terrain_m": -0.3,
+    "top_minus_GIS_height_m": 0.09,
+    "bbox_extension_W_S_E_N_m": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "957193786",
+      "class_OSM": "steps",
+      "width_m": 2.8,
+      "centerline_distance_m": 5.13,
+      "bridge": false
+    },
+    {
+      "name": "华农泰山一路",
+      "osm_id": "205493508",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 26.07,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "884012649",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 30.13,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 2
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm:way:205495143",
+      "url": "https://www.openstreetmap.org/way/205495143",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

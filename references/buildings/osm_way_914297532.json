@@ -1,0 +1,235 @@
+{
+  "sid": "osm:way:914297532",
+  "key": "914297532",
+  "name": "资源环境学院 · 植物保护学院",
+  "kind": "学院院楼",
+  "aliases": "78号楼 / 资源与环境学院 / 资环楼 / 资环学院 / 植保学院 / 资环院楼 / 资源环境学院 / 植物保护学院",
+  "unit": "资源环境学院|植物保护学院",
+  "name_basis": "校方资料与地图对照",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "主区",
+    "center_WGS84_lon_lat": [
+      113.35381017,
+      23.16430183
+    ],
+    "center_local_m": [
+      77.246,
+      366.987
+    ],
+    "center_UTM49N_m": [
+      740976.246,
+      2563655.987
+    ],
+    "footprint_area_m2": 9048.42,
+    "footprint_principal_axis_grid_deg": 89.13
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -23.36,
+          387.98
+        ],
+        [
+          196.9,
+          391.31
+        ],
+        [
+          197.22,
+          370.04
+        ],
+        [
+          159.42,
+          369.46
+        ],
+        [
+          159.73,
+          349.52
+        ],
+        [
+          154.26,
+          342.68
+        ],
+        [
+          137.87,
+          344.4
+        ],
+        [
+          119.74,
+          342.92
+        ],
+        [
+          102.46,
+          338.67
+        ],
+        [
+          88.3,
+          330.73
+        ],
+        [
+          83.3,
+          339.55
+        ],
+        [
+          82.91,
+          366.16
+        ],
+        [
+          53.29,
+          365.71
+        ],
+        [
+          53.68,
+          339.57
+        ],
+        [
+          -22.62,
+          338.42
+        ],
+        [
+          -23.36,
+          387.98
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 8,
+  "height_input_m": 31,
+  "height_basis": "资料与外观估算",
+  "roof": null,
+  "window_arrangement": null,
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": "昭阳湖北岸的资环楼群。沿湖的浅色弧面连接红砖楼翼，两院可在这里定位。",
+  "mesh": {
+    "group": 189,
+    "triangles": 18182,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -23.685,
+        328.076,
+        4.891
+      ],
+      [
+        197.545,
+        391.635,
+        37.601
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#fff6e5",
+      "#99a7a9",
+      "#eaeae1",
+      "#f2cb79",
+      "#426274",
+      "#526f79"
+    ],
+    "base_z_m": 5.45,
+    "modeled_top_from_datum_m": 32.15,
+    "minimum_vertex_offset_to_terrain_m": -0.36,
+    "top_minus_GIS_height_m": 1.15,
+    "bbox_extension_W_S_E_N_m": [
+      0.325,
+      2.654,
+      0.325,
+      0.325
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": "永根路",
+      "osm_id": "188244764",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 4.45,
+      "bridge": false
+    },
+    {
+      "name": "昭阳路",
+      "osm_id": "188244807",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 19.52,
+      "bridge": false
+    },
+    {
+      "name": "昭阳路",
+      "osm_id": "969710166",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 21.24,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "188244800",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 22.37,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "914297521",
+      "class_OSM": "footway",
+      "width_m": 2.7,
+      "centerline_distance_m": 24.08,
+      "bridge": false
+    },
+    {
+      "name": "永根路",
+      "osm_id": "188244797",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 30.71,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 62,
+    "紫荆类": 2
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm-914297532",
+      "url": "https://www.openstreetmap.org/way/914297532",
+      "status": "上游索引"
+    },
+    {
+      "source_id": "faculty-914297532-0",
+      "url": "https://zyhjxy.scau.edu.cn/",
+      "status": "上游索引"
+    },
+    {
+      "source_id": "faculty-914297532-1",
+      "url": "https://zb.scau.edu.cn/",
+      "status": "上游索引"
+    },
+    {
+      "source_id": "osm:way:914297532",
+      "url": "https://www.openstreetmap.org/way/914297532",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

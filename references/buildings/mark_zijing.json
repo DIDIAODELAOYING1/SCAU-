@@ -1,0 +1,115 @@
+{
+  "sid": "mark:zijing",
+  "key": "zijing",
+  "name": "紫荆桥",
+  "kind": "跨线桥",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "场景标记",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": null,
+    "center_WGS84_lon_lat": [
+      113.3572395,
+      23.15564159
+    ],
+    "center_local_m": [
+      444.0,
+      -586.6
+    ],
+    "center_UTM49N_m": [
+      741343.0,
+      2562702.4
+    ]
+  },
+  "footprint_local_m": null,
+  "geography_source": "上游标记与本版索引",
+  "model_orientation": "东西向",
+  "entrance_direction": "两端接坡",
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": null,
+  "height_input_m": null,
+  "height_basis": null,
+  "roof": "两侧有连续自行车棚。",
+  "window_arrangement": "无",
+  "verified_window_count": null,
+  "main_colors": "浅灰、绿色、赭红",
+  "facade_material": "铺装、金属构件和遮阳棚",
+  "description_from_scene": "从树木园南侧跨过华南快速，向东通往泰山。桥面两侧设有带遮阳棚的自行车道。",
+  "mesh": {
+    "group": 36,
+    "triangles": 22894,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        319.913,
+        -599.45,
+        4.188
+      ],
+      [
+        566.247,
+        -573.353,
+        32.446
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#49675e",
+      "#376b60",
+      "#437766",
+      "#57716b",
+      "#697d73",
+      "#eee3ce"
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "854103391",
+      "class_OSM": "residential",
+      "width_m": 8.2,
+      "centerline_distance_m": 81.7,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {},
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": false
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "map19",
+      "url": "https://www.scau.edu.cn/_upload/article/files/91/7b/44ce55df4b02a79ed9c344cb8705/2fbcfa2e-c34a-4dd2-a780-c524d80e6128.pdf",
+      "status": "已读取 PDF 正文和页面图像"
+    },
+    {
+      "source_id": "bridge",
+      "url": "https://www.china-qiao.com/ql20/gzql/gzql067.htm",
+      "status": "已读搜索索引中的正文摘录"
+    },
+    {
+      "source_id": "flower",
+      "url": "https://hnxb.scau.edu.cn/phone/content.aspx?id=5148",
+      "status": "已读搜索索引中的正文摘录"
+    },
+    {
+      "source_id": "spring",
+      "url": "https://hnxb.scau.edu.cn/phone/content.aspx?id=4775",
+      "status": "已读搜索索引中的正文摘录"
+    },
+    {
+      "source_id": "mark:zijing",
+      "url": "https://www.openstreetmap.org/way/188244779",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "模型连同引坡 244 米，文献桥长 167 米的计量端点未核。桥墩与棚架数量估算",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

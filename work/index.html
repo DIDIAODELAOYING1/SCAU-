@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>五山校园 · 华南农业大学三维沙盘</title>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Digital SCAU 2.0 · 华南农业大学</title>
 <style>
 *{box-sizing:border-box}
 :root{--ink:#183f39;--quiet:#62766d;--paper:rgba(255,255,251,.96);--line:rgba(27,65,50,.13);--gr:#12654d;--shadow:0 4px 13px #183e3010,0 1px 3px #102e2420;--gap:28px}
@@ -142,12 +142,22 @@ body.dusk{background:radial-gradient(ellipse at 53% 38%,#426178,#142e3d 78%)}.du
 @media(max-width:1410px){#tools>button span{display:none}}
 @media(max-width:885px){#tools>button{padding:0 8px}#tools{gap:6px}#find{width:174px}}
 @media(max-width:720px){#tools>button{padding:0 5px}#tools{gap:4px}#stadiums{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0 16px}#groundsDialog{padding:14px}#stadiums span{font-size:13px}#sportTabs button{font-size:12px;padding:7px 9px}#sportTabs{gap:5px}#courtList section{gap:6px}}
+__CSS__
+body:not(.no3d) #loading{width:min(310px,88vw);padding:22px 18px;line-height:2.2;border-radius:16px;background:#123e33f5;transform:translate(-50%,-50%)}
+#loading strong{font-size:17px;letter-spacing:.06em}
+#loading .still{color:#f2d590}
+body:not(.no3d) #loading:after{content:"";display:block;height:2px;margin:12px 12px 0;border-radius:2px;background:linear-gradient(90deg,#ffffff20 0%,#e3c584 50%,#ffffff20 100%);background-size:200% 100%;animation:travel 2.3s linear infinite}
+@keyframes travel{to{background-position:200% 0}}
+@media(prefers-reduced-motion:reduce){#loading:after{animation:none!important}}
 </style></head>
-<body><canvas id="map" tabindex="0" aria-label="华南农业大学五山校园三维沙盘"></canvas>
+<body><script>if(location.pathname.endsWith('/work/index.html')&&document.querySelector('style').textContent.includes('__'+'CSS__'))location.replace('../index.html'+location.search+location.hash)</script>
+<noscript>请用 Edge 或 Chrome 打开此文件，或<a href="compare.html">浏览校园图集</a>。</noscript>
+<canvas id="map" tabindex="0" aria-label="华南农业大学五山校园三维沙盘"></canvas>
+__STUDIO__
 <div id="labels"></div>
 <div id="brand">
 <svg viewBox="0 0 48 48"><path d="M5 37h38M10 34V22m6 12V22m5 12V22m6 12V22m5 12V22m6 12V22M6 22h36M4 18q9 1 14-4h12q5 5 14 4M14 10q6 1 10-5 4 6 10 5M17 14v-4m14 4v-4M8 18v4m32-4v4M14 41h20"/></svg>
-<div><h1>华南农业大学</h1><small>五山校区　/　3D 校园沙盘</small></div></div>
+<div><h1>华南农业大学</h1><small>五山校区　·　数字校园 2.0</small></div></div>
 <div id="tools">
 <div id="find" class="panel"><i data-icon="search"></i><input id="search" autocomplete="off" placeholder="搜索建筑、学院、湖泊" aria-label="搜索校园"><kbd id="key">/</kbd><div id="results" class="panel" hidden></div></div>
 <button id="departments" class="panel" title="学院与教学楼" aria-label="学院与教学楼"><svg viewBox="0 0 24 24"><path d="M2 8 12 3l10 5-10 5L2 8Zm4 2v6q6 5 12 0v-6m3 0v7"/></svg><span>学院与教学楼</span></button>
@@ -167,19 +177,19 @@ body.dusk{background:radial-gradient(ellipse at 53% 38%,#426178,#142e3d 78%)}.du
 <section id="route" class="panel" hidden><div class="row"><h2>步行测距</h2><button data-close="route" aria-label="关闭"><i data-icon="x"></i></button></div><p>选择两个地点，或依次点击沙盘上的起点和终点。</p><select id="from" aria-label="起点"></select><select id="to" aria-label="终点"></select><div id="distance"></div><div class="actions"><button id="reverse">交换起终点</button><button id="clear">重选</button></div></section>
 <div id="foot"><div id="scalelabel"></div><div id="scale"></div><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a> · <span>Overture Maps Foundation</span></div>
 <div id="guide"><span>拖动旋转　右键平移　滚轮缩放</span><button class="panel" id="help" title="操作与数据来源"><i data-icon="help"></i></button></div>
-<dialog class="panel" id="about"><div class="row"><h2>五山校园沙盘</h2><button data-close="about" aria-label="关闭"><i data-icon="x"></i></button></div>
+<dialog class="panel" id="about"><div class="row"><h2>数字校园 2.0</h2><p>点「探索」切换季节、天气、漫游视角或保存机位。步行和飞行用方向键或 WASD 移动、拖动转向，Q 降 E 升。点击地标可对照实景。</p><button data-close="about" aria-label="关闭"><i data-icon="x"></i></button></div>
 <p>左键拖动旋转，右键或按住 Shift 拖动平移。滚轮缩放，双击定位。触屏可单指旋转、两指缩放和平移。按 / 搜索，Esc 退出当前操作。</p><hr>
 <p>上方跑道图标可查看 4 座田径场与 70 片球场。体育设施参照<a href="https://tyb.scau.edu.cn/tycg/list.htm" target="_blank">华农体育学院实景</a>建模，场地编号、局部设施与看台尺寸为示意。通过 NVIDIA GeoNeMo 核对了两期 Sentinel-2 影像覆盖与场地色彩，10 米像元无法辨认门位。两座院楼的入口根据院楼照片、校友刊和路网推定。</p>
 <p>地图范围取自 <a href="https://www.openstreetmap.org/relation/12384400" target="_blank">OSM 校园边界</a>，含主区、泰山和启林三片。校内保留 670 条建筑记录，稻香园依据地图点位与照片补建，门前三条待核轮廓仅保留在 GIS 中，地下五山站仅显示 A 口。校外用 <span id="citycount"></span> 个浅色体块表现周边建筑。点击下方「紫荆桥」可切换至华南快速跨线视角。<span id="treecount"></span> 株树木为景观示意。</p>
 <p>数据来自 <a href="https://github.com/DIDIAODELAOYING1/-" target="_blank">DIDIAODELAOYING1 的校园项目</a>、<a href="https://www.openstreetmap.org/copyright" target="_blank">OpenStreetMap</a> 和 <a href="https://docs.overturemaps.org/attribution/" target="_blank">Overture Maps</a>，含 Qian Shi 等的 East Asian Buildings。地形来自 Mapzen / USGS SRTM。地标参考<a href="https://scau.edu.cn/xywhlx/list.htm" target="_blank">华农校园文化路线</a>及<a href="https://ditu.amap.com/place/B00140TVEV" target="_blank">高德公开地点</a>。</p>
-<p>桥面高程、建筑高度、立面、树位与部分名称含推估。步行测距采用静态路网，不反映实时门禁和施工。数据按 <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank">ODbL 1.0</a> 提供，详见随附说明与 GIS 数据。</p>
+<p>桥面高程、建筑高度、立面、树位与部分名称含推估。步行测距采用静态路网，不反映实时门禁和施工。数据按 <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank">ODbL 1.0</a> 提供，详见<a target="_blank" rel="noopener" href="https://github.com/DIDIAODELAOYING1/SCAU-/blob/main/docs/sources.md">资料与署名</a>。Contains modified Copernicus Sentinel data (2026).</p>
 <hr><b>个人地名</b><p>点击建筑详情中的“改名”，自定义名称会保存在当前浏览器。可用 JSON 备份并迁移到另一台设备。</p>
 <div id="aliases"><button id="backup">导出个人地名</button><button id="restore">导入个人地名</button><input type="file" accept=".json" hidden id="namesFile"></div>
 </dialog>
 <dialog class="panel" id="nickname"><div class="row"><h2>修改显示名称</h2><button id="nickCancel" aria-label="取消"><i data-icon="x"></i></button></div>
 <p id="nickOriginal"></p><input id="nick" maxlength="36" placeholder="输入个人地名" aria-label="自定义名称">
 <p>仅影响本浏览器中的显示，原名称仍可用于搜索。</p><div class="actions"><button id="nickDefault">恢复原名</button><button class="primary" id="nickSave">保存</button></div></dialog>
-<div id="loading">正在展开五山校园…</div><div id="message" hidden></div>
+<div id="loading" role="status"><strong>华南农业大学 · 五山校区</strong><br>正在加载三维校园…<br><a class="still" href="compare.html">先看校园图集</a></div><div id="message" hidden></div>
 <dialog id="groundsDialog" class="panel" aria-label="运动场与球场">
  <div class="row"><h2>运动场与球场</h2><button id="closeGrounds" aria-label="关闭"><i data-icon="x"></i></button></div>
  <div id="stadiums"></div>
@@ -195,7 +205,7 @@ body.dusk{background:radial-gradient(ellipse at 53% 38%,#426178,#142e3d 78%)}.du
  <div id="related"><b>校园新景</b><button data-site="nonglin">农林讲习所门楼</button><button data-site="qilinfield">启林北试验田</button></div>
 </dialog>
 <dialog class="panel" id="album" aria-label="校园建筑图集">
-<header><h2>校园建筑图集</h2><span>BLENDER　/　CYCLES</span><button id="closeAlbum" title="关闭"><i data-icon="x"></i></button></header>
+<header><h2>校园建筑图集</h2><span>原版模型渲染</span><button id="closeAlbum" title="关闭"><i data-icon="x"></i></button></header>
 <section><img id="photo" title="点击切换大图" alt="模型渲染"><nav id="plateList"></nav></section>
 <footer><b id="plateTitle"></b><span id="plateNote"></span><span id="plateNumber"></span><button id="prevPlate" title="上一张"><i data-icon="left"></i></button><button id="nextPlate" title="下一张"><i data-icon="right"></i></button><button id="locate" class="primary">定位到沙盘</button></footer>
 </dialog><script id="photos" type="application/json">__PORTFOLIO__</script>

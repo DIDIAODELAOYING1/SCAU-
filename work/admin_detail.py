@@ -78,6 +78,14 @@ def build(m,i,points):
                 color=TRIM if j%5==0 else JADE if j%2==0 else TILE
                 for t1,t2 in [(0,.15),(.15,.42),(.42,.72),(.72,1)]:
                     sheet(pos(k,u,t1),pos(k,l,t1),pos(k,l,t2),pos(k,u,t2),color)
+                    # Folded caps follow the upturn in both axes. Taper the
+                    # beads where the hip converges rather than crossing it.
+                    if j%2==0 or w<27:
+                        mid=(u+l)*.5;lift=.076
+                        for lo,hi,az,bz,c in [(mid-.32/n,mid,.007,lift,'#336f4a'),
+                                            (mid,mid+.32/n,lift,.007,'#204d37')]:
+                            sheet(pos(k,lo,t1,az),pos(k,hi,t1,bz),
+                                  pos(k,hi,t2,bz),pos(k,lo,t2,az),c)
                 if j%2==0:
                     # Shallow stone corbels below the eaves.
                     xs,ys,zs=p0
@@ -112,6 +120,18 @@ def build(m,i,points):
                 x=u+(j-(n-1)*.5)*pitch
                 c(x,v+.021,z+.09,pitch-.067,h*.71,rng.choice(GLASS))
                 c(x,v+.021,z+.78*h,pitch-.067,h*.17,rng.choice(GLASS[:3]))
+            # Inset sash geometry. A sloping reveal ties the projecting
+            # outer frame to the glass and returns a shadow at the lintel.
+            def section(d,depth):
+                return [(*self.xy(u+side*(w*.5+d),v+depth),alt)
+                        for side,alt in [(-1,z-d),(1,z-d),(1,z+h+d),(-1,z+h+d)]]
+            inner=section(-.034,.022)
+            lip=section(.013,.123)
+            outer=section(.076,-.029)
+            for i in range(4):
+                F([inner[i-1],lip[i-1],lip[i],inner[i]],SILVER if i==1 else MULLION)
+                F([lip[i-1],outer[i-1],outer[i],lip[i]],CHAR if i==3 else SILVER)
+            c(u,v+.072,z+h*.753,w-.063,.055,CHAR)
             self.bar(u,v+.035,z-.064,w+.078,.152,.078,SILVER)
         def stack(self,u,z,w,h,n,nx=3):
             self.cut(u,.022,z,w,n*h,CHAR)
@@ -248,6 +268,29 @@ def build(m,i,points):
     cap(0,-13.84,12.54,22.25,13.76,.24)
     roof(0,-13.84,13.34,25.8,17.3,4.81,6.5,.79)
     _corners(f,Wall,terrace,lantern,roof)
+    # Narrow rainwater pipes, wall brackets and condenser grilles on the
+    # less visible rear elevation are generic details, not counted fixtures.
+    rear=Wall(0,21.0,2)
+    for s in (-1,1):
+        for x in (7.74,31.77):
+            rear.bar(s*x,.221,0,.112,.147,33.05,'#847265')
+            for row in range(9):
+                rear.bar(s*x,.199,.77+3.75*row,.162,.252,.104,'#a99887')
+        for x,levels in ((11.782,(1,2,3)),(23.83,(1,3,4,6))):
+            for row in levels:
+                z=2.95+row*3.75
+                rear.bar(s*x,.279,z,1.12,.531,.636,'#d9d5c5')
+                rear.bar(s*x,.294,z-.085,1.251,.575,.09,'#8f9490')
+                rear.cut(s*x,.561,z+.046,1.02,.536,'#606864')
+                for j in range(7):
+                    rear.cut(s*x,.577,z+.084+j*.073,1.015,.028,'#b2afa3')
+    # Two banks of recessed lamps below the portico and bronze door pulls.
+    for x in (-6.74,0,6.74):
+        for y in (-17.12,-13.8,-10.38):
+            b(x,y,8.845,.49,.49,.078,'#6b695d')
+            b(x,y,8.836,.32,.32,.021,'#ffde8a')
+    for j in range(-2,3):
+        for s in (-1,1):b(j*3.95+s*.152,-7.639,3.57,.049,.087,1.127,BRONZE)
     _forecourt(f,rng)
     return True
 
@@ -307,6 +350,19 @@ def _forecourt(f,rng):
         b(0,-22.23-.386*n,z-.047,25.61,.407,.05,LIME)
         for side in [-1,1]:
             b(side*12.61,-22.23-.386*n,z-.15,.42,.401,.43,WHITE)
+    # Stone riser joints and thin steel handrails above the stair cheeks.
+    for side in (-1,1):
+        for j in range(6):
+            b(side*12.61,-22.23-1.158*j,3.09-.486*j,.062,.062,.551,SILVER)
+        for s in (-1,1):
+            q=[(side*12.61+s*.046,-22.14-.386*j,3.59-.162*j+h)
+               for j,h in [(0,0),(15.4,0),(15.4,.081),(0,.081)]]
+            f.face(q if s<0 else q[::-1],SILVER)
+        f.face([(side*12.61+s*.046,-22.14-.386*j,3.671-.162*j)
+               for s,j in [(-1,0),(-1,15.4),(1,15.4),(1,0)]],SILVER)
+    for j in range(16):
+        for k in range(-7,8):
+            b(k*1.609+(j%2)*.598,-22.43-j*.386,2.661-.162*j,.018,.02,.11,BASE)
     # Edge of the pavement is about 0.20 above the foundation datum.
     for side in [-1,1]:
         def ramp(t,r,z):

@@ -1,0 +1,189 @@
+{
+  "sid": "osm:way:693341424",
+  "key": "693341424",
+  "name": "华山学生公寓7号楼",
+  "kind": "学生公寓",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "OSM 地址",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "华山",
+    "center_WGS84_lon_lat": [
+      113.34231905,
+      23.16241725
+    ],
+    "center_local_m": [
+      -1096.279,
+      139.255
+    ],
+    "center_UTM49N_m": [
+      739802.721,
+      2563428.255
+    ],
+    "footprint_area_m2": 781.34,
+    "footprint_principal_axis_grid_deg": 88.17
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -1125.55,
+          146.86
+        ],
+        [
+          -1096.46,
+          143.24
+        ],
+        [
+          -1066.25,
+          148.75
+        ],
+        [
+          -1063.85,
+          137.17
+        ],
+        [
+          -1082.4,
+          132.48
+        ],
+        [
+          -1108.58,
+          131.75
+        ],
+        [
+          -1128.5,
+          133.93
+        ],
+        [
+          -1125.55,
+          146.86
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 6,
+  "height_input_m": 19.8,
+  "height_basis": "类型估算",
+  "roof": "程序化屋面，局部有设备体或坡屋盖，实景待核",
+  "window_arrangement": "依据边长与估计层数排列，非逐窗调查",
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 146,
+    "triangles": 467,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -1128.978,
+        130.463,
+        7.62
+      ],
+      [
+        -1063.392,
+        149.202,
+        32.789
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#f8ecd8",
+      "#efdcc3",
+      "#748c91",
+      "#f5e6cf",
+      "#ebdfc9",
+      "#b0a692"
+    ],
+    "base_z_m": 11.16,
+    "modeled_top_from_datum_m": 21.63,
+    "minimum_vertex_offset_to_terrain_m": -3.339,
+    "top_minus_GIS_height_m": 1.83,
+    "bbox_extension_W_S_E_N_m": [
+      0.478,
+      1.287,
+      0.458,
+      0.452
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "865860590",
+      "class_OSM": "steps",
+      "width_m": 2.8,
+      "centerline_distance_m": 4.02,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "614119191",
+      "class_OSM": "cycleway",
+      "width_m": 3.0,
+      "centerline_distance_m": 5.41,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "852603771",
+      "class_OSM": "living_street",
+      "width_m": 5.4,
+      "centerline_distance_m": 6.61,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "613986272",
+      "class_OSM": "living_street",
+      "width_m": 5.4,
+      "centerline_distance_m": 6.88,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "852603772",
+      "class_OSM": "living_street",
+      "width_m": 5.4,
+      "centerline_distance_m": 6.88,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "852603770",
+      "class_OSM": "living_street",
+      "width_m": 5.4,
+      "centerline_distance_m": 7.58,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 13,
+    "紫荆类": 4,
+    "林地乔木": 1
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm:way:693341424",
+      "url": "https://www.openstreetmap.org/way/693341424",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验，层数与高度均按用途或面积估计",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

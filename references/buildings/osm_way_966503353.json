@@ -1,0 +1,175 @@
+{
+  "sid": "osm:way:966503353",
+  "key": "966503353",
+  "name": "嵩山区46号楼",
+  "kind": "住宅",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "OSM 地址",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "主区",
+    "center_WGS84_lon_lat": [
+      113.35046595,
+      23.16032197
+    ],
+    "center_local_m": [
+      -258.141,
+      -79.383
+    ],
+    "center_UTM49N_m": [
+      740640.859,
+      2563209.617
+    ],
+    "footprint_area_m2": 616.42,
+    "footprint_principal_axis_grid_deg": 76.08
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -282.44,
+          -78.61
+        ],
+        [
+          -237.04,
+          -67.37
+        ],
+        [
+          -233.84,
+          -80.15
+        ],
+        [
+          -279.23,
+          -91.4
+        ],
+        [
+          -282.44,
+          -78.61
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 5,
+  "height_input_m": 16.5,
+  "height_basis": "类型估算",
+  "roof": "程序化屋面，局部有设备体或坡屋盖，实景待核",
+  "window_arrangement": "依据边长与估计层数排列，非逐窗调查",
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 218,
+    "triangles": 188,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -282.914,
+        -91.872,
+        27.778
+      ],
+      [
+        -233.367,
+        -66.898,
+        48.386
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#f4e7d1",
+      "#5a7a80",
+      "#f8ecd8",
+      "#b0a692",
+      "#e4d5bd",
+      "#c8baa2"
+    ],
+    "base_z_m": 29.51,
+    "modeled_top_from_datum_m": 18.88,
+    "minimum_vertex_offset_to_terrain_m": -1.359,
+    "top_minus_GIS_height_m": 2.38,
+    "bbox_extension_W_S_E_N_m": [
+      0.474,
+      0.472,
+      0.473,
+      0.472
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "857689739",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 3.65,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "857689738",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 7.15,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "854849147",
+      "class_OSM": "path",
+      "width_m": 2.3,
+      "centerline_distance_m": 7.59,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "854849150",
+      "class_OSM": "steps",
+      "width_m": 2.8,
+      "centerline_distance_m": 9.16,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "854849146",
+      "class_OSM": "path",
+      "width_m": 2.3,
+      "centerline_distance_m": 12.15,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "857689740",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 12.34,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 3
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm:way:966503353",
+      "url": "https://www.openstreetmap.org/way/966503353",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验，层数与高度均按用途或面积估计",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

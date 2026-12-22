@@ -1,0 +1,191 @@
+{
+  "sid": "osm:way:966503361",
+  "key": "966503361",
+  "name": "嵩山区35号楼",
+  "kind": "住宅",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "OSM 地址",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "主区",
+    "center_WGS84_lon_lat": [
+      113.35085858,
+      23.16127399
+    ],
+    "center_local_m": [
+      -219.631,
+      26.718
+    ],
+    "center_UTM49N_m": [
+      740679.369,
+      2563315.718
+    ],
+    "footprint_area_m2": 301.47,
+    "footprint_principal_axis_grid_deg": 76.0
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -205.0,
+          22.59
+        ],
+        [
+          -211.62,
+          20.94
+        ],
+        [
+          -212.86,
+          25.9
+        ],
+        [
+          -223.41,
+          23.27
+        ],
+        [
+          -222.07,
+          17.94
+        ],
+        [
+          -230.05,
+          15.95
+        ],
+        [
+          -233.47,
+          29.58
+        ],
+        [
+          -208.34,
+          35.83
+        ],
+        [
+          -205.0,
+          22.59
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 5,
+  "height_input_m": 16.5,
+  "height_basis": "类型估算",
+  "roof": "程序化屋面，局部有设备体或坡屋盖，实景待核",
+  "window_arrangement": "依据边长与估计层数排列，非逐窗调查",
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 226,
+    "triangles": 218,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -233.943,
+        15.477,
+        20.052
+      ],
+      [
+        -204.526,
+        36.302,
+        37.569
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#748c91",
+      "#ecdfc9",
+      "#ebdfc9",
+      "#b0a692",
+      "#b8ab94",
+      "#f8ecd8"
+    ],
+    "base_z_m": 21.07,
+    "modeled_top_from_datum_m": 16.5,
+    "minimum_vertex_offset_to_terrain_m": -0.817,
+    "top_minus_GIS_height_m": 0.0,
+    "bbox_extension_W_S_E_N_m": [
+      0.473,
+      0.473,
+      0.474,
+      0.472
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "857725607",
+      "class_OSM": "path",
+      "width_m": 2.3,
+      "centerline_distance_m": 2.99,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "854396417",
+      "class_OSM": "living_street",
+      "width_m": 5.4,
+      "centerline_distance_m": 7.04,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "857689748",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 12.96,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "854849154",
+      "class_OSM": "living_street",
+      "width_m": 5.4,
+      "centerline_distance_m": 16.27,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "854849144",
+      "class_OSM": "living_street",
+      "width_m": 5.4,
+      "centerline_distance_m": 18.58,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "967559665",
+      "class_OSM": "path",
+      "width_m": 2.3,
+      "centerline_distance_m": 22.71,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 9
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm:way:966503361",
+      "url": "https://www.openstreetmap.org/way/966503361",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验，层数与高度均按用途或面积估计",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

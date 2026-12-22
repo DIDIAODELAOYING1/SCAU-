@@ -110,7 +110,7 @@ for g,d in G['landscape']:
 court_sites=courts.layout(G)
 for g in athletics.flat_areas(G):adjust(g.buffer(6),26,1)
 courts.grade(G,adjust,xx,yy,zz)
-def height(x,y):
+def grid_height(x,y):
     u=(x-x0)/gs;v=(y-y0)/gs;i=int(u);j=int(v);u-=i;v-=j
     if u+v<1:return float(zz[j,i]*(1-u-v)+zz[j,i+1]*u+zz[j+1,i]*v)
     return float(zz[j+1,i+1]*(u+v-1)+zz[j,i+1]*(1-v)+zz[j+1,i]*(1-u))
@@ -118,6 +118,78 @@ def height(x,y):
 A=np.column_stack([xx[:-1,:-1].ravel(),yy[:-1,:-1].ravel()])
 tiles=sh.polygons(np.concatenate([A[:,None,:]+[[0,0],[gs,0],[0,gs]],A[:,None,:]+[[gs,gs],[0,gs],[gs,0]]]))
 tindex=sh.STRtree(tiles)
+def vertices(g):
+    # Include all vertices of every contacting triangle. A center-only test
+    # can miss a narrow pool or the bank opposite an oblique bridge.
+    xy=sh.get_coordinates(tiles[tindex.query(g,predicate='intersects')])
+    if not len(xy):return set()
+    return set((((xy[:,1]-y0)//gs)*zz.shape[1]+(xy[:,0]-x0)//gs).astype(int))
+protected=vertices(sh.union_all([g for g,d in G['courts']]))
+patches=[]
+def height(x,y):
+    z=grid_height(x,y)
+    for x1,y1,shore,h in patches:
+        if abs(x-x1)<=gs+.001 and abs(y-y1)<=gs+.001:
+            # The water contact and the court are on opposite sides of the
+            # same vertex. Split and grade the narrow bank locally.
+            w=max(0,min(1,(shore.distance(Point(x,y))-.4)/6))
+            return h+(z-h)*w
+    return z
+def grade_final():
+    initial=zz.copy()
+    # Share a datum where two pools or lake lobes depend on a common vertex.
+    pools=[]
+    for lake_poly,props in G['water']:
+        mask=vertices(lake_poly.buffer(.36))
+        center=set(np.flatnonzero(sh.contains_xy(lake_poly,xx,yy)))
+        if props['osm_id']=='205382436':
+            mask.update(np.flatnonzero(sh.contains_xy(lake_poly.buffer(gs*1.44),xx,yy)))
+            mask.update(vertices(Point(-614,-388).buffer(3.5)))
+        ids=[props['osm_id']]
+        for old in pools[:]:
+            if not mask.isdisjoint(old[0]):
+                pools.remove(old)
+                mask.update(old[0]);center.update(old[1]);ids.extend(old[2])
+        pools.append((mask,center,ids))
+    for mask,center,ids in pools:
+        fixed=mask&protected
+        local='205382430' in ids or '205382436' in ids
+        values=initial.flat[sorted((fixed if not local else set()) or center or mask)]
+        z=float(np.median(values))
+        zz.flat[sorted(mask-protected)]=z
+        if local:
+            water=sh.union_all([g for g,d in G['water'] if d['osm_id'] in ids])
+            for k in sorted(fixed):
+                patches.append((int(xx.flat[k]),int(yy.flat[k]),water,z))
+        log('water',ids,'surface',z+.25,'protected nodes',len(fixed))
+    for s in (0,244):
+        x,y=321.08+s,-589.81+.02794*s
+        target=viaduct.bridge_level(s)-.394
+        # Pin both strips of road and the 19.14 m abutment, but avoid lifting
+        # the neighbouring basketball courts. West and east terrain remain separate.
+        line=LineString([(x+.27,y-9.65),(x-.27,y+9.65)])
+        mask=vertices(line.buffer(1.2))
+        zz.flat[sorted(mask-protected)]=target
+        if s==244:
+            # Avoid terrain protruding into the descending bridge.
+            cut=(xx>=512)&(xx<=608)&(yy>=-608)&(yy<=-576)
+            zz[cut]=np.minimum(zz[cut],target)
+        log('bridge approach',s,'datum',target)
+    assert np.max(np.abs(zz.flat[sorted(protected)]-initial.flat[sorted(protected)]))<.001
+grade_final()
+np.save(base/'terrain.npy',zz.astype('f4'))
+# Preserve the original 16 m grid away from the two short shoreline conflicts.
+# Split the local terrain triangles at the edge of the flat bank and its ramp.
+for cx,cy,water,z in patches:
+    affected=tindex.query(Point(cx,cy),predicate='intersects')
+    local=list(tiles[affected])
+    for pad in (.4,3.4,6.4):
+        boundary=water.buffer(pad,quad_segs=2)
+        local=[p for g in local for piece in (g.intersection(boundary),g.difference(boundary)) for p in polys(piece) if p.area>1.e-6]
+    extra=[sh.Polygon(t) for g in local for t in parts(g)]
+    tiles=np.concatenate([np.delete(tiles,affected),extra])
+    tindex=sh.STRtree(tiles)
+(base/'shore_patches.json').write_text(json.dumps([[x,y,z,sh.to_geojson(w)] for x,y,w,z in patches]))
 def surface(m,g,z,c):
     for gp in polys(g):
         if gp.area<.002:continue
@@ -127,6 +199,9 @@ def surface(m,g,z,c):
         if inside.any():
             ts=sh.get_coordinates(tg[inside]).reshape(-1,4,2)[:,:3].reshape(-1,2)
             elev=zz[((ts[:,1]-y0)/gs).astype(int),((ts[:,0]-x0)/gs).astype(int)]
+            for cx,cy,_,_ in patches:
+                s=(abs(ts[:,0]-cx)<=gs+.001)&(abs(ts[:,1]-cy)<=gs+.001)
+                elev[s]=[height(*q) for q in ts[s]]
             m.v.extend(np.column_stack([ts,elev+z]).tolist());m.c.extend([rgb(c)]*(len(ts)//3))
         for piece in sh.intersection(tg[~inside],gp):
             for t in parts(piece):m.face([(x,y,height(x,y)+z) for x,y in t],c)
@@ -196,13 +271,16 @@ lake=Mesh()
 water=union(g for g,d in G['water'])
 for g,d in G['water']:
     pool=d['kind']=='pool'
-    for offset,level,color in [(1.95,.181,'#ece3c5'),(.35,.215,'#619b8d'),(0,.235,'#68bdc2' if pool else '#70bab7'),(-3,.25,'#62b5c0' if pool else '#52a7a5'),(-9,.264,'#4f9fa0')]:
-        surface(lake,g.buffer(offset,quad_segs=2),level,color)
+    for offset,level,color in [(1.95,.181,'#ece3c5'),(.35,.215,'#619b8d'),(0,.25,'#68bdc2' if pool else '#70bab7'),(-3,.25,'#62b5c0' if pool else '#52a7a5'),(-9,.25,'#4f9fa0')]:
+        band=g.buffer(offset,quad_segs=2)
+        if offset in (0,-3):
+            band=band.difference(g.buffer(-3 if offset==0 else -9,quad_segs=2))
+        surface(lake,band,level,color)
     if not pool:
         for _ in range(20):
             a,b,c,d0=g.bounds;x=random.uniform(a,c);y=random.uniform(b,d0)
             if g.contains(Point(x,y)) and g.boundary.distance(Point(x,y))>5:
-                lake.box(x,y,height(x,y)+.31,random.uniform(2.1,6.5),.29,.045,'#aadbd0')
+                random.uniform(2.1,6.5) # Keep downstream RNG stable without geometric ripples.
 lake.emit('water','湖面、浅滩与泳池')
 log('water')
 def roadshape(g,d):return g.buffer(d['width_m']*.5,quad_segs=2,join_style=1)
@@ -372,6 +450,8 @@ for j,(g,d) in enumerate(B):
 log('buildings',len(groups),sum(g['n'] for g in groups))
 marks=[]
 forecourt.paving(Mesh(),height)
+import twin_sites
+twin_sites.build(Mesh,height,G)
 newicons=dict((site['key'],m) for m,site in garden_icons.build(Mesh,height,G))
 for m,nm in food_icons.scenery(Mesh,height,G):m.emit('garden',nm)
 for g,d in G['landmarks']:
@@ -417,6 +497,7 @@ crowns=[crown(i) for i in range(6)]
 # keep a continuous pedestrian right-of-way and the main entrances clear
 reserve=union([box(135,94,172,130),box(42,236,83,273),*[g.buffer(3.35) for g,_ in court_sites],*[g.buffer(3.2) for g in athletics.flat_areas(G)],box(-143,-661,-104,-642),box(-692,-600,-657,-585),box(-499,-410,-474,-345),box(-550,-348,-423,-287),box(-941,-166,-890,-128),box(-68,-710,304,-597),box(-707,-273,-649,-218),Point(-1012,-208).buffer(5),Point(675,-675).buffer(6)])
 clears=garden_icons.clearings()+food_icons.clearings()+[(-143,524,14),(957,281,11),(1211,529,10),(-367,-221,12),(777,-562,11),(-1132,300,12)]
+clears.append((-614,-388,6))
 networkMask=union([g.buffer(d['width_m']*.5+3,quad_segs=2) for g,d in G['transport']])
 lock=union([water.buffer(2.4),wide.buffer(2.5),narrow.buffer(1.9),reserve,networkMask,citylanes.buffer(2),*[Point(x,y).buffer(r) for x,y,r in clears],*[g.buffer(2.8,quad_segs=2) for g,d in B],*zones('pitch'),*zones('track')])
 available=camp.buffer(-2).difference(lock)
@@ -516,6 +597,10 @@ for g,d in B:
 for g,d in G['water']:draw.line([pix(*p) for p in max(polys(g),key=lambda p:p.area).exterior.coords],fill=152,width=4)
 pal=['#438564','#77a365','#58976a','#70a771','#428162','#86ac62','#659758','#90b873','#59916c','#99b95d']
 canopy=Mesh()
+planting=[]
+foot_index=sh.STRtree([p for p,d in B])
+foot_dist=foot_index.query_nearest(sh.points(np.array(trees)[:,:2]),return_distance=True,all_matches=False)
+clearance=dict(zip(foot_dist[0][0],foot_dist[1]))
 for idx,(x,y,typ) in enumerate(trees):
     z=height(x,y)+.1;h=random.uniform(7.2,13.7) if typ==0 else random.uniform(6.3,9.7) if typ in [1,2] else random.uniform(10.4,17.2) if typ==3 else random.uniform(4.5,6.9)
     r=h*random.uniform(.31,.515) if typ!=4 else h*.45
@@ -529,6 +614,8 @@ for idx,(x,y,typ) in enumerate(trees):
         h=random.uniform(10.5,14.3);r=random.uniform(3.2,4.2);col=random.choice(['#356f59','#28614a','#449066','#52855a'])
     tr=h*.024
     ang=random.random()*pi*2
+    r=min(r,max(.6,(clearance[idx]-.24)*.74))
+    planting.append([round(float(v),3) for v in (x,y,z,h,r)]+[typ,round(ang,4),col])
     pts,fc=random.choice(crowns)
     cb,sa=cos(ang),sin(ang)
     c=[(x+(u*cb-v*sa)*r,y+(u*sa+v*cb)*r,z+h*(.65+.35*w)) for u,v,w in pts]
@@ -545,6 +632,7 @@ for idx,(x,y,typ) in enumerate(trees):
     if (idx+1)%550==0 or idx==len(trees)-1:canopy.emit('trees','乔木群 %02d'%(idx//550+1))
 ao=Image.blend(ao.filter(ImageFilter.GaussianBlur(3.1)),ao.filter(ImageFilter.GaussianBlur(9.6)),.41)
 ao.save(base/'shade.png')
+(base/'trees.json').write_text(json.dumps(planting,separators=(',',':')))
 shadow=Image.new('L',(2700,1650),0)
 for p in polys(basepoly):
     ImageDraw.Draw(shadow).polygon([(u/2,v/2) for u,v in map(lambda xy:pix(*xy),p.exterior.coords)],fill=255)

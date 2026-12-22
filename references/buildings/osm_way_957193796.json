@@ -1,0 +1,395 @@
+{
+  "sid": "osm:way:957193796",
+  "key": "957193796",
+  "name": "第五教学大楼",
+  "kind": "教学楼",
+  "aliases": "教五 / 教5 / 图书馆启林分馆 / 外国语学院 / 五教 / 第五教学楼 / 外院 / 教五A栋 / 第5教学楼 / 5教",
+  "unit": "外国语学院",
+  "name_basis": "校方资料与地图对照",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "启林",
+    "center_WGS84_lon_lat": [
+      113.36004083,
+      23.16337696
+    ],
+    "center_local_m": [
+      717.034,
+      274.873
+    ],
+    "center_UTM49N_m": [
+      741616.034,
+      2563563.873
+    ],
+    "footprint_area_m2": 8061.03,
+    "footprint_principal_axis_grid_deg": 179.08
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          677.18,
+          367.17
+        ],
+        [
+          778.42,
+          368.79
+        ],
+        [
+          778.61,
+          356.51
+        ],
+        [
+          772.78,
+          356.42
+        ],
+        [
+          772.89,
+          349.53
+        ],
+        [
+          689.18,
+          348.24
+        ],
+        [
+          690.2,
+          314.42
+        ],
+        [
+          761.05,
+          314.64
+        ],
+        [
+          761.08,
+          296.63
+        ],
+        [
+          760.89,
+          296.63
+        ],
+        [
+          747.86,
+          296.55
+        ],
+        [
+          690.18,
+          296.23
+        ],
+        [
+          690.57,
+          276.57
+        ],
+        [
+          748.39,
+          277.36
+        ],
+        [
+          761.35,
+          277.73
+        ],
+        [
+          761.62,
+          261.76
+        ],
+        [
+          690.61,
+          260.48
+        ],
+        [
+          691.41,
+          220.86
+        ],
+        [
+          698.15,
+          220.99
+        ],
+        [
+          710.4,
+          229.43
+        ],
+        [
+          720.03,
+          234.32
+        ],
+        [
+          722.03,
+          229.84
+        ],
+        [
+          732.88,
+          235.07
+        ],
+        [
+          743.5,
+          236.47
+        ],
+        [
+          758.82,
+          237.1
+        ],
+        [
+          754.76,
+          213.55
+        ],
+        [
+          743.73,
+          213.8
+        ],
+        [
+          734.16,
+          211.05
+        ],
+        [
+          726.05,
+          207.12
+        ],
+        [
+          719.47,
+          201.53
+        ],
+        [
+          714.79,
+          194.07
+        ],
+        [
+          710.42,
+          183.87
+        ],
+        [
+          709.89,
+          173.64
+        ],
+        [
+          711.48,
+          161.89
+        ],
+        [
+          688.93,
+          154.83
+        ],
+        [
+          686.34,
+          160.55
+        ],
+        [
+          684.79,
+          171.45
+        ],
+        [
+          685.09,
+          179.39
+        ],
+        [
+          686.52,
+          191.43
+        ],
+        [
+          685.13,
+          260.49
+        ],
+        [
+          685.05,
+          266.05
+        ],
+        [
+          678.88,
+          265.96
+        ],
+        [
+          678.74,
+          276.41
+        ],
+        [
+          684.29,
+          276.47
+        ],
+        [
+          684.0,
+          296.18
+        ],
+        [
+          683.96,
+          301.89
+        ],
+        [
+          678.33,
+          301.85
+        ],
+        [
+          678.26,
+          314.17
+        ],
+        [
+          683.41,
+          314.2
+        ],
+        [
+          682.5,
+          348.06
+        ],
+        [
+          677.49,
+          347.98
+        ],
+        [
+          677.18,
+          367.17
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 7,
+  "height_input_m": 27,
+  "height_basis": "资料与外观估算",
+  "roof": null,
+  "window_arrangement": null,
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": "启林。七层的 A 栋为外国语学院，曲面一侧朝向入口广场。B、C、D 栋沿长廊展开。",
+  "mesh": {
+    "group": 195,
+    "triangles": 37442,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        674.213,
+        154.699,
+        -3.946
+      ],
+      [
+        778.61,
+        368.79,
+        26.437
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#f4f3e9",
+      "#dce1e0",
+      "#345569",
+      "#cacfcc",
+      "#405f72",
+      "#688d9d"
+    ],
+    "base_z_m": -3.42,
+    "modeled_top_from_datum_m": 29.86,
+    "minimum_vertex_offset_to_terrain_m": -0.331,
+    "top_minus_GIS_height_m": 2.86,
+    "bbox_extension_W_S_E_N_m": [
+      2.967,
+      0.131,
+      0.0,
+      0.0
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "957193801",
+      "class_OSM": "path",
+      "width_m": 2.3,
+      "centerline_distance_m": 0.0,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "1052608578",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 0.0,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "957193804",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 1.69,
+      "bridge": false
+    },
+    {
+      "name": "启林连接道",
+      "osm_id": "256585675",
+      "class_OSM": "residential",
+      "width_m": 8.0,
+      "centerline_distance_m": 7.03,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "957193800",
+      "class_OSM": "path",
+      "width_m": 2.3,
+      "centerline_distance_m": 10.3,
+      "bridge": false
+    },
+    {
+      "name": "岳洲路",
+      "osm_id": "442165367",
+      "class_OSM": "unclassified",
+      "width_m": 7.0,
+      "centerline_distance_m": 14.73,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 21,
+    "紫荆类": 4,
+    "林地乔木": 1
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "map19",
+      "url": "https://www.scau.edu.cn/_upload/article/files/91/7b/44ce55df4b02a79ed9c344cb8705/2fbcfa2e-c34a-4dd2-a780-c524d80e6128.pdf",
+      "status": "已读取 PDF 正文和页面图像"
+    },
+    {
+      "source_id": "lib-pdf",
+      "url": "https://lib.scau.edu.cn/_upload/article/files/dc/af/132752ab4c32ae0f3d8ea983be9e/7fab7d2f-5e6a-4d20-be00-9784852adc08.pdf#page=6",
+      "status": "已读取 PDF 正文和页面图像"
+    },
+    {
+      "source_id": "study",
+      "url": "https://www.sohu.com/a/331521663_750868",
+      "status": "已读搜索索引中的正文摘录"
+    },
+    {
+      "source_id": "study2",
+      "url": "https://www.thepaper.cn/newsDetail_forward_9841528",
+      "status": "已读搜索索引中的正文摘录"
+    },
+    {
+      "source_id": "osm-957193796",
+      "url": "https://www.openstreetmap.org/way/957193796",
+      "status": "上游索引"
+    },
+    {
+      "source_id": "faculty-957193796-0",
+      "url": "https://sfs.scau.edu.cn/",
+      "status": "上游索引"
+    },
+    {
+      "source_id": "osm:way:957193796",
+      "url": "https://www.openstreetmap.org/way/957193796",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

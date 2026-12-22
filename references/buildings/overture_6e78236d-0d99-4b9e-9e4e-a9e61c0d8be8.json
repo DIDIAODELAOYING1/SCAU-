@@ -1,0 +1,140 @@
+{
+  "sid": "overture:6e78236d-0d99-4b9e-9e4e-a9e61c0d8be8",
+  "key": "overture:6e78236d-0d99-4b9e-9e4e-a9e61c0d8be8",
+  "name": "泰山建筑 390",
+  "kind": "其他建筑",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "模型编号",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "泰山",
+    "center_WGS84_lon_lat": [
+      113.36323406,
+      23.15536337
+    ],
+    "center_local_m": [
+      1058.487,
+      -607.466
+    ],
+    "center_UTM49N_m": [
+      741957.487,
+      2562681.534
+    ],
+    "footprint_area_m2": 31.7,
+    "footprint_principal_axis_grid_deg": 179.02
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          1056.25,
+          -611.0
+        ],
+        [
+          1056.13,
+          -604.02
+        ],
+        [
+          1060.75,
+          -604.05
+        ],
+        [
+          1060.87,
+          -610.79
+        ],
+        [
+          1056.25,
+          -611.0
+        ]
+      ]
+    ]
+  },
+  "geography_source": "Overture Maps",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 1,
+  "height_input_m": 3.4,
+  "height_basis": "类型估算",
+  "roof": "程序化屋面，局部有设备体或坡屋盖，实景待核",
+  "window_arrangement": "依据边长与估计层数排列，非逐窗调查",
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": {
+    "group": 436,
+    "triangles": 36,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        1055.733,
+        -611.408,
+        -5.009
+      ],
+      [
+        1061.267,
+        -603.627,
+        -0.739
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#cc946f",
+      "#b0a692",
+      "#f8ead8"
+    ],
+    "base_z_m": -4.14,
+    "modeled_top_from_datum_m": 3.4,
+    "minimum_vertex_offset_to_terrain_m": -0.67,
+    "top_minus_GIS_height_m": -0.0,
+    "bbox_extension_W_S_E_N_m": [
+      0.397,
+      0.408,
+      0.397,
+      0.393
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": "泰山公寓四路",
+      "osm_id": "205493504",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 7.53,
+      "bridge": false
+    },
+    {
+      "name": "紫荆路",
+      "osm_id": "852603756",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 26.39,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 2
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "overture:6e78236d-0d99-4b9e-9e4e-a9e61c0d8be8",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验，名称为模型编号，层数与高度均按用途或面积估计",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

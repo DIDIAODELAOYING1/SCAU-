@@ -1,0 +1,101 @@
+{
+  "sid": "overture:f87a8ee6-47b4-4da3-be30-27700d3f4617",
+  "key": "overture:f87a8ee6-47b4-4da3-be30-27700d3f4617",
+  "name": "华山建筑 303",
+  "kind": "其他建筑",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "模型编号",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "华山",
+    "center_WGS84_lon_lat": [
+      113.33893255,
+      23.1626379
+    ],
+    "center_local_m": [
+      -1443.51,
+      158.12
+    ],
+    "center_UTM49N_m": [
+      739455.49,
+      2563447.12
+    ],
+    "footprint_area_m2": 20.25,
+    "footprint_principal_axis_grid_deg": 0.96
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -1444.49,
+          162.91
+        ],
+        [
+          -1442.37,
+          162.88
+        ],
+        [
+          -1442.53,
+          153.33
+        ],
+        [
+          -1444.65,
+          153.36
+        ],
+        [
+          -1444.49,
+          162.91
+        ]
+      ]
+    ]
+  },
+  "geography_source": "Overture Maps",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 1,
+  "height_input_m": 3.4,
+  "height_basis": "类型估算",
+  "roof": "程序化屋面，局部有设备体或坡屋盖，实景待核",
+  "window_arrangement": "依据边长与估计层数排列，非逐窗调查",
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": null,
+  "mesh": null,
+  "review": "西侧看台附属轮廓，合并至看台模型",
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "865860594",
+      "class_OSM": "living_street",
+      "width_m": 5.4,
+      "centerline_distance_m": 113.68,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "校外绿化": 1
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": false
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "overture:f87a8ee6-47b4-4da3-be30-27700d3f4617",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "西侧看台附属轮廓，合并至看台模型。现场轮廓、尺度、方向、外观及环境有待核验，名称为模型编号，层数与高度均按用途或面积估计",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

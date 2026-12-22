@@ -1,0 +1,95 @@
+{
+  "sid": "mark:huashan",
+  "key": "huashan",
+  "name": "华山运动场",
+  "kind": "运动场",
+  "aliases": null,
+  "unit": null,
+  "name_basis": "场景标记",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": null,
+    "center_WGS84_lon_lat": [
+      113.33948399,
+      23.1626196
+    ],
+    "center_local_m": [
+      -1387.0,
+      157.0
+    ],
+    "center_UTM49N_m": [
+      739512.0,
+      2563446.0
+    ]
+  },
+  "footprint_local_m": null,
+  "geography_source": "上游标记与本版索引",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": null,
+  "height_input_m": null,
+  "height_basis": null,
+  "roof": null,
+  "window_arrangement": null,
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": "红色跑道内铺深绿条纹草坪。西侧分段看台中央有三座小棚，北端放置跳高垫。",
+  "mesh": {
+    "group": 44,
+    "triangles": 18928,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        -1445.864,
+        66.223,
+        7.321
+      ],
+      [
+        -1333.976,
+        247.385,
+        24.951
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#fff9e5",
+      "#dee0da",
+      "#c7e3e4",
+      "#739dbe",
+      "#477671",
+      "#53636a"
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "865860594",
+      "class_OSM": "living_street",
+      "width_m": 5.4,
+      "centerline_distance_m": 58.27,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {},
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": false
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "upstream",
+      "url": "https://github.com/DIDIAODELAOYING1/SCAU-/tree/1cddf672192387042fe53b8130649b08d68dd844/work/prepare.py",
+      "status": "沿用上游场景标记"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}

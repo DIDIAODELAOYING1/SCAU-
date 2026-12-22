@@ -1,0 +1,697 @@
+﻿sid,key,name,grade,modeled_storeys,height_input_m,height_basis,review,file
+osm:way:205381523,205381523,东区实验楼,C,7,27,资料与外观估算,,references/buildings/osm_way_205381523.json
+osm:way:205381524,205381524,泰山学生公寓3号楼,C,6,19.8,类型估算,,references/buildings/osm_way_205381524.json
+osm:way:205381525,205381525,泰山学生社区服务中心,C,6,19.8,类型估算,,references/buildings/osm_way_205381525.json
+osm:way:205485826,205485826,田家炳体育馆,C,2,15,类型估算,,references/buildings/osm_way_205485826.json
+osm:way:205485830,205485830,第六教学大楼,C,5,21,资料与外观估算,,references/buildings/osm_way_205485830.json
+osm:way:205486720,205486720,经济管理学院,C,9,34.8,资料与外观估算,,references/buildings/osm_way_205486720.json
+osm:way:205486724,205486724,主区建筑 007,C,5,18.5,类型估算,,references/buildings/osm_way_205486724.json
+osm:way:205489317,205489317,红满堂,B,1,14,资料层数与形态估算,,references/buildings/osm_way_205489317.json
+osm:way:205491391,205491391,荷园饭堂,C,4,17.4,照片和形态估算,,references/buildings/osm_way_205491391.json
+osm:way:205495143,205495143,教四圆形阶梯教室 · 东,C,1,9.8,资料与外观估算,,references/buildings/osm_way_205495143.json
+osm:way:205495146,205495146,第四教学大楼,C,6,23,资料与外观估算,,references/buildings/osm_way_205495146.json
+osm:way:205495147,205495147,芷园饭堂,C,3,19,照片和形态估算,,references/buildings/osm_way_205495147.json
+osm:way:205495149,205495149,教四圆形阶梯教室 · 西,C,1,8.1,资料与外观估算,,references/buildings/osm_way_205495149.json
+osm:way:205495150,205495150,泰山运动场主席台,C,1,15.8,照片和形态估算,,references/buildings/osm_way_205495150.json
+osm:way:205495154,205495154,教四圆形阶梯教室 · 中,C,1,8.6,资料与外观估算,,references/buildings/osm_way_205495154.json
+osm:way:205502410,205502410,泰山学生公寓16号楼,C,6,19.8,类型估算,,references/buildings/osm_way_205502410.json
+osm:way:205502434,205502434,泰山学生公寓2号楼,C,6,19.8,类型估算,,references/buildings/osm_way_205502434.json
+osm:way:205502438,205502438,泰山学生公寓15号楼,C,6,19.8,类型估算,,references/buildings/osm_way_205502438.json
+osm:way:205502440,205502440,泰山宿舍区17号楼,C,6,19.8,类型估算,,references/buildings/osm_way_205502440.json
+osm:way:205502443,205502443,泰山学生公寓12号楼,C,6,19.8,类型估算,,references/buildings/osm_way_205502443.json
+osm:way:205502450,205502450,泰山学生公寓5号楼,C,6,19.8,类型估算,,references/buildings/osm_way_205502450.json
+osm:way:205502451,205502451,泰山建筑 022,C,4,14.8,类型估算,,references/buildings/osm_way_205502451.json
+osm:way:205502453,205502453,泰山宿舍区24号楼,C,7,24.5,OSM 层数换算,,references/buildings/osm_way_205502453.json
+osm:way:205502456,205502456,泰山学生公寓10号楼,C,6,19.8,类型估算,,references/buildings/osm_way_205502456.json
+osm:way:205502460,205502460,泰山学生公寓6号楼,C,6,19.8,类型估算,,references/buildings/osm_way_205502460.json
+osm:way:205502461,205502461,泰山学生公寓1号楼,C,6,19.8,类型估算,,references/buildings/osm_way_205502461.json
+osm:way:205502513,205502513,创客空间 · 生物质学院,C,4,15.8,资料与外观估算,,references/buildings/osm_way_205502513.json
+osm:way:205502519,205502519,泰山学生公寓11号楼,C,6,19.8,类型估算,,references/buildings/osm_way_205502519.json
+osm:way:205502524,205502524,泰山学生公寓13号楼,C,6,19.8,类型估算,,references/buildings/osm_way_205502524.json
+osm:way:205502525,205502525,泰山宿舍区23号楼,C,6,19.8,类型估算,,references/buildings/osm_way_205502525.json
+osm:way:205502529,205502529,泰山学生公寓14号楼,C,6,19.8,类型估算,,references/buildings/osm_way_205502529.json
+osm:way:205502535,205502535,泰山学生公寓8号楼,C,6,19.8,类型估算,,references/buildings/osm_way_205502535.json
+osm:way:205502536,205502536,泰山学生公寓7号楼,C,6,19.8,类型估算,,references/buildings/osm_way_205502536.json
+osm:way:205503548,205503548,教师发展中心,C,5,18.5,类型估算,,references/buildings/osm_way_205503548.json
+osm:way:205503549,205503549,第三教学大楼,C,6,22.5,资料与外观估算,,references/buildings/osm_way_205503549.json
+osm:way:205503559,205503559,三角市（华农市场）,C,5,18.5,类型估算,,references/buildings/osm_way_205503559.json
+osm:way:205503560,205503560,华南农业博物馆,C,3,14,资料层数与形态估算,,references/buildings/osm_way_205503560.json
+osm:way:205503562,205503562,主区建筑 038,C,5,18.5,类型估算,,references/buildings/osm_way_205503562.json
+osm:way:317102400,317102400,绿榕园饭堂,C,4,20.5,照片和形态估算,,references/buildings/osm_way_317102400.json
+osm:way:317102401,317102401,西园饭堂,C,3,14.4,照片和形态估算,,references/buildings/osm_way_317102401.json
+osm:way:317145478,317145478,华山建筑 041,C,6,19.8,类型估算,,references/buildings/osm_way_317145478.json
+osm:way:360054041,360054041,五山站 · 地下,C,1,5,示意深度,,references/buildings/osm_way_360054041.json
+osm:way:360207032,360207032,华农酸奶文化馆,C,1,9,建筑形态估算,,references/buildings/osm_way_360207032.json
+osm:way:360701428,360701428,国立中山大学天文台,C,3,16,资料层数与形态估算,,references/buildings/osm_way_360701428.json
+osm:way:362332924,362332924,第二教学大楼,C,5,19.6,资料与外观估算,,references/buildings/osm_way_362332924.json
+osm:way:371361763,371361763,马克思主义学院,C,3,14.2,资料与外观估算,,references/buildings/osm_way_371361763.json
+osm:way:371362288,371362288,华山建筑 047,C,4,14.8,类型估算,,references/buildings/osm_way_371362288.json
+osm:way:371362289,371362289,职工住宅,C,6,19.8,类型估算,,references/buildings/osm_way_371362289.json
+osm:way:371878330,371878330,木材科学与工程教学实践基地,C,5,18.5,类型估算,,references/buildings/osm_way_371878330.json
+osm:way:383469181,383469181,主区建筑 050,C,4,14.0,OSM 层数换算,,references/buildings/osm_way_383469181.json
+osm:way:383469182,383469182,主区建筑 051,C,4,14.8,类型估算,,references/buildings/osm_way_383469182.json
+osm:way:383469183,383469183,主区建筑 052,C,3,10.5,OSM 层数换算,,references/buildings/osm_way_383469183.json
+osm:way:383469184,383469184,体育学院 · 12号楼,C,3,12.5,资料与外观估算,,references/buildings/osm_way_383469184.json
+osm:way:400487945,400487945,农学院,C,8,31.2,资料与外观估算,,references/buildings/osm_way_400487945.json
+osm:way:400487949,400487949,园艺学院,C,9,33.9,资料与外观估算,,references/buildings/osm_way_400487949.json
+osm:way:431796469,431796469,六一区研究生公寓2号楼,C,6,19.8,类型估算,,references/buildings/osm_way_431796469.json
+osm:way:431796472,431796472,六一区研究生公寓3号楼,C,6,19.8,类型估算,,references/buildings/osm_way_431796472.json
+osm:way:516062691,516062691,主区建筑 058,C,6,19.8,类型估算,,references/buildings/osm_way_516062691.json
+osm:way:516062693,516062693,主区建筑 059,C,6,19.8,类型估算,,references/buildings/osm_way_516062693.json
+osm:way:516063459,516063459,主区建筑 060,C,6,19.8,类型估算,,references/buildings/osm_way_516063459.json
+osm:way:516063460,516063460,主区建筑 061,C,6,19.8,类型估算,,references/buildings/osm_way_516063460.json
+osm:way:584464449,584464449,华山建筑 062,C,6,19.8,类型估算,,references/buildings/osm_way_584464449.json
+osm:way:613936875,613936875,六一区研究生公寓9号楼,C,6,19.8,类型估算,,references/buildings/osm_way_613936875.json
+osm:way:613936877,613936877,六一区研究生公寓8号楼,C,6,19.8,类型估算,,references/buildings/osm_way_613936877.json
+osm:way:613936878,613936878,六一区研究生公寓7号楼,C,6,19.8,类型估算,,references/buildings/osm_way_613936878.json
+osm:way:613936879,613936879,莘园饭堂,C,2,9.4,照片和形态估算,,references/buildings/osm_way_613936879.json
+osm:way:613986253,613986253,湾区设计与艺术学院,C,5,20.3,资料与外观估算,,references/buildings/osm_way_613986253.json
+osm:way:613986255,613986255,材料与化学工程学院,C,7,27.3,资料与外观估算,,references/buildings/osm_way_613986255.json
+osm:way:613986268,613986268,动科温氏楼,C,4,14.8,类型估算,,references/buildings/osm_way_613986268.json
+osm:way:613986275,613986275,华山建筑 070,C,6,19.8,类型估算,,references/buildings/osm_way_613986275.json
+osm:way:614119141,614119141,土木工程实验中心,C,4,14.8,类型估算,,references/buildings/osm_way_614119141.json
+osm:way:614119142,614119142,主区建筑 072,C,4,14.8,类型估算,,references/buildings/osm_way_614119142.json
+osm:way:614119143,614119143,华山建筑 073,C,4,14.8,类型估算,,references/buildings/osm_way_614119143.json
+osm:way:614119144,614119144,华山学生活动中心,C,5,18.5,类型估算,,references/buildings/osm_way_614119144.json
+osm:way:614119145,614119145,华山学生公寓19号楼,C,6,19.8,类型估算,,references/buildings/osm_way_614119145.json
+osm:way:614119146,614119146,主区建筑 076,C,4,14.8,类型估算,,references/buildings/osm_way_614119146.json
+osm:way:614119147,614119147,主区建筑 077,C,4,14.8,类型估算,,references/buildings/osm_way_614119147.json
+osm:way:614119148,614119148,主区建筑 078,C,6,19.8,类型估算,,references/buildings/osm_way_614119148.json
+osm:way:614119150,614119150,主区建筑 079,C,6,19.8,类型估算,,references/buildings/osm_way_614119150.json
+osm:way:614119152,614119152,3号楼 · 农学馆,C,3,14.3,资料与外观估算,,references/buildings/osm_way_614119152.json
+osm:way:614119153,614119153,人工智能与低空技术学院,C,3,14.3,资料与外观估算,,references/buildings/osm_way_614119153.json
+osm:way:614119155,614119155,5号楼 · 校史馆,B,3,15,资料层数与形态估算,,references/buildings/osm_way_614119155.json
+osm:way:614119172,614119172,行政楼,B,11,47.2,照片和形态估算,,references/buildings/osm_way_614119172.json
+osm:way:614119183,614119183,图书馆档案楼,C,5,19,资料层数与形态估算,,references/buildings/osm_way_614119183.json
+osm:way:614119184,614119184,图书馆总馆,B,4,19,资料层数与形态估算,,references/buildings/osm_way_614119184.json
+osm:way:614119185,614119185,图书馆信息楼,C,3,12,资料层数与形态估算,,references/buildings/osm_way_614119185.json
+osm:way:614119186,614119186,艺术学院音乐楼,C,4,16.1,资料与外观估算,,references/buildings/osm_way_614119186.json
+osm:way:614119192,614119192,第一教学大楼,C,6,22.5,资料与外观估算,,references/buildings/osm_way_614119192.json
+osm:way:693341411,693341411,兽医学院办公楼,C,3,12.6,资料与外观估算,,references/buildings/osm_way_693341411.json
+osm:way:693341412,693341412,丁颖故居,C,2,7.4,类型估算,,references/buildings/osm_way_693341412.json
+osm:way:693341414,693341414,人文与法学学院,C,3,12.7,资料与外观估算,,references/buildings/osm_way_693341414.json
+osm:way:693341416,693341416,工程学院,C,6,23.8,资料与外观估算,,references/buildings/osm_way_693341416.json
+osm:way:693341417,693341417,华山学生公寓20号楼,C,6,19.8,类型估算,,references/buildings/osm_way_693341417.json
+osm:way:693341418,693341418,华山学生公寓21号楼,C,6,19.8,类型估算,,references/buildings/osm_way_693341418.json
+osm:way:693341419,693341419,华山学生公寓22号楼,C,6,19.8,类型估算,,references/buildings/osm_way_693341419.json
+osm:way:693341420,693341420,华山学生公寓23号楼,C,6,19.8,类型估算,,references/buildings/osm_way_693341420.json
+osm:way:693341421,693341421,华山学生公寓24号楼,C,6,19.8,类型估算,,references/buildings/osm_way_693341421.json
+osm:way:693341423,693341423,主区建筑 098,C,4,14.8,类型估算,,references/buildings/osm_way_693341423.json
+osm:way:693341424,693341424,华山学生公寓7号楼,C,6,19.8,类型估算,,references/buildings/osm_way_693341424.json
+osm:way:693341425,693341425,华山学生公寓6号楼,C,6,19.8,类型估算,,references/buildings/osm_way_693341425.json
+osm:way:693341426,693341426,华山学生公寓5号楼,C,6,19.8,类型估算,,references/buildings/osm_way_693341426.json
+osm:way:693341427,693341427,华山学生公寓4号楼,C,6,19.8,类型估算,,references/buildings/osm_way_693341427.json
+osm:way:693341430,693341430,感恩亭,C,1,5,资料层数与形态估算,,references/buildings/osm_way_693341430.json
+osm:way:693376766,693376766,黑山区11号楼,C,6,19.8,类型估算,,references/buildings/osm_way_693376766.json
+osm:way:693376767,693376767,主区建筑 105,C,6,19.8,类型估算,,references/buildings/osm_way_693376767.json
+osm:way:693383708,693383708,实验动物中心,C,5,18.5,类型估算,,references/buildings/osm_way_693383708.json
+osm:way:693383712,693383712,稻香草海南亭 · 华瑞亭推定,C,1,5.0,亭体估算,,references/buildings/osm_way_693383712.json
+osm:way:693481410,693481410,主区建筑 108,C,1,3.7,类型估算,,references/buildings/osm_way_693481410.json
+osm:way:693481412,693481412,主区建筑 109,C,6,19.8,类型估算,,references/buildings/osm_way_693481412.json
+osm:way:693481413,693481413,惠泽亭,C,1,5,资料层数与形态估算,,references/buildings/osm_way_693481413.json
+osm:way:693487412,693487412,主区建筑 111,C,1,3.7,类型估算,,references/buildings/osm_way_693487412.json
+osm:way:693487419,693487419,主区建筑 112,C,4,14.8,类型估算,,references/buildings/osm_way_693487419.json
+osm:way:694564807,694564807,华山学生公寓1号楼,C,6,19.8,类型估算,,references/buildings/osm_way_694564807.json
+osm:way:694564808,694564808,华山学生公寓2号楼,C,6,19.8,类型估算,,references/buildings/osm_way_694564808.json
+osm:way:694564809,694564809,华山学生公寓3号楼,C,6,19.8,类型估算,,references/buildings/osm_way_694564809.json
+osm:way:694564811,694564811,主区建筑 116,C,2,7.4,类型估算,,references/buildings/osm_way_694564811.json
+osm:way:754556855,754556855,嵩山区44号楼,C,7,20.0,OSM 高度,,references/buildings/osm_way_754556855.json
+osm:way:854396412,854396412,嵩山区4号楼,C,5,16.5,类型估算,,references/buildings/osm_way_854396412.json
+osm:way:854396413,854396413,嵩山区3号楼,C,5,16.5,类型估算,,references/buildings/osm_way_854396413.json
+osm:way:854849151,854849151,嵩山区36号楼,C,5,16.5,类型估算,,references/buildings/osm_way_854849151.json
+osm:way:856284166,856284166,嵩山区17号楼,C,5,16.5,类型估算,,references/buildings/osm_way_856284166.json
+osm:way:856284167,856284167,嵩山区39号楼,C,5,16.5,类型估算,,references/buildings/osm_way_856284167.json
+osm:way:856284169,856284169,嵩山区40号楼,C,5,16.5,类型估算,,references/buildings/osm_way_856284169.json
+osm:way:856284170,856284170,嵩山区41号楼,C,5,16.5,类型估算,,references/buildings/osm_way_856284170.json
+osm:way:857432470,857432470,主区建筑 125,C,4,14.8,类型估算,,references/buildings/osm_way_857432470.json
+osm:way:857432476,857432476,校友会 · 13号楼,C,1,8.1,资料与外观估算,,references/buildings/osm_way_857432476.json
+osm:way:859509432,859509432,泰山宿舍区22号楼,C,6,19.8,类型估算,,references/buildings/osm_way_859509432.json
+osm:way:859509433,859509433,泰山宿舍区21号楼,C,6,19.8,类型估算,,references/buildings/osm_way_859509433.json
+osm:way:859509434,859509434,泰山宿舍区20号楼,C,6,19.8,类型估算,,references/buildings/osm_way_859509434.json
+osm:way:865561494,865561494,校医院门诊楼,C,3,11.1,类型估算,,references/buildings/osm_way_865561494.json
+osm:way:865561495,865561495,校医院敬师疗养楼,C,3,11.1,类型估算,,references/buildings/osm_way_865561495.json
+osm:way:865561496,865561496,校医院诊疗楼,C,3,11.1,类型估算,,references/buildings/osm_way_865561496.json
+osm:way:865561497,865561497,校医院行政楼,C,3,11.1,类型估算,,references/buildings/osm_way_865561497.json
+osm:way:865860587,865860587,农业工程楼,C,5,18.5,类型估算,,references/buildings/osm_way_865860587.json
+osm:way:875393848,875393848,教学动物医院,C,5,18.5,类型估算,,references/buildings/osm_way_875393848.json
+osm:way:875393862,875393862,農業工程實驗樓,C,4,14.8,类型估算,,references/buildings/osm_way_875393862.json
+osm:way:875393863,875393863,华山建筑 137,C,4,14.8,类型估算,,references/buildings/osm_way_875393863.json
+osm:way:875393865,875393865,公共管理学院,C,3,13,资料与外观估算,,references/buildings/osm_way_875393865.json
+osm:way:902721290,902721290,职工宿舍,C,6,19.8,类型估算,,references/buildings/osm_way_902721290.json
+osm:way:902721297,902721297,主区建筑 140,C,5,16.5,类型估算,,references/buildings/osm_way_902721297.json
+osm:way:902721298,902721298,主区建筑 141,C,5,16.5,类型估算,,references/buildings/osm_way_902721298.json
+osm:way:914297532,914297532,资源环境学院 · 植物保护学院,C,8,31,资料与外观估算,,references/buildings/osm_way_914297532.json
+osm:way:918104236,918104236,伟南楼,C,4,14.8,类型估算,,references/buildings/osm_way_918104236.json
+osm:way:918104239,918104239,兽医科技楼,C,4,14.8,类型估算,,references/buildings/osm_way_918104239.json
+osm:way:918104240,918104240,华山建筑 145,C,4,14.8,类型估算,,references/buildings/osm_way_918104240.json
+osm:way:921932536,921932536,华山建筑 146,C,2,7.4,类型估算,,references/buildings/osm_way_921932536.json
+osm:way:939233109,939233109,主区建筑 147,C,6,19.8,类型估算,,references/buildings/osm_way_939233109.json
+osm:way:957193796,957193796,第五教学大楼,C,7,27,资料与外观估算,,references/buildings/osm_way_957193796.json
+osm:way:962341679,962341679,主区建筑 149,C,4,14.8,类型估算,,references/buildings/osm_way_962341679.json
+osm:way:966503332,966503332,嵩山区2号楼,C,5,16.5,类型估算,,references/buildings/osm_way_966503332.json
+osm:way:966503333,966503333,嵩山区1号楼,C,5,16.5,类型估算,,references/buildings/osm_way_966503333.json
+osm:way:966503334,966503334,嵩山区14号楼,C,5,16.5,类型估算,,references/buildings/osm_way_966503334.json
+osm:way:966503335,966503335,嵩山区15号楼,C,5,16.5,类型估算,,references/buildings/osm_way_966503335.json
+osm:way:966503336,966503336,嵩山区18号楼,C,5,16.5,类型估算,,references/buildings/osm_way_966503336.json
+osm:way:966503337,966503337,嵩山区19号楼,C,5,16.5,类型估算,,references/buildings/osm_way_966503337.json
+osm:way:966503338,966503338,嵩山区20号楼,C,5,16.5,类型估算,,references/buildings/osm_way_966503338.json
+osm:way:966503339,966503339,嵩山区22号楼,C,5,16.5,类型估算,,references/buildings/osm_way_966503339.json
+osm:way:966503340,966503340,嵩山区23号楼,C,5,16.5,类型估算,,references/buildings/osm_way_966503340.json
+osm:way:966503341,966503341,嵩山区5号楼,C,5,16.5,类型估算,,references/buildings/osm_way_966503341.json
+osm:way:966503342,966503342,嵩山区6号楼,C,5,16.5,类型估算,,references/buildings/osm_way_966503342.json
+osm:way:966503343,966503343,嵩山区7号楼,C,5,16.5,类型估算,,references/buildings/osm_way_966503343.json
+osm:way:966503344,966503344,嵩山区8号楼,C,5,16.5,类型估算,,references/buildings/osm_way_966503344.json
+osm:way:966503345,966503345,嵩山区9号楼,C,5,16.5,类型估算,,references/buildings/osm_way_966503345.json
+osm:way:966503346,966503346,嵩山区10号楼,C,5,16.5,类型估算,,references/buildings/osm_way_966503346.json
+osm:way:966503347,966503347,嵩山区24号楼,C,5,16.5,类型估算,,references/buildings/osm_way_966503347.json
+osm:way:966503348,966503348,嵩山区11号楼,C,5,16.5,类型估算,,references/buildings/osm_way_966503348.json
+osm:way:966503349,966503349,嵩山区12号楼,C,5,16.5,类型估算,,references/buildings/osm_way_966503349.json
+osm:way:966503350,966503350,嵩山区13号楼,C,5,16.5,类型估算,,references/buildings/osm_way_966503350.json
+osm:way:966503351,966503351,嵩山区45号楼,C,5,16.5,类型估算,,references/buildings/osm_way_966503351.json
+osm:way:966503352,966503352,嵩山区47号楼,C,5,16.5,类型估算,,references/buildings/osm_way_966503352.json
+osm:way:966503353,966503353,嵩山区46号楼,C,5,16.5,类型估算,,references/buildings/osm_way_966503353.json
+osm:way:966503354,966503354,嵩山区48号楼,C,5,16.5,类型估算,,references/buildings/osm_way_966503354.json
+osm:way:966503355,966503355,主区建筑 173,C,5,18.5,类型估算,,references/buildings/osm_way_966503355.json
+osm:way:966503356,966503356,嵩山区43A号楼,C,7,20.0,OSM 高度,,references/buildings/osm_way_966503356.json
+osm:way:966503357,966503357,嵩山区42号楼,C,7,20.0,OSM 高度,,references/buildings/osm_way_966503357.json
+osm:way:966503358,966503358,嵩山区43B号楼,C,5,16.5,类型估算,,references/buildings/osm_way_966503358.json
+osm:way:966503359,966503359,嵩山区38号楼,C,5,16.5,类型估算,,references/buildings/osm_way_966503359.json
+osm:way:966503360,966503360,嵩山区37号楼,C,5,16.5,类型估算,,references/buildings/osm_way_966503360.json
+osm:way:966503361,966503361,嵩山区35号楼,C,5,16.5,类型估算,,references/buildings/osm_way_966503361.json
+osm:way:967559672,967559672,嵩山区26号楼,C,5,16.5,类型估算,,references/buildings/osm_way_967559672.json
+osm:way:967559673,967559673,嵩山区27号楼,C,5,16.5,类型估算,,references/buildings/osm_way_967559673.json
+osm:way:967559674,967559674,嵩山区28号楼,C,5,16.5,类型估算,,references/buildings/osm_way_967559674.json
+osm:way:967559675,967559675,嵩山区29号楼,C,5,16.5,类型估算,,references/buildings/osm_way_967559675.json
+osm:way:967559676,967559676,嵩山区34号楼,C,5,16.5,类型估算,,references/buildings/osm_way_967559676.json
+osm:way:967559677,967559677,嵩山区33号楼,C,5,16.5,类型估算,,references/buildings/osm_way_967559677.json
+osm:way:967559678,967559678,嵩山区32号楼,C,5,16.5,类型估算,,references/buildings/osm_way_967559678.json
+osm:way:967559679,967559679,嵩山区31号楼,C,5,16.5,类型估算,,references/buildings/osm_way_967559679.json
+osm:way:967559680,967559680,嵩山区30号楼,C,5,16.5,类型估算,,references/buildings/osm_way_967559680.json
+osm:way:967559681,967559681,嵩山区49号楼,C,5,16.5,类型估算,,references/buildings/osm_way_967559681.json
+osm:way:967559682,967559682,嵩山区50号楼,C,5,16.5,类型估算,,references/buildings/osm_way_967559682.json
+osm:way:967559683,967559683,嵩山区51号楼,C,5,16.5,类型估算,,references/buildings/osm_way_967559683.json
+osm:way:967559684,967559684,嵩山区52号楼,C,5,16.5,类型估算,,references/buildings/osm_way_967559684.json
+osm:way:967559685,967559685,嵩山区56号楼,C,5,16.5,类型估算,,references/buildings/osm_way_967559685.json
+osm:way:967559686,967559686,嵩山区55号楼,C,5,16.5,类型估算,,references/buildings/osm_way_967559686.json
+osm:way:967559687,967559687,嵩山区54号楼,C,5,16.5,类型估算,,references/buildings/osm_way_967559687.json
+osm:way:967559688,967559688,嵩山区53号楼,C,5,16.5,类型估算,,references/buildings/osm_way_967559688.json
+osm:way:967559689,967559689,嵩山区57号楼,C,5,16.5,类型估算,,references/buildings/osm_way_967559689.json
+osm:way:967559690,967559690,嵩山区58号楼,C,5,16.5,类型估算,,references/buildings/osm_way_967559690.json
+osm:way:967559691,967559691,嵩山区59号楼,C,5,16.5,类型估算,,references/buildings/osm_way_967559691.json
+osm:way:967559692,967559692,嵩山区60号楼,C,5,16.5,类型估算,,references/buildings/osm_way_967559692.json
+osm:way:967559693,967559693,嵩山区61号楼,C,5,16.5,类型估算,,references/buildings/osm_way_967559693.json
+osm:way:967559694,967559694,嵩山区62号楼,C,5,16.5,类型估算,,references/buildings/osm_way_967559694.json
+osm:way:967559695,967559695,嵩山区63号楼,C,5,16.5,类型估算,,references/buildings/osm_way_967559695.json
+osm:way:967559696,967559696,嵩山区64号楼,C,5,16.5,类型估算,,references/buildings/osm_way_967559696.json
+osm:way:969710159,969710159,音乐楼,C,4,14.8,类型估算,,references/buildings/osm_way_969710159.json
+osm:way:969710167,969710167,六一区研究生公寓4号楼,C,6,19.8,类型估算,,references/buildings/osm_way_969710167.json
+osm:way:969710168,969710168,六一区研究生公寓5号楼,C,6,19.8,类型估算,,references/buildings/osm_way_969710168.json
+osm:way:969710169,969710169,六一区研究生公寓6号楼,C,6,19.8,类型估算,,references/buildings/osm_way_969710169.json
+osm:way:969710170,969710170,启林区学生公寓47号楼,C,6,19.8,类型估算,,references/buildings/osm_way_969710170.json
+osm:way:969710171,969710171,启林区学生公寓46号楼,C,6,19.8,类型估算,,references/buildings/osm_way_969710171.json
+osm:way:969710172,969710172,启林区学生公寓45号楼,C,6,19.8,类型估算,,references/buildings/osm_way_969710172.json
+osm:way:969710173,969710173,启林区学生公寓52号楼,C,6,19.8,类型估算,,references/buildings/osm_way_969710173.json
+osm:way:969710174,969710174,启林区学生公寓53号楼,C,6,19.8,类型估算,,references/buildings/osm_way_969710174.json
+osm:way:969710175,969710175,启林区学生公寓50号楼,C,6,19.8,类型估算,,references/buildings/osm_way_969710175.json
+osm:way:969710176,969710176,启林区学生公寓51号楼,C,6,19.8,类型估算,,references/buildings/osm_way_969710176.json
+osm:way:969710177,969710177,启林区学生公寓59号楼,C,6,19.8,类型估算,,references/buildings/osm_way_969710177.json
+osm:way:969710178,969710178,启林区学生公寓58号楼,C,6,19.8,类型估算,,references/buildings/osm_way_969710178.json
+osm:way:969710179,969710179,启林区学生公寓56号楼,C,6,19.8,类型估算,,references/buildings/osm_way_969710179.json
+osm:way:969710180,969710180,启林区学生公寓57号楼,C,6,19.8,类型估算,,references/buildings/osm_way_969710180.json
+osm:way:969710181,969710181,启林区学生公寓54号楼,C,6,19.8,类型估算,,references/buildings/osm_way_969710181.json
+osm:way:969710182,969710182,启林区学生公寓55号楼,C,6,19.8,类型估算,,references/buildings/osm_way_969710182.json
+osm:way:969710183,969710183,启林区学生公寓49号楼,C,6,19.8,类型估算,,references/buildings/osm_way_969710183.json
+osm:way:969710184,969710184,启林区学生公寓48号楼,C,6,19.8,类型估算,,references/buildings/osm_way_969710184.json
+osm:way:969710193,969710193,启林区学生公寓44号楼,C,6,19.8,类型估算,,references/buildings/osm_way_969710193.json
+osm:way:969710194,969710194,启林区学生公寓43号楼,C,6,19.8,类型估算,,references/buildings/osm_way_969710194.json
+osm:way:969710195,969710195,启林区学生公寓41号楼,C,6,19.8,类型估算,,references/buildings/osm_way_969710195.json
+osm:way:969710196,969710196,启林区学生公寓42号楼,C,6,19.8,类型估算,,references/buildings/osm_way_969710196.json
+osm:way:986109451,986109451,主区建筑 228,C,5,18.5,类型估算,,references/buildings/osm_way_986109451.json
+osm:way:1005782929,1005782929,生命科学学院,C,6,25.2,资料与外观估算,,references/buildings/osm_way_1005782929.json
+osm:way:1005782930,1005782930,林学与风景园林学院,C,6,23.6,资料与外观估算,,references/buildings/osm_way_1005782930.json
+osm:way:1018954948,1018954948,启林建筑 231,C,5,18.5,类型估算,,references/buildings/osm_way_1018954948.json
+osm:way:1065818651,1065818651,工程训练中心,C,5,18.5,类型估算,,references/buildings/osm_way_1065818651.json
+osm:way:1065818652,1065818652,机械工程楼,C,5,18.5,类型估算,,references/buildings/osm_way_1065818652.json
+osm:way:1065818654,1065818654,华山建筑 234,C,4,14.8,类型估算,,references/buildings/osm_way_1065818654.json
+osm:way:1065818655,1065818655,主区建筑 235,C,4,14.8,类型估算,,references/buildings/osm_way_1065818655.json
+osm:way:1065818656,1065818656,主区建筑 236,C,4,14.8,类型估算,,references/buildings/osm_way_1065818656.json
+osm:way:1065818657,1065818657,主区建筑 237,C,4,14.8,类型估算,,references/buildings/osm_way_1065818657.json
+osm:way:1065818658,1065818658,主区建筑 238,C,4,14.8,类型估算,,references/buildings/osm_way_1065818658.json
+osm:way:1065818659,1065818659,印务中心,C,4,14.8,类型估算,,references/buildings/osm_way_1065818659.json
+osm:way:1065818660,1065818660,37号楼 · 建筑系,C,3,12,资料与外观估算,,references/buildings/osm_way_1065818660.json
+osm:way:1065818661,1065818661,园林楼与林产楼,C,4,14.8,类型估算,,references/buildings/osm_way_1065818661.json
+osm:way:1091015028,1091015028,启林北综合训练馆,C,2,15,类型估算,,references/buildings/osm_way_1091015028.json
+osm:way:1147537338,1147537338,六一建筑 243,C,6,19.8,类型估算,,references/buildings/osm_way_1147537338.json
+osm:way:1147537339,1147537339,主区建筑 244,C,6,19.8,类型估算,,references/buildings/osm_way_1147537339.json
+osm:way:1147537340,1147537340,主区建筑 245,C,5,18.5,类型估算,,references/buildings/osm_way_1147537340.json
+osm:way:1147537342,1147537342,主区建筑 246,C,3,11.1,类型估算,,references/buildings/osm_way_1147537342.json
+osm:way:1147537343,1147537343,主区建筑 247,C,3,11.1,类型估算,,references/buildings/osm_way_1147537343.json
+osm:way:1147537344,1147537344,主区建筑 248,C,3,11.1,类型估算,,references/buildings/osm_way_1147537344.json
+osm:way:1147537345,1147537345,主区建筑 249,C,2,7.4,类型估算,,references/buildings/osm_way_1147537345.json
+osm:way:1152354205,1152354205,印务中心,C,3,11.1,类型估算,,references/buildings/osm_way_1152354205.json
+osm:way:1154193763,1154193763,校医院,C,5,18.5,类型估算,,references/buildings/osm_way_1154193763.json
+osm:way:1159609632,1159609632,启林区学生公寓39号楼,C,6,19.8,类型估算,,references/buildings/osm_way_1159609632.json
+osm:way:1159609633,1159609633,启林区学生公寓38号楼,C,6,19.8,类型估算,,references/buildings/osm_way_1159609633.json
+osm:way:1159609634,1159609634,启林区学生公寓37号楼,C,6,19.8,类型估算,,references/buildings/osm_way_1159609634.json
+osm:way:1159609635,1159609635,启林区学生公寓35号楼,C,6,19.8,类型估算,,references/buildings/osm_way_1159609635.json
+osm:way:1159609636,1159609636,启林区学生公寓31号楼,C,6,19.8,类型估算,,references/buildings/osm_way_1159609636.json
+osm:way:1159609637,1159609637,启林区学生公寓32号楼,C,6,19.8,类型估算,,references/buildings/osm_way_1159609637.json
+osm:way:1159609638,1159609638,启林区学生公寓40号楼,C,6,19.8,类型估算,,references/buildings/osm_way_1159609638.json
+osm:way:1159609639,1159609639,启林区学生公寓34号楼,C,6,19.8,类型估算,,references/buildings/osm_way_1159609639.json
+osm:way:1159609640,1159609640,启林区学生公寓36号楼,C,6,19.8,类型估算,,references/buildings/osm_way_1159609640.json
+osm:way:1159609641,1159609641,启林区学生公寓33号楼,C,6,19.8,类型估算,,references/buildings/osm_way_1159609641.json
+osm:way:1207094783,1207094783,华山建筑 262,C,3,11.1,类型估算,,references/buildings/osm_way_1207094783.json
+osm:way:1207105385,1207105385,华山建筑 263,C,6,19.8,类型估算,,references/buildings/osm_way_1207105385.json
+osm:way:1314295685,1314295685,嵩山区26号楼,C,5,16.5,类型估算,,references/buildings/osm_way_1314295685.json
+osm:way:1314295686,1314295686,嵩山区26号楼,C,5,16.5,类型估算,,references/buildings/osm_way_1314295686.json
+osm:way:1314295687,1314295687,嵩山区26号楼,C,5,16.5,类型估算,,references/buildings/osm_way_1314295687.json
+osm:way:1314295688,1314295688,嵩山区26号楼,C,5,16.5,类型估算,,references/buildings/osm_way_1314295688.json
+osm:way:1492101743,1492101743,综合体育馆 · 游泳馆,C,2,15.5,资料层数与形态估算,,references/buildings/osm_way_1492101743.json
+osm:way:1492101744,1492101744,综合体育馆 · 竞赛馆,C,4,23.7,设计资料,,references/buildings/osm_way_1492101744.json
+osm:way:1492101745,1492101745,综合体育馆 · 训练馆,C,2,15,资料层数与形态估算,,references/buildings/osm_way_1492101745.json
+osm:way:1492101746,1492101746,综合体育馆 · 树伞广场,C,1,3.75,体育馆平台示意,,references/buildings/osm_way_1492101746.json
+osm:way:1575982214,1575982214,主区建筑 272,C,2,7.4,类型估算,,references/buildings/osm_way_1575982214.json
+osm:way:1575982215,1575982215,主区建筑 273,C,2,7.4,类型估算,,references/buildings/osm_way_1575982215.json
+osm:way:1575982216,1575982216,主区建筑 274,C,5,18.5,类型估算,,references/buildings/osm_way_1575982216.json
+osm:way:1575982217,1575982217,主区建筑 275,C,2,7.4,类型估算,,references/buildings/osm_way_1575982217.json
+osm:way:1575982218,1575982218,主区建筑 276,C,3,11.1,类型估算,,references/buildings/osm_way_1575982218.json
+osm:way:1575982219,1575982219,主区建筑 277,C,2,7.4,类型估算,,references/buildings/osm_way_1575982219.json
+osm:way:1575982220,1575982220,主区建筑 278,C,5,18.5,类型估算,,references/buildings/osm_way_1575982220.json
+osm:way:1575982221,1575982221,主区建筑 279,C,2,7.4,类型估算,,references/buildings/osm_way_1575982221.json
+osm:way:1575982222,1575982222,主区建筑 280,C,3,11.1,类型估算,,references/buildings/osm_way_1575982222.json
+osm:way:1575982223,1575982223,主区建筑 281,C,3,11.1,类型估算,,references/buildings/osm_way_1575982223.json
+osm:way:1575982224,1575982224,主区建筑 282,C,2,7.4,类型估算,,references/buildings/osm_way_1575982224.json
+osm:way:1575982225,1575982225,主区建筑 283,C,3,11.1,类型估算,,references/buildings/osm_way_1575982225.json
+osm:way:1575982226,1575982226,主区建筑 284,C,2,7.4,类型估算,,references/buildings/osm_way_1575982226.json
+osm:way:1575982227,1575982227,主区建筑 285,C,3,11.1,类型估算,,references/buildings/osm_way_1575982227.json
+osm:way:1575982228,1575982228,主区建筑 286,C,2,7.4,类型估算,,references/buildings/osm_way_1575982228.json
+osm:way:1575982229,1575982229,主区建筑 287,C,3,11.1,类型估算,,references/buildings/osm_way_1575982229.json
+osm:relation:8503651,8503651,数学与信息学院、软件学院,C,10,35,OSM 高度,,references/buildings/osm_relation_8503651.json
+osm:relation:8503652,8503652,主区建筑 289,C,5,18.5,类型估算,,references/buildings/osm_relation_8503652.json
+osm:relation:8503653,8503653,兽医学院,C,6,23.4,资料与外观估算,,references/buildings/osm_relation_8503653.json
+osm:relation:8503654,8503654,动物科学学院,C,6,23.4,资料与外观估算,,references/buildings/osm_relation_8503654.json
+osm:relation:8504759,8504759,食品学院,C,6,23.3,资料与外观估算,,references/buildings/osm_relation_8504759.json
+overture:1f1672cf-a1ac-4ef8-8d21-c6665301dccd,overture:1f1672cf-a1ac-4ef8-8d21-c6665301dccd,华山建筑 293,C,1,3.4,类型估算,,references/buildings/overture_1f1672cf-a1ac-4ef8-8d21-c6665301dccd.json
+overture:0350b436-f225-4af0-bf34-2696d47f0e4c,overture:0350b436-f225-4af0-bf34-2696d47f0e4c,华山建筑 294,C,1,3.7,类型估算,,references/buildings/overture_0350b436-f225-4af0-bf34-2696d47f0e4c.json
+overture:3f9a62d2-7c9c-45d1-95f7-fed45ef1d7e5,overture:3f9a62d2-7c9c-45d1-95f7-fed45ef1d7e5,华山建筑 295,C,2,7.4,类型估算,,references/buildings/overture_3f9a62d2-7c9c-45d1-95f7-fed45ef1d7e5.json
+overture:08f21b26-a98c-4320-9232-f728e355b06c,overture:08f21b26-a98c-4320-9232-f728e355b06c,华山建筑 296,C,1,3.4,类型估算,,references/buildings/overture_08f21b26-a98c-4320-9232-f728e355b06c.json
+overture:55a435e1-c139-42da-842b-5a536935661e,overture:55a435e1-c139-42da-842b-5a536935661e,华山建筑 297,C,1,3.4,类型估算,,references/buildings/overture_55a435e1-c139-42da-842b-5a536935661e.json
+overture:b59528b2-14b6-4f5b-9144-dbf392a5fdb6,overture:b59528b2-14b6-4f5b-9144-dbf392a5fdb6,华山建筑 298,C,1,3.7,类型估算,,references/buildings/overture_b59528b2-14b6-4f5b-9144-dbf392a5fdb6.json
+overture:ea496a3f-e445-4b4a-8e63-d412e0318465,overture:ea496a3f-e445-4b4a-8e63-d412e0318465,华山建筑 299,C,1,3.4,类型估算,,references/buildings/overture_ea496a3f-e445-4b4a-8e63-d412e0318465.json
+overture:1b4e73df-b549-4234-ad6b-1b168d563671,overture:1b4e73df-b549-4234-ad6b-1b168d563671,华山建筑 300,C,1,3.4,类型估算,,references/buildings/overture_1b4e73df-b549-4234-ad6b-1b168d563671.json
+overture:5cd065c5-b654-456d-9394-e0f8ae8475d0,overture:5cd065c5-b654-456d-9394-e0f8ae8475d0,华山建筑 301,C,1,3.4,类型估算,,references/buildings/overture_5cd065c5-b654-456d-9394-e0f8ae8475d0.json
+overture:2c7c1953-f3ed-4655-94d4-5d766b99c11b,overture:2c7c1953-f3ed-4655-94d4-5d766b99c11b,华山建筑 302,C,1,3.4,类型估算,,references/buildings/overture_2c7c1953-f3ed-4655-94d4-5d766b99c11b.json
+overture:f87a8ee6-47b4-4da3-be30-27700d3f4617,overture:f87a8ee6-47b4-4da3-be30-27700d3f4617,华山建筑 303,C,1,3.4,类型估算,西侧看台附属轮廓，合并至看台模型,references/buildings/overture_f87a8ee6-47b4-4da3-be30-27700d3f4617.json
+overture:6ba4a5a9-6432-4c4a-ad2e-1fe554d9b8b4,overture:6ba4a5a9-6432-4c4a-ad2e-1fe554d9b8b4,华山建筑 304,C,1,3.4,类型估算,,references/buildings/overture_6ba4a5a9-6432-4c4a-ad2e-1fe554d9b8b4.json
+overture:8ca9be73-4171-4124-9eda-9d6fedefeef2,overture:8ca9be73-4171-4124-9eda-9d6fedefeef2,华山建筑 305,C,1,3.4,类型估算,,references/buildings/overture_8ca9be73-4171-4124-9eda-9d6fedefeef2.json
+overture:f11b2841-1c59-4582-954a-434465f613c9,overture:f11b2841-1c59-4582-954a-434465f613c9,华山建筑 306,C,2,7.4,类型估算,,references/buildings/overture_f11b2841-1c59-4582-954a-434465f613c9.json
+overture:9a66b905-e785-4921-b066-dc7901b28190,overture:9a66b905-e785-4921-b066-dc7901b28190,华山建筑 307,C,2,7.4,类型估算,,references/buildings/overture_9a66b905-e785-4921-b066-dc7901b28190.json
+overture:af1c7221-c584-4748-8e50-ff9cdc9c6bbc,overture:af1c7221-c584-4748-8e50-ff9cdc9c6bbc,主区建筑 308,C,2,7.4,类型估算,,references/buildings/overture_af1c7221-c584-4748-8e50-ff9cdc9c6bbc.json
+overture:f5a759c9-256a-4952-8800-021accc386ad,overture:f5a759c9-256a-4952-8800-021accc386ad,主区建筑 309,C,2,7.4,类型估算,,references/buildings/overture_f5a759c9-256a-4952-8800-021accc386ad.json
+overture:583b45a2-2f05-4cf2-a9e8-7f91062de088,overture:583b45a2-2f05-4cf2-a9e8-7f91062de088,主区建筑 310,C,1,3.4,类型估算,,references/buildings/overture_583b45a2-2f05-4cf2-a9e8-7f91062de088.json
+overture:8f8eb5d9-8943-4797-8f0e-306220f73c64,overture:8f8eb5d9-8943-4797-8f0e-306220f73c64,主区建筑 311,C,1,3.4,类型估算,,references/buildings/overture_8f8eb5d9-8943-4797-8f0e-306220f73c64.json
+overture:45b2af78-9ace-4946-b5af-07f898801d71,overture:45b2af78-9ace-4946-b5af-07f898801d71,主区建筑 312,C,2,7.4,类型估算,,references/buildings/overture_45b2af78-9ace-4946-b5af-07f898801d71.json
+overture:b18660cd-9eef-44ca-9dad-bb3233ec88f4,overture:b18660cd-9eef-44ca-9dad-bb3233ec88f4,主区建筑 313,C,3,11.1,类型估算,,references/buildings/overture_b18660cd-9eef-44ca-9dad-bb3233ec88f4.json
+overture:b0a37c5d-7c16-4c73-a52c-8cce3162969d,overture:b0a37c5d-7c16-4c73-a52c-8cce3162969d,主区建筑 314,C,1,3.7,类型估算,,references/buildings/overture_b0a37c5d-7c16-4c73-a52c-8cce3162969d.json
+overture:67d14c6b-cc05-4bf9-8f7b-3cc0d8fcd55a,overture:67d14c6b-cc05-4bf9-8f7b-3cc0d8fcd55a,主区建筑 315,C,5,18.5,类型估算,,references/buildings/overture_67d14c6b-cc05-4bf9-8f7b-3cc0d8fcd55a.json
+overture:99e917d6-fe16-4b1a-864e-111aa431f90e,overture:99e917d6-fe16-4b1a-864e-111aa431f90e,主区建筑 316,C,3,11.1,类型估算,,references/buildings/overture_99e917d6-fe16-4b1a-864e-111aa431f90e.json
+overture:b4f40f56-9da2-407d-9ce3-8754b87883d1,overture:b4f40f56-9da2-407d-9ce3-8754b87883d1,华山建筑 317,C,1,3.4,类型估算,,references/buildings/overture_b4f40f56-9da2-407d-9ce3-8754b87883d1.json
+overture:0abb2063-2332-4044-ad51-aef0211032f2,overture:0abb2063-2332-4044-ad51-aef0211032f2,华山建筑 318,C,2,7.4,类型估算,,references/buildings/overture_0abb2063-2332-4044-ad51-aef0211032f2.json
+overture:df7742fb-cc3b-44ea-b131-2044f97813a7,overture:df7742fb-cc3b-44ea-b131-2044f97813a7,华山建筑 319,C,2,7.4,类型估算,,references/buildings/overture_df7742fb-cc3b-44ea-b131-2044f97813a7.json
+overture:5aa44db0-ab70-4809-abe6-984b88ac02ce,overture:5aa44db0-ab70-4809-abe6-984b88ac02ce,华山建筑 320,C,2,7.4,类型估算,,references/buildings/overture_5aa44db0-ab70-4809-abe6-984b88ac02ce.json
+overture:fb44e163-af8b-49da-b88e-e4fd856d2937,overture:fb44e163-af8b-49da-b88e-e4fd856d2937,主区建筑 321,C,1,3.4,类型估算,,references/buildings/overture_fb44e163-af8b-49da-b88e-e4fd856d2937.json
+overture:c5925f29-2e9a-4a29-89b1-7d73d91222a5,overture:c5925f29-2e9a-4a29-89b1-7d73d91222a5,主区建筑 322,C,3,11.1,类型估算,,references/buildings/overture_c5925f29-2e9a-4a29-89b1-7d73d91222a5.json
+overture:43508609-d108-4fee-8181-725d8b5a3e96,overture:43508609-d108-4fee-8181-725d8b5a3e96,主区建筑 323,C,2,7.4,类型估算,,references/buildings/overture_43508609-d108-4fee-8181-725d8b5a3e96.json
+overture:6b3c5baa-b438-4cd7-b213-86d581db7fbf,overture:6b3c5baa-b438-4cd7-b213-86d581db7fbf,主区建筑 324,C,2,7.4,类型估算,,references/buildings/overture_6b3c5baa-b438-4cd7-b213-86d581db7fbf.json
+overture:10f75d3b-0011-4a9e-9a6d-804e1ac45713,overture:10f75d3b-0011-4a9e-9a6d-804e1ac45713,主区建筑 325,C,2,7.4,类型估算,,references/buildings/overture_10f75d3b-0011-4a9e-9a6d-804e1ac45713.json
+overture:32d803f7-1ac5-43d0-b0b5-e886f2ae4f51,overture:32d803f7-1ac5-43d0-b0b5-e886f2ae4f51,主区建筑 326,C,1,3.4,类型估算,,references/buildings/overture_32d803f7-1ac5-43d0-b0b5-e886f2ae4f51.json
+overture:37723503-1df1-47ba-9257-738864e36576,overture:37723503-1df1-47ba-9257-738864e36576,主区建筑 327,C,2,7.4,类型估算,,references/buildings/overture_37723503-1df1-47ba-9257-738864e36576.json
+overture:bd68fdf6-495a-4c2f-97d8-31b5336257b1,overture:bd68fdf6-495a-4c2f-97d8-31b5336257b1,主区建筑 328,C,1,3.4,类型估算,,references/buildings/overture_bd68fdf6-495a-4c2f-97d8-31b5336257b1.json
+overture:7ba10c72-32cd-4142-806e-ca67944b5b03,overture:7ba10c72-32cd-4142-806e-ca67944b5b03,主区建筑 329,C,2,7.4,类型估算,,references/buildings/overture_7ba10c72-32cd-4142-806e-ca67944b5b03.json
+overture:71c513b1-6c13-4caa-b2af-0d8594d5c432,overture:71c513b1-6c13-4caa-b2af-0d8594d5c432,主区建筑 330,C,2,7.4,类型估算,,references/buildings/overture_71c513b1-6c13-4caa-b2af-0d8594d5c432.json
+overture:d3d74ddf-d6ac-4bfd-8a16-dbcc8fb67987,overture:d3d74ddf-d6ac-4bfd-8a16-dbcc8fb67987,主区建筑 331,C,1,3.4,类型估算,,references/buildings/overture_d3d74ddf-d6ac-4bfd-8a16-dbcc8fb67987.json
+overture:302418a6-db2f-4863-988b-7824bc1b1fef,overture:302418a6-db2f-4863-988b-7824bc1b1fef,主区建筑 332,C,1,3.4,类型估算,,references/buildings/overture_302418a6-db2f-4863-988b-7824bc1b1fef.json
+overture:f1098537-bf6a-45bd-ab3e-d6d80a50948a,overture:f1098537-bf6a-45bd-ab3e-d6d80a50948a,主区建筑 333,C,2,7.4,类型估算,,references/buildings/overture_f1098537-bf6a-45bd-ab3e-d6d80a50948a.json
+overture:855d1359-8b09-420f-ab2d-c36727f8df29,overture:855d1359-8b09-420f-ab2d-c36727f8df29,主区建筑 334,C,2,7.4,类型估算,,references/buildings/overture_855d1359-8b09-420f-ab2d-c36727f8df29.json
+overture:da35e8ad-dd2c-4e22-bfe1-d80d75a42ec0,overture:da35e8ad-dd2c-4e22-bfe1-d80d75a42ec0,主区建筑 335,C,1,3.7,类型估算,,references/buildings/overture_da35e8ad-dd2c-4e22-bfe1-d80d75a42ec0.json
+overture:cb030edb-9348-467f-9762-193facc72d35,overture:cb030edb-9348-467f-9762-193facc72d35,主区建筑 336,C,2,7.4,类型估算,,references/buildings/overture_cb030edb-9348-467f-9762-193facc72d35.json
+overture:68eaa60f-3e87-4dce-a076-2f9f571cf58b,overture:68eaa60f-3e87-4dce-a076-2f9f571cf58b,主区建筑 337,C,2,7.4,类型估算,,references/buildings/overture_68eaa60f-3e87-4dce-a076-2f9f571cf58b.json
+overture:bc503a4c-f878-4da2-86df-20b84b046ace,overture:bc503a4c-f878-4da2-86df-20b84b046ace,主区建筑 338,C,1,3.4,类型估算,,references/buildings/overture_bc503a4c-f878-4da2-86df-20b84b046ace.json
+overture:0d9d2da1-3957-4a44-9b87-40fecac21deb,overture:0d9d2da1-3957-4a44-9b87-40fecac21deb,主区建筑 339,C,2,7.4,类型估算,,references/buildings/overture_0d9d2da1-3957-4a44-9b87-40fecac21deb.json
+overture:d70582d8-5468-4f08-9035-b6f056adfcec,overture:d70582d8-5468-4f08-9035-b6f056adfcec,主区建筑 340,C,2,7.4,类型估算,,references/buildings/overture_d70582d8-5468-4f08-9035-b6f056adfcec.json
+overture:34b9df6b-ad06-4c56-a2df-78a115ef6b3c,overture:34b9df6b-ad06-4c56-a2df-78a115ef6b3c,主区建筑 341,C,2,7.4,类型估算,,references/buildings/overture_34b9df6b-ad06-4c56-a2df-78a115ef6b3c.json
+overture:c257a9e7-a6d1-4004-b578-8da5c5fdc5d2,overture:c257a9e7-a6d1-4004-b578-8da5c5fdc5d2,华山建筑 342,C,1,3.7,类型估算,,references/buildings/overture_c257a9e7-a6d1-4004-b578-8da5c5fdc5d2.json
+overture:d5a8e7be-a875-4440-904a-a7537e603c04,overture:d5a8e7be-a875-4440-904a-a7537e603c04,华山建筑 343,C,2,7.4,类型估算,,references/buildings/overture_d5a8e7be-a875-4440-904a-a7537e603c04.json
+overture:bbade254-5da8-42c0-af78-26e8c457e874,overture:bbade254-5da8-42c0-af78-26e8c457e874,主区建筑 344,C,2,7.4,类型估算,,references/buildings/overture_bbade254-5da8-42c0-af78-26e8c457e874.json
+overture:01bd04e5-f0a7-412e-8f36-8bfcd5d9dfda,overture:01bd04e5-f0a7-412e-8f36-8bfcd5d9dfda,主区建筑 345,C,1,3.7,类型估算,,references/buildings/overture_01bd04e5-f0a7-412e-8f36-8bfcd5d9dfda.json
+overture:18ddf5a8-abbd-434e-a3bc-6786ef09d497,overture:18ddf5a8-abbd-434e-a3bc-6786ef09d497,主区建筑 346,C,2,7.4,类型估算,,references/buildings/overture_18ddf5a8-abbd-434e-a3bc-6786ef09d497.json
+overture:7b1eaadd-9d68-4207-8c4f-a08dd36f9657,overture:7b1eaadd-9d68-4207-8c4f-a08dd36f9657,主区建筑 347,C,2,7.4,类型估算,,references/buildings/overture_7b1eaadd-9d68-4207-8c4f-a08dd36f9657.json
+overture:063b9f4c-863e-4c7b-b89a-8329718f533c,overture:063b9f4c-863e-4c7b-b89a-8329718f533c,主区建筑 348,C,2,7.4,类型估算,,references/buildings/overture_063b9f4c-863e-4c7b-b89a-8329718f533c.json
+overture:b137a967-8ec6-4236-89af-502ce59c9b07,overture:b137a967-8ec6-4236-89af-502ce59c9b07,泰山建筑 349,C,1,3.4,类型估算,,references/buildings/overture_b137a967-8ec6-4236-89af-502ce59c9b07.json
+overture:b45d2386-7f17-4cad-acad-4d07dfed03cd,overture:b45d2386-7f17-4cad-acad-4d07dfed03cd,泰山建筑 350,C,1,3.4,类型估算,,references/buildings/overture_b45d2386-7f17-4cad-acad-4d07dfed03cd.json
+overture:7da4dc7d-e535-4b70-b44b-4e92ebc451e3,overture:7da4dc7d-e535-4b70-b44b-4e92ebc451e3,泰山建筑 351,C,1,3.4,类型估算,,references/buildings/overture_7da4dc7d-e535-4b70-b44b-4e92ebc451e3.json
+overture:b88b3557-be8c-4ae0-b959-cbf7dc0374e0,overture:b88b3557-be8c-4ae0-b959-cbf7dc0374e0,主区建筑 352,C,1,3.4,类型估算,,references/buildings/overture_b88b3557-be8c-4ae0-b959-cbf7dc0374e0.json
+overture:3575c156-ca45-41d0-a28a-64e69563ae73,overture:3575c156-ca45-41d0-a28a-64e69563ae73,主区建筑 353,C,2,7.4,类型估算,,references/buildings/overture_3575c156-ca45-41d0-a28a-64e69563ae73.json
+overture:33f78026-5b68-464b-83a0-3f1f206d62ae,overture:33f78026-5b68-464b-83a0-3f1f206d62ae,主区建筑 354,C,1,3.4,类型估算,,references/buildings/overture_33f78026-5b68-464b-83a0-3f1f206d62ae.json
+overture:2dc91197-dd5e-4937-a760-a13d205bde11,overture:2dc91197-dd5e-4937-a760-a13d205bde11,主区建筑 355,C,2,7.4,类型估算,,references/buildings/overture_2dc91197-dd5e-4937-a760-a13d205bde11.json
+overture:2ae8f18b-daf6-4585-bf14-45aac56a19f2,overture:2ae8f18b-daf6-4585-bf14-45aac56a19f2,主区建筑 356,C,1,3.4,类型估算,,references/buildings/overture_2ae8f18b-daf6-4585-bf14-45aac56a19f2.json
+overture:f45fcc3c-dc91-407e-af37-526c5c6989ee,overture:f45fcc3c-dc91-407e-af37-526c5c6989ee,主区建筑 357,C,3,11.1,类型估算,,references/buildings/overture_f45fcc3c-dc91-407e-af37-526c5c6989ee.json
+overture:64b7af24-bef4-495b-b5b2-e03ac2c1a586,overture:64b7af24-bef4-495b-b5b2-e03ac2c1a586,主区建筑 358,C,2,7.4,类型估算,,references/buildings/overture_64b7af24-bef4-495b-b5b2-e03ac2c1a586.json
+overture:05cdba59-4e73-490f-968f-f32724bca914,overture:05cdba59-4e73-490f-968f-f32724bca914,主区建筑 359,C,3,11.1,类型估算,,references/buildings/overture_05cdba59-4e73-490f-968f-f32724bca914.json
+overture:a2dd4d76-5a0a-4354-88f6-799e3fb17095,overture:a2dd4d76-5a0a-4354-88f6-799e3fb17095,主区建筑 360,C,2,7.4,类型估算,,references/buildings/overture_a2dd4d76-5a0a-4354-88f6-799e3fb17095.json
+overture:31d09435-42f8-4545-a037-ca59c6e0a735,overture:31d09435-42f8-4545-a037-ca59c6e0a735,主区建筑 361,C,1,3.4,类型估算,,references/buildings/overture_31d09435-42f8-4545-a037-ca59c6e0a735.json
+overture:5df1ee62-c0d5-4e7e-a20c-7ebeb6ed8ec7,overture:5df1ee62-c0d5-4e7e-a20c-7ebeb6ed8ec7,主区建筑 362,C,1,3.4,类型估算,,references/buildings/overture_5df1ee62-c0d5-4e7e-a20c-7ebeb6ed8ec7.json
+overture:dc335a26-3f46-47f2-b422-5f4fee7f02c0,overture:dc335a26-3f46-47f2-b422-5f4fee7f02c0,主区建筑 363,C,1,3.4,类型估算,,references/buildings/overture_dc335a26-3f46-47f2-b422-5f4fee7f02c0.json
+overture:86d03ae0-a508-45fb-92e8-397424b52ac3,overture:86d03ae0-a508-45fb-92e8-397424b52ac3,主区建筑 364,C,1,3.4,类型估算,,references/buildings/overture_86d03ae0-a508-45fb-92e8-397424b52ac3.json
+overture:8d901a77-9d69-4f17-a1f9-9ef95876d57a,overture:8d901a77-9d69-4f17-a1f9-9ef95876d57a,主区建筑 365,C,2,7.4,类型估算,,references/buildings/overture_8d901a77-9d69-4f17-a1f9-9ef95876d57a.json
+overture:fa133dba-1902-4cd2-bbec-4e1da72d47d4,overture:fa133dba-1902-4cd2-bbec-4e1da72d47d4,主区建筑 366,C,3,11.1,类型估算,,references/buildings/overture_fa133dba-1902-4cd2-bbec-4e1da72d47d4.json
+overture:09b49a91-502d-47f8-a55e-58abfc003b0d,overture:09b49a91-502d-47f8-a55e-58abfc003b0d,主区建筑 367,C,1,3.4,类型估算,,references/buildings/overture_09b49a91-502d-47f8-a55e-58abfc003b0d.json
+overture:00aa9ccf-52cd-4ac3-99ac-886e4e89c94c,overture:00aa9ccf-52cd-4ac3-99ac-886e4e89c94c,主区建筑 368,C,2,7.4,类型估算,,references/buildings/overture_00aa9ccf-52cd-4ac3-99ac-886e4e89c94c.json
+overture:82e5f832-9a07-43cc-bf15-3997d1041ace,overture:82e5f832-9a07-43cc-bf15-3997d1041ace,主区建筑 369,C,1,3.4,类型估算,,references/buildings/overture_82e5f832-9a07-43cc-bf15-3997d1041ace.json
+overture:deb63d99-0704-4042-947e-70f256033835,overture:deb63d99-0704-4042-947e-70f256033835,主区建筑 370,C,1,3.4,类型估算,,references/buildings/overture_deb63d99-0704-4042-947e-70f256033835.json
+overture:1fcbfa5a-3068-477e-8f85-e8cd3f0dd15b,overture:1fcbfa5a-3068-477e-8f85-e8cd3f0dd15b,主区建筑 371,C,1,3.7,类型估算,,references/buildings/overture_1fcbfa5a-3068-477e-8f85-e8cd3f0dd15b.json
+overture:3aca765e-61cd-4095-a6ff-b094132a6bd9,overture:3aca765e-61cd-4095-a6ff-b094132a6bd9,主区建筑 372,C,1,3.7,类型估算,,references/buildings/overture_3aca765e-61cd-4095-a6ff-b094132a6bd9.json
+overture:366eecde-1b96-4c2d-a645-a0d914cb49d5,overture:366eecde-1b96-4c2d-a645-a0d914cb49d5,主区建筑 373,C,2,7.4,类型估算,,references/buildings/overture_366eecde-1b96-4c2d-a645-a0d914cb49d5.json
+overture:f0556e59-ccc8-431a-b85a-66c210f72fee,overture:f0556e59-ccc8-431a-b85a-66c210f72fee,主区建筑 374,C,1,3.7,类型估算,,references/buildings/overture_f0556e59-ccc8-431a-b85a-66c210f72fee.json
+overture:59c0cdb3-7c50-46df-8c15-53b0348eb903,overture:59c0cdb3-7c50-46df-8c15-53b0348eb903,主区建筑 375,C,1,3.4,类型估算,,references/buildings/overture_59c0cdb3-7c50-46df-8c15-53b0348eb903.json
+overture:ebc0d155-e1bd-4af6-b2c7-30c217db5075,overture:ebc0d155-e1bd-4af6-b2c7-30c217db5075,主区建筑 376,C,2,7.4,类型估算,,references/buildings/overture_ebc0d155-e1bd-4af6-b2c7-30c217db5075.json
+overture:ff5733e4-2c26-4402-87f4-5985f4c446b4,overture:ff5733e4-2c26-4402-87f4-5985f4c446b4,主区建筑 377,C,2,7.4,类型估算,,references/buildings/overture_ff5733e4-2c26-4402-87f4-5985f4c446b4.json
+overture:c36e708d-16df-4573-823c-a1e3c854773e,overture:c36e708d-16df-4573-823c-a1e3c854773e,主区建筑 378,C,5,18.5,类型估算,,references/buildings/overture_c36e708d-16df-4573-823c-a1e3c854773e.json
+overture:6406e913-ad97-478c-bccb-2b4d110e8f9f,overture:6406e913-ad97-478c-bccb-2b4d110e8f9f,泰山建筑 379,C,1,3.4,类型估算,,references/buildings/overture_6406e913-ad97-478c-bccb-2b4d110e8f9f.json
+overture:d080bc9d-e15d-4c0c-8853-130e87b24a51,overture:d080bc9d-e15d-4c0c-8853-130e87b24a51,泰山建筑 380,C,1,3.4,类型估算,,references/buildings/overture_d080bc9d-e15d-4c0c-8853-130e87b24a51.json
+overture:4360089a-d73c-4435-a644-578ce0ed1cfa,overture:4360089a-d73c-4435-a644-578ce0ed1cfa,泰山建筑 381,C,5,18.5,类型估算,,references/buildings/overture_4360089a-d73c-4435-a644-578ce0ed1cfa.json
+overture:1da7a2a0-1859-4dec-8dce-f7740e654b7e,overture:1da7a2a0-1859-4dec-8dce-f7740e654b7e,泰山建筑 382,C,1,3.4,类型估算,,references/buildings/overture_1da7a2a0-1859-4dec-8dce-f7740e654b7e.json
+overture:a1aaf0ad-d451-42ba-90cd-15393c3f2e07,overture:a1aaf0ad-d451-42ba-90cd-15393c3f2e07,泰山建筑 383,C,1,3.7,类型估算,,references/buildings/overture_a1aaf0ad-d451-42ba-90cd-15393c3f2e07.json
+overture:96b1f26b-fb2a-48a0-b6e9-ca6a27ee766f,overture:96b1f26b-fb2a-48a0-b6e9-ca6a27ee766f,泰山建筑 384,C,2,7.4,类型估算,,references/buildings/overture_96b1f26b-fb2a-48a0-b6e9-ca6a27ee766f.json
+overture:5e4342ba-aad2-4f64-ba88-1872e906d7a9,overture:5e4342ba-aad2-4f64-ba88-1872e906d7a9,泰山建筑 385,C,1,3.4,类型估算,,references/buildings/overture_5e4342ba-aad2-4f64-ba88-1872e906d7a9.json
+overture:c0c09ab9-70e9-4515-aaf8-de8a7fdcc324,overture:c0c09ab9-70e9-4515-aaf8-de8a7fdcc324,泰山建筑 386,C,1,3.4,类型估算,,references/buildings/overture_c0c09ab9-70e9-4515-aaf8-de8a7fdcc324.json
+overture:c6b9eae3-c274-430c-9d6e-a1d8c327ce3c,overture:c6b9eae3-c274-430c-9d6e-a1d8c327ce3c,泰山建筑 387,C,1,3.4,类型估算,,references/buildings/overture_c6b9eae3-c274-430c-9d6e-a1d8c327ce3c.json
+overture:cad047f1-1749-4a70-b5d0-fb462c83cec0,overture:cad047f1-1749-4a70-b5d0-fb462c83cec0,泰山建筑 388,C,1,3.4,类型估算,,references/buildings/overture_cad047f1-1749-4a70-b5d0-fb462c83cec0.json
+overture:dedb652f-c2a6-45b2-9e30-1df0da328de1,overture:dedb652f-c2a6-45b2-9e30-1df0da328de1,泰山建筑 389,C,1,3.4,类型估算,,references/buildings/overture_dedb652f-c2a6-45b2-9e30-1df0da328de1.json
+overture:6e78236d-0d99-4b9e-9e4e-a9e61c0d8be8,overture:6e78236d-0d99-4b9e-9e4e-a9e61c0d8be8,泰山建筑 390,C,1,3.4,类型估算,,references/buildings/overture_6e78236d-0d99-4b9e-9e4e-a9e61c0d8be8.json
+overture:fbd1057b-2aa3-43d7-baf4-01dfb48addb8,overture:fbd1057b-2aa3-43d7-baf4-01dfb48addb8,启林建筑 391,C,2,7.4,类型估算,西侧看台附属轮廓，合并至看台模型,references/buildings/overture_fbd1057b-2aa3-43d7-baf4-01dfb48addb8.json
+overture:ff71ac87-8217-43be-97ee-bfc6867ed2f9,overture:ff71ac87-8217-43be-97ee-bfc6867ed2f9,启林建筑 392,C,1,3.4,类型估算,,references/buildings/overture_ff71ac87-8217-43be-97ee-bfc6867ed2f9.json
+overture:e29f89a7-89aa-4f81-9038-b7f53f3c34b1,overture:e29f89a7-89aa-4f81-9038-b7f53f3c34b1,启林建筑 393,C,1,3.4,类型估算,,references/buildings/overture_e29f89a7-89aa-4f81-9038-b7f53f3c34b1.json
+overture:8bba934e-925a-43cf-84fe-df401b2fe816,overture:8bba934e-925a-43cf-84fe-df401b2fe816,启林建筑 394,C,1,3.4,类型估算,,references/buildings/overture_8bba934e-925a-43cf-84fe-df401b2fe816.json
+overture:9888ab99-9ae8-4dd0-9211-64fa60512145,overture:9888ab99-9ae8-4dd0-9211-64fa60512145,启林建筑 395,C,1,3.4,类型估算,,references/buildings/overture_9888ab99-9ae8-4dd0-9211-64fa60512145.json
+overture:4e06cbe5-92a7-4b44-9458-06375b20a648,overture:4e06cbe5-92a7-4b44-9458-06375b20a648,启林建筑 396,C,1,3.4,类型估算,,references/buildings/overture_4e06cbe5-92a7-4b44-9458-06375b20a648.json
+overture:5bc8cd49-ae2d-453b-9775-4ed132b48c68,overture:5bc8cd49-ae2d-453b-9775-4ed132b48c68,启林建筑 397,C,1,3.4,类型估算,,references/buildings/overture_5bc8cd49-ae2d-453b-9775-4ed132b48c68.json
+overture:8e76f4e9-2e2d-4c3c-b28c-3e2c38b0e718,overture:8e76f4e9-2e2d-4c3c-b28c-3e2c38b0e718,启林建筑 398,C,1,3.4,类型估算,,references/buildings/overture_8e76f4e9-2e2d-4c3c-b28c-3e2c38b0e718.json
+overture:cfa74661-ce4a-4b2c-b4cc-e6ed5a9234a9,overture:cfa74661-ce4a-4b2c-b4cc-e6ed5a9234a9,启林建筑 399,C,1,3.7,类型估算,,references/buildings/overture_cfa74661-ce4a-4b2c-b4cc-e6ed5a9234a9.json
+overture:b4d95160-c250-4b4c-9b9f-f497d58bfafe,overture:b4d95160-c250-4b4c-9b9f-f497d58bfafe,启林建筑 400,C,1,3.4,类型估算,,references/buildings/overture_b4d95160-c250-4b4c-9b9f-f497d58bfafe.json
+overture:64a4c073-0ed6-44ce-8b2a-e4124e2cf44e,overture:64a4c073-0ed6-44ce-8b2a-e4124e2cf44e,启林建筑 401,C,1,3.4,类型估算,,references/buildings/overture_64a4c073-0ed6-44ce-8b2a-e4124e2cf44e.json
+overture:cb44ed4c-7b14-41b4-a6e1-14902f900a5c,overture:cb44ed4c-7b14-41b4-a6e1-14902f900a5c,启林建筑 402,C,2,7.4,类型估算,,references/buildings/overture_cb44ed4c-7b14-41b4-a6e1-14902f900a5c.json
+overture:2b9cdd72-4c65-41c2-a8fa-5f4fdaf6cbfb,overture:2b9cdd72-4c65-41c2-a8fa-5f4fdaf6cbfb,启林建筑 403,C,1,3.7,类型估算,,references/buildings/overture_2b9cdd72-4c65-41c2-a8fa-5f4fdaf6cbfb.json
+overture:9f83945e-cdf3-4b03-83c7-6c6eb279aba1,overture:9f83945e-cdf3-4b03-83c7-6c6eb279aba1,启林建筑 404,C,2,7.4,类型估算,,references/buildings/overture_9f83945e-cdf3-4b03-83c7-6c6eb279aba1.json
+overture:66ee6f40-9a5d-46ab-9df7-c0960743493d,overture:66ee6f40-9a5d-46ab-9df7-c0960743493d,启林建筑 405,C,2,7.4,类型估算,,references/buildings/overture_66ee6f40-9a5d-46ab-9df7-c0960743493d.json
+overture:fc5cdd3f-8d99-4990-8f94-8fcd5d1057c5,overture:fc5cdd3f-8d99-4990-8f94-8fcd5d1057c5,启林建筑 406,C,2,7.4,类型估算,,references/buildings/overture_fc5cdd3f-8d99-4990-8f94-8fcd5d1057c5.json
+overture:d16f8902-8ace-459a-ae13-7e2579eabdb7,overture:d16f8902-8ace-459a-ae13-7e2579eabdb7,启林建筑 407,C,2,7.4,类型估算,,references/buildings/overture_d16f8902-8ace-459a-ae13-7e2579eabdb7.json
+overture:0135f8e1-8c59-43f6-888f-983776fa29da,overture:0135f8e1-8c59-43f6-888f-983776fa29da,启林建筑 408,C,2,7.4,类型估算,,references/buildings/overture_0135f8e1-8c59-43f6-888f-983776fa29da.json
+overture:7646f6b3-f902-43c7-b3d1-b71866a94ec7,overture:7646f6b3-f902-43c7-b3d1-b71866a94ec7,启林建筑 409,C,2,7.4,类型估算,,references/buildings/overture_7646f6b3-f902-43c7-b3d1-b71866a94ec7.json
+overture:c649e2a2-608b-4d7f-85f9-f025cf9cdbba,overture:c649e2a2-608b-4d7f-85f9-f025cf9cdbba,启林建筑 410,C,3,11.1,类型估算,,references/buildings/overture_c649e2a2-608b-4d7f-85f9-f025cf9cdbba.json
+overture:260c97fd-a99f-40df-90e9-c55231d9ced6,overture:260c97fd-a99f-40df-90e9-c55231d9ced6,启林建筑 411,C,1,3.4,类型估算,,references/buildings/overture_260c97fd-a99f-40df-90e9-c55231d9ced6.json
+overture:b171f663-bfd4-4746-b05b-b8a987999583,overture:b171f663-bfd4-4746-b05b-b8a987999583,启林建筑 412,C,2,7.4,类型估算,,references/buildings/overture_b171f663-bfd4-4746-b05b-b8a987999583.json
+overture:689e8231-7674-49e6-9dba-72b4be3ae6c4,overture:689e8231-7674-49e6-9dba-72b4be3ae6c4,启林建筑 413,C,2,7.4,类型估算,,references/buildings/overture_689e8231-7674-49e6-9dba-72b4be3ae6c4.json
+overture:60072189-59ae-4bed-90a1-cc7f0cfad69c,overture:60072189-59ae-4bed-90a1-cc7f0cfad69c,启林建筑 414,C,1,3.4,类型估算,,references/buildings/overture_60072189-59ae-4bed-90a1-cc7f0cfad69c.json
+overture:a16eb773-ed00-4d98-8233-4bfb1653acfd,overture:a16eb773-ed00-4d98-8233-4bfb1653acfd,启林建筑 415,C,1,3.4,类型估算,,references/buildings/overture_a16eb773-ed00-4d98-8233-4bfb1653acfd.json
+overture:bffbc70c-a2d5-41ba-adf8-a95a2b2e28ad,overture:bffbc70c-a2d5-41ba-adf8-a95a2b2e28ad,启林建筑 416,C,1,3.7,类型估算,,references/buildings/overture_bffbc70c-a2d5-41ba-adf8-a95a2b2e28ad.json
+overture:a68658f0-2d7d-446e-bcf0-15cdc34c2424,overture:a68658f0-2d7d-446e-bcf0-15cdc34c2424,启林建筑 417,C,1,3.7,类型估算,,references/buildings/overture_a68658f0-2d7d-446e-bcf0-15cdc34c2424.json
+overture:e4114912-9671-4e9c-b8dd-6c2d9172030b,overture:e4114912-9671-4e9c-b8dd-6c2d9172030b,启林建筑 418,C,1,3.4,类型估算,,references/buildings/overture_e4114912-9671-4e9c-b8dd-6c2d9172030b.json
+overture:24a896d2-00b5-43bb-8606-e00d5bd77232,overture:24a896d2-00b5-43bb-8606-e00d5bd77232,启林建筑 419,C,1,3.7,类型估算,,references/buildings/overture_24a896d2-00b5-43bb-8606-e00d5bd77232.json
+overture:31fc7875-b3b8-46b1-9229-ab1a3314304a,overture:31fc7875-b3b8-46b1-9229-ab1a3314304a,启林建筑 420,C,1,3.7,类型估算,,references/buildings/overture_31fc7875-b3b8-46b1-9229-ab1a3314304a.json
+overture:70c7076d-63b4-48b0-bff1-872f7a151ff0,overture:70c7076d-63b4-48b0-bff1-872f7a151ff0,启林建筑 421,C,3,11.1,类型估算,,references/buildings/overture_70c7076d-63b4-48b0-bff1-872f7a151ff0.json
+overture:6faa19ec-ace0-4de6-a33f-f9f8491c62c3,overture:6faa19ec-ace0-4de6-a33f-f9f8491c62c3,启林建筑 422,C,1,3.7,类型估算,,references/buildings/overture_6faa19ec-ace0-4de6-a33f-f9f8491c62c3.json
+overture:72c30e27-4828-42b5-836a-6ddb20746cbd,overture:72c30e27-4828-42b5-836a-6ddb20746cbd,启林建筑 423,C,2,7.4,类型估算,,references/buildings/overture_72c30e27-4828-42b5-836a-6ddb20746cbd.json
+overture:1aafecee-b5b2-41aa-b916-27e6322fa233,overture:1aafecee-b5b2-41aa-b916-27e6322fa233,启林建筑 424,C,1,3.4,类型估算,,references/buildings/overture_1aafecee-b5b2-41aa-b916-27e6322fa233.json
+overture:ca2128c2-7c8d-4daf-a33b-365f3f50be5e,overture:ca2128c2-7c8d-4daf-a33b-365f3f50be5e,启林建筑 425,C,1,3.4,类型估算,,references/buildings/overture_ca2128c2-7c8d-4daf-a33b-365f3f50be5e.json
+overture:05eea6dc-db60-4350-b257-214dfe1477ea,overture:05eea6dc-db60-4350-b257-214dfe1477ea,启林建筑 426,C,2,7.4,类型估算,,references/buildings/overture_05eea6dc-db60-4350-b257-214dfe1477ea.json
+overture:864d464e-692d-4c14-9772-88be46c39b9f,overture:864d464e-692d-4c14-9772-88be46c39b9f,启林建筑 427,C,1,3.4,类型估算,,references/buildings/overture_864d464e-692d-4c14-9772-88be46c39b9f.json
+overture:0d4a2830-1d87-4814-9287-aca028607e33,overture:0d4a2830-1d87-4814-9287-aca028607e33,启林建筑 428,C,3,11.1,类型估算,,references/buildings/overture_0d4a2830-1d87-4814-9287-aca028607e33.json
+overture:fb1ce8d9-86df-4add-8812-2ccbbfdcc4c3,overture:fb1ce8d9-86df-4add-8812-2ccbbfdcc4c3,启林建筑 429,C,2,7.4,类型估算,,references/buildings/overture_fb1ce8d9-86df-4add-8812-2ccbbfdcc4c3.json
+overture:7bcbb770-3fa6-4dd0-80dd-2165bb4ce541,overture:7bcbb770-3fa6-4dd0-80dd-2165bb4ce541,启林建筑 430,C,2,7.4,类型估算,,references/buildings/overture_7bcbb770-3fa6-4dd0-80dd-2165bb4ce541.json
+overture:9c505007-3462-49bc-97c8-810b59822835,overture:9c505007-3462-49bc-97c8-810b59822835,启林建筑 431,C,3,11.1,类型估算,,references/buildings/overture_9c505007-3462-49bc-97c8-810b59822835.json
+overture:b839e011-f2da-453f-9b31-f9ce14d2dcc2,overture:b839e011-f2da-453f-9b31-f9ce14d2dcc2,启林建筑 432,C,1,3.4,类型估算,,references/buildings/overture_b839e011-f2da-453f-9b31-f9ce14d2dcc2.json
+overture:92b3ea7d-0c32-44d4-b750-59ffab405eb5,overture:92b3ea7d-0c32-44d4-b750-59ffab405eb5,启林建筑 433,C,2,7.4,类型估算,,references/buildings/overture_92b3ea7d-0c32-44d4-b750-59ffab405eb5.json
+overture:d7cccb5f-d8d1-46e0-9cb7-16cf38bf7c9d,overture:d7cccb5f-d8d1-46e0-9cb7-16cf38bf7c9d,启林建筑 434,C,2,7.4,类型估算,,references/buildings/overture_d7cccb5f-d8d1-46e0-9cb7-16cf38bf7c9d.json
+overture:d3517f11-b377-4175-920f-2a20d585ab5c,overture:d3517f11-b377-4175-920f-2a20d585ab5c,启林建筑 435,C,1,3.7,类型估算,,references/buildings/overture_d3517f11-b377-4175-920f-2a20d585ab5c.json
+overture:c50c742e-0a04-4662-8919-b689396abcd1,overture:c50c742e-0a04-4662-8919-b689396abcd1,启林建筑 436,C,3,11.1,类型估算,,references/buildings/overture_c50c742e-0a04-4662-8919-b689396abcd1.json
+overture:b7479aa2-4e86-40a4-8484-a6c6f4c0c580,overture:b7479aa2-4e86-40a4-8484-a6c6f4c0c580,启林建筑 437,C,2,7.4,类型估算,,references/buildings/overture_b7479aa2-4e86-40a4-8484-a6c6f4c0c580.json
+overture:851311bc-157d-41ae-828a-d387923d0caf,overture:851311bc-157d-41ae-828a-d387923d0caf,六一建筑 438,C,5,18.5,类型估算,,references/buildings/overture_851311bc-157d-41ae-828a-d387923d0caf.json
+overture:d144728a-96ab-4f0b-b267-db1520773e2f,overture:d144728a-96ab-4f0b-b267-db1520773e2f,六一建筑 439,C,1,3.4,类型估算,,references/buildings/overture_d144728a-96ab-4f0b-b267-db1520773e2f.json
+overture:6484eb17-f019-4a90-8807-7cee7d6cd887,overture:6484eb17-f019-4a90-8807-7cee7d6cd887,六一建筑 440,C,1,3.4,类型估算,,references/buildings/overture_6484eb17-f019-4a90-8807-7cee7d6cd887.json
+overture:077dd122-ba36-444d-8596-b446847e42a2,overture:077dd122-ba36-444d-8596-b446847e42a2,六一建筑 441,C,2,7.4,类型估算,,references/buildings/overture_077dd122-ba36-444d-8596-b446847e42a2.json
+overture:82dc306e-0414-40c8-8e0e-91a4427df34c,overture:82dc306e-0414-40c8-8e0e-91a4427df34c,主区建筑 442,C,3,11.1,类型估算,,references/buildings/overture_82dc306e-0414-40c8-8e0e-91a4427df34c.json
+overture:166c6e5f-8d13-4285-b645-9105c2dd0d18,overture:166c6e5f-8d13-4285-b645-9105c2dd0d18,主区建筑 443,C,3,11.1,类型估算,,references/buildings/overture_166c6e5f-8d13-4285-b645-9105c2dd0d18.json
+overture:0abaecbd-55f1-43e5-981a-1803a354196c,overture:0abaecbd-55f1-43e5-981a-1803a354196c,主区建筑 444,C,3,11.1,类型估算,,references/buildings/overture_0abaecbd-55f1-43e5-981a-1803a354196c.json
+overture:fd0e45db-5a96-496c-bd8a-61e1cfac8120,overture:fd0e45db-5a96-496c-bd8a-61e1cfac8120,主区建筑 445,C,3,11.1,类型估算,,references/buildings/overture_fd0e45db-5a96-496c-bd8a-61e1cfac8120.json
+overture:d07bc38a-929b-43c9-8f27-5dc6ddabc20e,overture:d07bc38a-929b-43c9-8f27-5dc6ddabc20e,主区建筑 446,C,5,18.5,类型估算,,references/buildings/overture_d07bc38a-929b-43c9-8f27-5dc6ddabc20e.json
+overture:d84a01ae-ed1d-4799-a778-454a68289de4,overture:d84a01ae-ed1d-4799-a778-454a68289de4,主区建筑 447,C,2,7.4,类型估算,,references/buildings/overture_d84a01ae-ed1d-4799-a778-454a68289de4.json
+overture:14f3baea-f7a4-43fa-b099-27441298df53,overture:14f3baea-f7a4-43fa-b099-27441298df53,主区建筑 448,C,2,7.4,类型估算,,references/buildings/overture_14f3baea-f7a4-43fa-b099-27441298df53.json
+overture:d8222608-3172-4872-8e9a-1f331bb742c1,overture:d8222608-3172-4872-8e9a-1f331bb742c1,主区建筑 449,C,1,3.4,类型估算,,references/buildings/overture_d8222608-3172-4872-8e9a-1f331bb742c1.json
+overture:a34510fe-6e34-4df1-a833-be12979db845,overture:a34510fe-6e34-4df1-a833-be12979db845,主区建筑 450,C,1,3.4,类型估算,,references/buildings/overture_a34510fe-6e34-4df1-a833-be12979db845.json
+overture:a9077bff-b33b-479f-b7cb-117f058b470c,overture:a9077bff-b33b-479f-b7cb-117f058b470c,主区建筑 451,C,2,7.4,类型估算,,references/buildings/overture_a9077bff-b33b-479f-b7cb-117f058b470c.json
+overture:3126ec24-07a4-4383-80a6-8f018d8c6c30,overture:3126ec24-07a4-4383-80a6-8f018d8c6c30,主区建筑 452,C,3,11.1,类型估算,,references/buildings/overture_3126ec24-07a4-4383-80a6-8f018d8c6c30.json
+overture:6d606fcc-083e-414f-98e6-784251d73d94,overture:6d606fcc-083e-414f-98e6-784251d73d94,主区建筑 453,C,5,18.5,类型估算,,references/buildings/overture_6d606fcc-083e-414f-98e6-784251d73d94.json
+overture:bc7ffd71-cd42-4d0b-864b-7df38f1ec764,overture:bc7ffd71-cd42-4d0b-864b-7df38f1ec764,主区建筑 454,C,1,3.4,类型估算,,references/buildings/overture_bc7ffd71-cd42-4d0b-864b-7df38f1ec764.json
+overture:ec7e7532-7b21-4103-8cbe-2e27ca04d324,overture:ec7e7532-7b21-4103-8cbe-2e27ca04d324,主区建筑 455,C,3,11.1,类型估算,,references/buildings/overture_ec7e7532-7b21-4103-8cbe-2e27ca04d324.json
+overture:e7931bc5-8826-44d9-a972-9fe08b96f098,overture:e7931bc5-8826-44d9-a972-9fe08b96f098,主区建筑 456,C,2,7.4,类型估算,,references/buildings/overture_e7931bc5-8826-44d9-a972-9fe08b96f098.json
+overture:f395f990-4c73-4a8d-80fe-3dd20d11533b,overture:f395f990-4c73-4a8d-80fe-3dd20d11533b,主区建筑 457,C,1,3.4,类型估算,,references/buildings/overture_f395f990-4c73-4a8d-80fe-3dd20d11533b.json
+overture:3eac84f6-e4d4-49d8-bed1-0dd8c2952e13,overture:3eac84f6-e4d4-49d8-bed1-0dd8c2952e13,主区建筑 458,C,2,7.4,类型估算,,references/buildings/overture_3eac84f6-e4d4-49d8-bed1-0dd8c2952e13.json
+overture:cce6f259-9c1e-411c-8414-0d0c382115fe,overture:cce6f259-9c1e-411c-8414-0d0c382115fe,六一建筑 459,C,5,18.5,类型估算,,references/buildings/overture_cce6f259-9c1e-411c-8414-0d0c382115fe.json
+overture:80a4bc0c-1e48-4cf8-ab7e-e5120ba314c0,overture:80a4bc0c-1e48-4cf8-ab7e-e5120ba314c0,六一建筑 460,C,1,3.7,类型估算,,references/buildings/overture_80a4bc0c-1e48-4cf8-ab7e-e5120ba314c0.json
+overture:5777c652-c7f0-48d6-99ed-a280e2b4aa29,overture:5777c652-c7f0-48d6-99ed-a280e2b4aa29,六一建筑 461,C,1,3.4,类型估算,,references/buildings/overture_5777c652-c7f0-48d6-99ed-a280e2b4aa29.json
+overture:d0c28cbd-2847-42c1-bce6-8df4dd6e94ff,overture:d0c28cbd-2847-42c1-bce6-8df4dd6e94ff,六一建筑 462,C,3,11.1,类型估算,,references/buildings/overture_d0c28cbd-2847-42c1-bce6-8df4dd6e94ff.json
+overture:be8b812d-1f60-4dc3-b859-23e3f2f72925,overture:be8b812d-1f60-4dc3-b859-23e3f2f72925,六一建筑 463,C,2,7.4,类型估算,,references/buildings/overture_be8b812d-1f60-4dc3-b859-23e3f2f72925.json
+overture:69e92cd4-c310-43fb-8f03-62c8c6690b88,overture:69e92cd4-c310-43fb-8f03-62c8c6690b88,六一建筑 464,C,3,11.1,类型估算,,references/buildings/overture_69e92cd4-c310-43fb-8f03-62c8c6690b88.json
+overture:406a83d6-ea75-4e97-bc70-d333183208db,overture:406a83d6-ea75-4e97-bc70-d333183208db,六一建筑 465,C,1,3.4,类型估算,,references/buildings/overture_406a83d6-ea75-4e97-bc70-d333183208db.json
+overture:a38c2bb4-1023-4245-94e8-f4beba5329ed,overture:a38c2bb4-1023-4245-94e8-f4beba5329ed,六一建筑 466,C,1,3.4,类型估算,,references/buildings/overture_a38c2bb4-1023-4245-94e8-f4beba5329ed.json
+overture:74610b30-11a4-447e-9639-9c5061141106,overture:74610b30-11a4-447e-9639-9c5061141106,六一建筑 467,C,3,11.1,类型估算,,references/buildings/overture_74610b30-11a4-447e-9639-9c5061141106.json
+overture:b7c5d4c0-345b-4bd7-9d99-973193bc615d,overture:b7c5d4c0-345b-4bd7-9d99-973193bc615d,六一建筑 468,C,2,7.4,类型估算,,references/buildings/overture_b7c5d4c0-345b-4bd7-9d99-973193bc615d.json
+overture:1716c2e0-e331-4688-b9a8-2722b0dda377,overture:1716c2e0-e331-4688-b9a8-2722b0dda377,主区建筑 469,C,1,3.4,类型估算,,references/buildings/overture_1716c2e0-e331-4688-b9a8-2722b0dda377.json
+overture:af336115-72f0-4a09-a2c0-fd137d15c3f6,overture:af336115-72f0-4a09-a2c0-fd137d15c3f6,主区建筑 470,C,1,3.4,类型估算,,references/buildings/overture_af336115-72f0-4a09-a2c0-fd137d15c3f6.json
+overture:95996a68-da54-47fd-8ae1-664e6fc5ecf2,overture:95996a68-da54-47fd-8ae1-664e6fc5ecf2,主区建筑 471,C,1,3.4,类型估算,,references/buildings/overture_95996a68-da54-47fd-8ae1-664e6fc5ecf2.json
+overture:a3f9a770-545d-46bf-b38f-360ad05004a5,overture:a3f9a770-545d-46bf-b38f-360ad05004a5,主区建筑 472,C,1,3.7,类型估算,,references/buildings/overture_a3f9a770-545d-46bf-b38f-360ad05004a5.json
+overture:84e76926-d35c-47f0-97fe-9a0ee57969d0,overture:84e76926-d35c-47f0-97fe-9a0ee57969d0,主区建筑 473,C,1,3.4,类型估算,,references/buildings/overture_84e76926-d35c-47f0-97fe-9a0ee57969d0.json
+overture:c289422b-7293-4573-afb4-4972ae3213b4,overture:c289422b-7293-4573-afb4-4972ae3213b4,主区建筑 474,C,1,3.4,类型估算,,references/buildings/overture_c289422b-7293-4573-afb4-4972ae3213b4.json
+overture:0172136f-3765-40e7-a062-e677f6ab8edf,overture:0172136f-3765-40e7-a062-e677f6ab8edf,主区建筑 475,C,1,3.4,类型估算,,references/buildings/overture_0172136f-3765-40e7-a062-e677f6ab8edf.json
+overture:95322127-d98f-45ea-842a-6c77dcd8af38,overture:95322127-d98f-45ea-842a-6c77dcd8af38,主区建筑 476,C,2,7.4,类型估算,,references/buildings/overture_95322127-d98f-45ea-842a-6c77dcd8af38.json
+overture:7c3ec8fc-06e6-4af6-9809-21279d1382b2,overture:7c3ec8fc-06e6-4af6-9809-21279d1382b2,主区建筑 477,C,1,3.4,类型估算,,references/buildings/overture_7c3ec8fc-06e6-4af6-9809-21279d1382b2.json
+overture:4e7cb3f0-75a0-4367-9e1e-d787b392e137,overture:4e7cb3f0-75a0-4367-9e1e-d787b392e137,主区建筑 478,C,1,3.4,类型估算,,references/buildings/overture_4e7cb3f0-75a0-4367-9e1e-d787b392e137.json
+overture:39fd4607-77c8-4e87-b9a3-7c59948a6f6a,overture:39fd4607-77c8-4e87-b9a3-7c59948a6f6a,主区建筑 479,C,1,3.4,类型估算,,references/buildings/overture_39fd4607-77c8-4e87-b9a3-7c59948a6f6a.json
+overture:e5a68ee4-7f2e-402a-9bc3-d54c983e7f19,overture:e5a68ee4-7f2e-402a-9bc3-d54c983e7f19,主区建筑 480,C,2,7.4,类型估算,,references/buildings/overture_e5a68ee4-7f2e-402a-9bc3-d54c983e7f19.json
+overture:a71e93e1-3796-4ba5-b94a-cccea448aea9,overture:a71e93e1-3796-4ba5-b94a-cccea448aea9,主区建筑 481,C,1,3.4,类型估算,,references/buildings/overture_a71e93e1-3796-4ba5-b94a-cccea448aea9.json
+overture:03148d54-005f-426a-99f6-f6ea00ca288f,overture:03148d54-005f-426a-99f6-f6ea00ca288f,主区建筑 482,C,5,18.5,类型估算,,references/buildings/overture_03148d54-005f-426a-99f6-f6ea00ca288f.json
+overture:8b4406d0-291b-4477-a58f-10eecd207e50,overture:8b4406d0-291b-4477-a58f-10eecd207e50,主区建筑 483,C,1,3.7,类型估算,,references/buildings/overture_8b4406d0-291b-4477-a58f-10eecd207e50.json
+overture:01b9a22c-cdd9-486f-9bf1-e1737e2f49d6,overture:01b9a22c-cdd9-486f-9bf1-e1737e2f49d6,主区建筑 484,C,1,3.4,类型估算,,references/buildings/overture_01b9a22c-cdd9-486f-9bf1-e1737e2f49d6.json
+overture:7b591358-6fd2-427b-a35a-34e9ddb0920c,overture:7b591358-6fd2-427b-a35a-34e9ddb0920c,主区建筑 485,C,1,3.4,类型估算,,references/buildings/overture_7b591358-6fd2-427b-a35a-34e9ddb0920c.json
+overture:04d4b702-fd09-4fce-baa9-98354b71af04,overture:04d4b702-fd09-4fce-baa9-98354b71af04,主区建筑 486,C,1,3.4,类型估算,,references/buildings/overture_04d4b702-fd09-4fce-baa9-98354b71af04.json
+overture:5d8f8dc8-c3ee-40a2-8c6d-6d08470a307d,overture:5d8f8dc8-c3ee-40a2-8c6d-6d08470a307d,主区建筑 487,C,3,11.1,类型估算,,references/buildings/overture_5d8f8dc8-c3ee-40a2-8c6d-6d08470a307d.json
+overture:69321650-5fe5-446b-a97f-85ca93f22be6,overture:69321650-5fe5-446b-a97f-85ca93f22be6,主区建筑 488,C,3,11.1,类型估算,,references/buildings/overture_69321650-5fe5-446b-a97f-85ca93f22be6.json
+overture:25f325f0-630c-451b-9dea-c3b97e6a24e7,overture:25f325f0-630c-451b-9dea-c3b97e6a24e7,主区建筑 489,C,1,3.7,类型估算,,references/buildings/overture_25f325f0-630c-451b-9dea-c3b97e6a24e7.json
+overture:7b6c26cb-cd46-46e6-b477-75947907548e,overture:7b6c26cb-cd46-46e6-b477-75947907548e,主区建筑 490,C,2,7.4,类型估算,,references/buildings/overture_7b6c26cb-cd46-46e6-b477-75947907548e.json
+overture:c9238018-8195-43ed-8268-e0902a548d98,overture:c9238018-8195-43ed-8268-e0902a548d98,主区建筑 491,C,5,18.5,类型估算,,references/buildings/overture_c9238018-8195-43ed-8268-e0902a548d98.json
+overture:504aa7bf-1c3a-41a0-9a9b-255fad5e6d4e,overture:504aa7bf-1c3a-41a0-9a9b-255fad5e6d4e,主区建筑 492,C,2,7.4,类型估算,,references/buildings/overture_504aa7bf-1c3a-41a0-9a9b-255fad5e6d4e.json
+overture:1fbc08fb-4585-406c-bdcc-1cbc7d92155e,overture:1fbc08fb-4585-406c-bdcc-1cbc7d92155e,主区建筑 493,C,1,3.7,类型估算,,references/buildings/overture_1fbc08fb-4585-406c-bdcc-1cbc7d92155e.json
+overture:85c6d0dd-9934-4eda-833e-92a497def09e,overture:85c6d0dd-9934-4eda-833e-92a497def09e,主区建筑 494,C,1,3.4,类型估算,,references/buildings/overture_85c6d0dd-9934-4eda-833e-92a497def09e.json
+overture:2c80fdbf-d6b4-40c1-a677-0563fdba0522,overture:2c80fdbf-d6b4-40c1-a677-0563fdba0522,主区建筑 495,C,2,7.4,类型估算,,references/buildings/overture_2c80fdbf-d6b4-40c1-a677-0563fdba0522.json
+overture:f72d873f-0583-4c63-a836-fc731b2436c9,overture:f72d873f-0583-4c63-a836-fc731b2436c9,主区建筑 496,C,2,7.4,类型估算,,references/buildings/overture_f72d873f-0583-4c63-a836-fc731b2436c9.json
+overture:e7dd394f-e6e0-4a6c-9aa0-348826ce679b,overture:e7dd394f-e6e0-4a6c-9aa0-348826ce679b,主区建筑 497,C,1,3.4,类型估算,,references/buildings/overture_e7dd394f-e6e0-4a6c-9aa0-348826ce679b.json
+overture:4d962c99-eb29-4e50-a0d9-9918bf7497fe,overture:4d962c99-eb29-4e50-a0d9-9918bf7497fe,主区建筑 498,C,5,18.5,类型估算,,references/buildings/overture_4d962c99-eb29-4e50-a0d9-9918bf7497fe.json
+overture:a8ef59cc-54cb-4a26-aa08-73a8527cee65,overture:a8ef59cc-54cb-4a26-aa08-73a8527cee65,主区建筑 499,C,1,3.4,类型估算,,references/buildings/overture_a8ef59cc-54cb-4a26-aa08-73a8527cee65.json
+overture:2f45fcd8-f7ef-4282-abf3-17ade8d34781,overture:2f45fcd8-f7ef-4282-abf3-17ade8d34781,主区建筑 500,C,2,7.4,类型估算,,references/buildings/overture_2f45fcd8-f7ef-4282-abf3-17ade8d34781.json
+overture:fc2e99b5-0adc-45f5-b656-6036aefa9851,overture:fc2e99b5-0adc-45f5-b656-6036aefa9851,主区建筑 501,C,3,11.1,类型估算,,references/buildings/overture_fc2e99b5-0adc-45f5-b656-6036aefa9851.json
+overture:77196780-e2a0-4fc7-bb10-1e4ca152447d,overture:77196780-e2a0-4fc7-bb10-1e4ca152447d,主区建筑 502,C,3,11.1,类型估算,,references/buildings/overture_77196780-e2a0-4fc7-bb10-1e4ca152447d.json
+overture:e854e84a-4a19-4588-8c1d-408937fc682a,overture:e854e84a-4a19-4588-8c1d-408937fc682a,主区建筑 503,C,1,3.4,类型估算,,references/buildings/overture_e854e84a-4a19-4588-8c1d-408937fc682a.json
+overture:66e257b0-747e-485d-bd6c-5e45504ef8e8,overture:66e257b0-747e-485d-bd6c-5e45504ef8e8,主区建筑 504,C,2,7.4,类型估算,,references/buildings/overture_66e257b0-747e-485d-bd6c-5e45504ef8e8.json
+overture:44069673-c65d-4410-b415-312d37652ace,overture:44069673-c65d-4410-b415-312d37652ace,主区建筑 505,C,1,3.4,类型估算,,references/buildings/overture_44069673-c65d-4410-b415-312d37652ace.json
+overture:4aad2030-56b3-4c50-bd96-051a9c678a6d,overture:4aad2030-56b3-4c50-bd96-051a9c678a6d,主区建筑 506,C,2,7.4,类型估算,,references/buildings/overture_4aad2030-56b3-4c50-bd96-051a9c678a6d.json
+overture:e6061517-4010-45aa-89a1-4f109d071686,overture:e6061517-4010-45aa-89a1-4f109d071686,主区建筑 507,C,1,3.4,类型估算,,references/buildings/overture_e6061517-4010-45aa-89a1-4f109d071686.json
+overture:198279c3-a11e-47cd-869a-e403a2be7f7c,overture:198279c3-a11e-47cd-869a-e403a2be7f7c,主区建筑 508,C,2,7.4,类型估算,,references/buildings/overture_198279c3-a11e-47cd-869a-e403a2be7f7c.json
+overture:d5cdabd9-78ee-433f-be10-9a8c2f2b3f0a,overture:d5cdabd9-78ee-433f-be10-9a8c2f2b3f0a,主区建筑 509,C,3,11.1,类型估算,,references/buildings/overture_d5cdabd9-78ee-433f-be10-9a8c2f2b3f0a.json
+overture:eff45570-e221-46f3-9def-48227c9842ff,overture:eff45570-e221-46f3-9def-48227c9842ff,主区建筑 510,C,2,7.4,类型估算,,references/buildings/overture_eff45570-e221-46f3-9def-48227c9842ff.json
+overture:12125adc-5f3d-478e-a45b-77623c987aac,overture:12125adc-5f3d-478e-a45b-77623c987aac,主区建筑 511,C,2,7.4,类型估算,,references/buildings/overture_12125adc-5f3d-478e-a45b-77623c987aac.json
+overture:6b663905-64f5-44c0-ada7-a35300196d0c,overture:6b663905-64f5-44c0-ada7-a35300196d0c,主区建筑 512,C,3,11.1,类型估算,,references/buildings/overture_6b663905-64f5-44c0-ada7-a35300196d0c.json
+overture:0a6d6ef3-91b1-4801-a654-e20089b6b2b3,overture:0a6d6ef3-91b1-4801-a654-e20089b6b2b3,主区建筑 513,C,1,3.7,类型估算,,references/buildings/overture_0a6d6ef3-91b1-4801-a654-e20089b6b2b3.json
+overture:49bad219-dda5-43bc-89ba-8ed6736c0652,overture:49bad219-dda5-43bc-89ba-8ed6736c0652,主区建筑 514,C,2,7.4,类型估算,,references/buildings/overture_49bad219-dda5-43bc-89ba-8ed6736c0652.json
+overture:b2d2964d-6d13-4bd5-9139-ccd3f63dc5b0,overture:b2d2964d-6d13-4bd5-9139-ccd3f63dc5b0,主区建筑 515,C,1,3.4,类型估算,,references/buildings/overture_b2d2964d-6d13-4bd5-9139-ccd3f63dc5b0.json
+overture:8c104dd4-34cf-4479-abcb-2da3155aa318,overture:8c104dd4-34cf-4479-abcb-2da3155aa318,主区建筑 516,C,2,7.4,类型估算,,references/buildings/overture_8c104dd4-34cf-4479-abcb-2da3155aa318.json
+overture:be12c3bf-8557-48a1-a0e7-7530f6d1e8c2,overture:be12c3bf-8557-48a1-a0e7-7530f6d1e8c2,主区建筑 517,C,2,7.4,类型估算,,references/buildings/overture_be12c3bf-8557-48a1-a0e7-7530f6d1e8c2.json
+overture:1b3c5ac4-aa7d-4cc4-b86c-c0a8853c2626,overture:1b3c5ac4-aa7d-4cc4-b86c-c0a8853c2626,主区建筑 518,C,1,3.4,类型估算,,references/buildings/overture_1b3c5ac4-aa7d-4cc4-b86c-c0a8853c2626.json
+overture:c190679c-0a06-4aab-919b-dd1c3ff2acc5,overture:c190679c-0a06-4aab-919b-dd1c3ff2acc5,主区建筑 519,C,2,7.4,类型估算,,references/buildings/overture_c190679c-0a06-4aab-919b-dd1c3ff2acc5.json
+overture:0a6ddffe-53d2-4fc0-b2d9-6c969febb11b,overture:0a6ddffe-53d2-4fc0-b2d9-6c969febb11b,主区建筑 520,C,1,3.7,类型估算,,references/buildings/overture_0a6ddffe-53d2-4fc0-b2d9-6c969febb11b.json
+overture:6de51929-5cdc-4dc1-9dea-d98b036a8402,overture:6de51929-5cdc-4dc1-9dea-d98b036a8402,主区建筑 521,C,1,3.7,类型估算,,references/buildings/overture_6de51929-5cdc-4dc1-9dea-d98b036a8402.json
+overture:5b7e7993-d1d3-4212-80e2-043994b72676,overture:5b7e7993-d1d3-4212-80e2-043994b72676,主区建筑 522,C,3,11.1,类型估算,,references/buildings/overture_5b7e7993-d1d3-4212-80e2-043994b72676.json
+overture:f9bee6b2-118a-45e7-a27e-6eaaa9307fa4,overture:f9bee6b2-118a-45e7-a27e-6eaaa9307fa4,主区建筑 523,C,2,7.4,类型估算,,references/buildings/overture_f9bee6b2-118a-45e7-a27e-6eaaa9307fa4.json
+overture:1fd5f20b-34dd-4b19-9fee-a6583b7f7aaf,overture:1fd5f20b-34dd-4b19-9fee-a6583b7f7aaf,主区建筑 524,C,3,11.1,类型估算,,references/buildings/overture_1fd5f20b-34dd-4b19-9fee-a6583b7f7aaf.json
+overture:9bbd1b5d-df2e-4812-a8f7-ede879c51577,overture:9bbd1b5d-df2e-4812-a8f7-ede879c51577,主区建筑 525,C,1,3.4,类型估算,,references/buildings/overture_9bbd1b5d-df2e-4812-a8f7-ede879c51577.json
+overture:19040e2d-f8c1-457e-9338-e140bf475161,overture:19040e2d-f8c1-457e-9338-e140bf475161,主区建筑 526,C,1,3.7,类型估算,,references/buildings/overture_19040e2d-f8c1-457e-9338-e140bf475161.json
+overture:159fe46c-d2c5-47d5-9600-863f8bfd4f58,overture:159fe46c-d2c5-47d5-9600-863f8bfd4f58,主区建筑 527,C,3,11.1,类型估算,,references/buildings/overture_159fe46c-d2c5-47d5-9600-863f8bfd4f58.json
+overture:4f7e57fa-84b8-459e-a6f0-bd915ab26534,overture:4f7e57fa-84b8-459e-a6f0-bd915ab26534,主区建筑 528,C,2,7.4,类型估算,,references/buildings/overture_4f7e57fa-84b8-459e-a6f0-bd915ab26534.json
+overture:fd6dddb4-2255-466f-9c06-99b659d7eae7,overture:fd6dddb4-2255-466f-9c06-99b659d7eae7,主区建筑 529,C,2,7.4,类型估算,,references/buildings/overture_fd6dddb4-2255-466f-9c06-99b659d7eae7.json
+overture:084b49de-1f5d-4c48-afa7-3f70e2277f41,overture:084b49de-1f5d-4c48-afa7-3f70e2277f41,主区建筑 530,C,2,7.4,类型估算,,references/buildings/overture_084b49de-1f5d-4c48-afa7-3f70e2277f41.json
+overture:2ecc9946-97bb-4f64-9aeb-870496c14d3f,overture:2ecc9946-97bb-4f64-9aeb-870496c14d3f,主区建筑 531,C,2,7.4,类型估算,,references/buildings/overture_2ecc9946-97bb-4f64-9aeb-870496c14d3f.json
+overture:22bf2580-9fb5-44d2-becd-eb36d92b94ec,overture:22bf2580-9fb5-44d2-becd-eb36d92b94ec,主区建筑 532,C,1,3.4,类型估算,,references/buildings/overture_22bf2580-9fb5-44d2-becd-eb36d92b94ec.json
+overture:18a3933c-bb0d-4451-b39b-a95445bcd9ce,overture:18a3933c-bb0d-4451-b39b-a95445bcd9ce,主区建筑 533,C,1,3.7,类型估算,,references/buildings/overture_18a3933c-bb0d-4451-b39b-a95445bcd9ce.json
+overture:2c4c82a0-905e-4065-a9a9-3ac017db18f8,overture:2c4c82a0-905e-4065-a9a9-3ac017db18f8,主区建筑 534,C,1,3.4,类型估算,,references/buildings/overture_2c4c82a0-905e-4065-a9a9-3ac017db18f8.json
+overture:19d73889-8d5c-43f4-9866-1945e44eb90e,overture:19d73889-8d5c-43f4-9866-1945e44eb90e,主区建筑 535,C,1,3.4,类型估算,,references/buildings/overture_19d73889-8d5c-43f4-9866-1945e44eb90e.json
+overture:64f24945-413c-4257-a664-60ad17a19f4c,overture:64f24945-413c-4257-a664-60ad17a19f4c,主区建筑 536,C,1,3.4,类型估算,,references/buildings/overture_64f24945-413c-4257-a664-60ad17a19f4c.json
+overture:337b5751-2236-404f-b5c3-a21dc671f536,overture:337b5751-2236-404f-b5c3-a21dc671f536,主区建筑 537,C,1,3.4,类型估算,,references/buildings/overture_337b5751-2236-404f-b5c3-a21dc671f536.json
+overture:bc7e0056-24ff-4b0c-b05f-f30b686ffb72,overture:bc7e0056-24ff-4b0c-b05f-f30b686ffb72,主区建筑 538,C,1,3.4,类型估算,,references/buildings/overture_bc7e0056-24ff-4b0c-b05f-f30b686ffb72.json
+overture:37d087aa-2ab4-48e0-a5da-1d840f549d1d,overture:37d087aa-2ab4-48e0-a5da-1d840f549d1d,主区建筑 539,C,2,7.4,类型估算,,references/buildings/overture_37d087aa-2ab4-48e0-a5da-1d840f549d1d.json
+overture:d47fb8aa-6079-4308-a002-9f68e8167908,overture:d47fb8aa-6079-4308-a002-9f68e8167908,主区建筑 540,C,1,3.4,类型估算,,references/buildings/overture_d47fb8aa-6079-4308-a002-9f68e8167908.json
+overture:eae98ed1-8b55-475e-a114-dbdcfe8c49ee,overture:eae98ed1-8b55-475e-a114-dbdcfe8c49ee,主区建筑 541,C,1,3.7,类型估算,,references/buildings/overture_eae98ed1-8b55-475e-a114-dbdcfe8c49ee.json
+overture:72bc83a8-6cd6-49a7-ab75-4d7b633a5998,overture:72bc83a8-6cd6-49a7-ab75-4d7b633a5998,主区建筑 542,C,3,11.1,类型估算,,references/buildings/overture_72bc83a8-6cd6-49a7-ab75-4d7b633a5998.json
+overture:1c2ab58c-722d-4298-8bdd-7ceca5afc44f,overture:1c2ab58c-722d-4298-8bdd-7ceca5afc44f,主区建筑 543,C,2,7.4,类型估算,,references/buildings/overture_1c2ab58c-722d-4298-8bdd-7ceca5afc44f.json
+overture:ace3cbd4-5836-45af-a1e3-81ff8784f96b,overture:ace3cbd4-5836-45af-a1e3-81ff8784f96b,主区建筑 544,C,2,7.4,类型估算,,references/buildings/overture_ace3cbd4-5836-45af-a1e3-81ff8784f96b.json
+overture:6f3fe274-a761-4805-85f2-0c6c7c094ee9,overture:6f3fe274-a761-4805-85f2-0c6c7c094ee9,主区建筑 545,C,2,7.4,类型估算,,references/buildings/overture_6f3fe274-a761-4805-85f2-0c6c7c094ee9.json
+overture:b5b83226-b5e5-4756-b3f9-7d20cf0f9cca,overture:b5b83226-b5e5-4756-b3f9-7d20cf0f9cca,主区建筑 546,C,2,7.4,类型估算,,references/buildings/overture_b5b83226-b5e5-4756-b3f9-7d20cf0f9cca.json
+overture:5c3c91c7-d96b-44c9-8efd-685ad17997d0,overture:5c3c91c7-d96b-44c9-8efd-685ad17997d0,主区建筑 547,C,1,3.7,类型估算,,references/buildings/overture_5c3c91c7-d96b-44c9-8efd-685ad17997d0.json
+overture:2ca47abf-5a23-4ae6-95e4-71109d6d5077,overture:2ca47abf-5a23-4ae6-95e4-71109d6d5077,主区建筑 548,C,2,7.4,类型估算,,references/buildings/overture_2ca47abf-5a23-4ae6-95e4-71109d6d5077.json
+overture:a2721c96-1af5-45f4-ba6f-a534e2f7afcb,overture:a2721c96-1af5-45f4-ba6f-a534e2f7afcb,主区建筑 549,C,2,7.4,类型估算,,references/buildings/overture_a2721c96-1af5-45f4-ba6f-a534e2f7afcb.json
+overture:7d3a3cbf-2251-4c3c-95b1-4e94f866ee14,overture:7d3a3cbf-2251-4c3c-95b1-4e94f866ee14,主区建筑 550,C,1,3.7,类型估算,,references/buildings/overture_7d3a3cbf-2251-4c3c-95b1-4e94f866ee14.json
+overture:074632f9-5364-4876-941a-40ff019676c1,overture:074632f9-5364-4876-941a-40ff019676c1,主区建筑 551,C,1,3.4,类型估算,,references/buildings/overture_074632f9-5364-4876-941a-40ff019676c1.json
+overture:138caddd-475b-45b9-b67d-8e7a6af6cbe2,overture:138caddd-475b-45b9-b67d-8e7a6af6cbe2,主区建筑 552,C,1,3.7,类型估算,,references/buildings/overture_138caddd-475b-45b9-b67d-8e7a6af6cbe2.json
+overture:8966401f-ba01-46fa-a505-c6b640e3ea1a,overture:8966401f-ba01-46fa-a505-c6b640e3ea1a,主区建筑 553,C,1,3.4,类型估算,,references/buildings/overture_8966401f-ba01-46fa-a505-c6b640e3ea1a.json
+overture:1987d96b-5dc1-478d-8bfe-a1ad89806164,overture:1987d96b-5dc1-478d-8bfe-a1ad89806164,主区建筑 554,C,1,3.4,类型估算,,references/buildings/overture_1987d96b-5dc1-478d-8bfe-a1ad89806164.json
+overture:708671b8-2ccf-4688-8178-15b387038a84,overture:708671b8-2ccf-4688-8178-15b387038a84,主区建筑 555,C,1,3.4,类型估算,,references/buildings/overture_708671b8-2ccf-4688-8178-15b387038a84.json
+overture:9aac136d-b3ba-4d41-9d33-683ffc571696,overture:9aac136d-b3ba-4d41-9d33-683ffc571696,主区建筑 556,C,1,3.4,类型估算,,references/buildings/overture_9aac136d-b3ba-4d41-9d33-683ffc571696.json
+overture:14079493-0758-406e-96bb-3ce8e1afe0f2,overture:14079493-0758-406e-96bb-3ce8e1afe0f2,主区建筑 557,C,1,3.4,类型估算,,references/buildings/overture_14079493-0758-406e-96bb-3ce8e1afe0f2.json
+overture:289796c7-3479-440e-ba10-6655b6e59c01,overture:289796c7-3479-440e-ba10-6655b6e59c01,主区建筑 558,C,2,7.4,类型估算,,references/buildings/overture_289796c7-3479-440e-ba10-6655b6e59c01.json
+overture:0dd3d632-1e4a-4c5b-b170-ed98d481caf3,overture:0dd3d632-1e4a-4c5b-b170-ed98d481caf3,主区建筑 559,C,1,3.4,类型估算,,references/buildings/overture_0dd3d632-1e4a-4c5b-b170-ed98d481caf3.json
+overture:59964414-6927-435f-b9a7-29c46a983e51,overture:59964414-6927-435f-b9a7-29c46a983e51,主区建筑 560,C,1,3.4,类型估算,,references/buildings/overture_59964414-6927-435f-b9a7-29c46a983e51.json
+overture:b11e9bbf-8697-4310-a03f-e7f8ee57848c,overture:b11e9bbf-8697-4310-a03f-e7f8ee57848c,主区建筑 561,C,2,7.4,类型估算,,references/buildings/overture_b11e9bbf-8697-4310-a03f-e7f8ee57848c.json
+overture:e7a2fee8-878d-4b56-8cb3-92a85b021feb,overture:e7a2fee8-878d-4b56-8cb3-92a85b021feb,主区建筑 562,C,1,3.4,类型估算,,references/buildings/overture_e7a2fee8-878d-4b56-8cb3-92a85b021feb.json
+overture:9a472efd-f767-479d-8ed6-ba11e585c4dc,overture:9a472efd-f767-479d-8ed6-ba11e585c4dc,主区建筑 563,C,1,3.4,类型估算,,references/buildings/overture_9a472efd-f767-479d-8ed6-ba11e585c4dc.json
+overture:e4a460b2-3351-42ce-a2e5-de4e61346768,overture:e4a460b2-3351-42ce-a2e5-de4e61346768,主区建筑 564,C,1,3.7,类型估算,,references/buildings/overture_e4a460b2-3351-42ce-a2e5-de4e61346768.json
+overture:72cb23ec-fb81-42c6-bc56-40e3ea2af492,overture:72cb23ec-fb81-42c6-bc56-40e3ea2af492,主区建筑 565,C,1,3.4,类型估算,,references/buildings/overture_72cb23ec-fb81-42c6-bc56-40e3ea2af492.json
+overture:de34ebe1-ba75-4c66-b94d-b98c2fc2fb48,overture:de34ebe1-ba75-4c66-b94d-b98c2fc2fb48,主区建筑 566,C,1,3.4,类型估算,,references/buildings/overture_de34ebe1-ba75-4c66-b94d-b98c2fc2fb48.json
+overture:ca4948b7-faa0-4088-a560-d3c49a93c4f2,overture:ca4948b7-faa0-4088-a560-d3c49a93c4f2,主区建筑 567,C,2,7.4,类型估算,,references/buildings/overture_ca4948b7-faa0-4088-a560-d3c49a93c4f2.json
+overture:eb1a5d0e-b6af-4fbd-86dd-77390963c7e6,overture:eb1a5d0e-b6af-4fbd-86dd-77390963c7e6,主区建筑 568,C,1,3.4,类型估算,,references/buildings/overture_eb1a5d0e-b6af-4fbd-86dd-77390963c7e6.json
+overture:64d21d11-b68f-450b-a091-2dce1413a9a5,overture:64d21d11-b68f-450b-a091-2dce1413a9a5,主区建筑 569,C,2,7.4,类型估算,,references/buildings/overture_64d21d11-b68f-450b-a091-2dce1413a9a5.json
+overture:21fa6da3-4f23-4df8-b129-240acf72f1cd,overture:21fa6da3-4f23-4df8-b129-240acf72f1cd,主区建筑 570,C,1,3.4,类型估算,,references/buildings/overture_21fa6da3-4f23-4df8-b129-240acf72f1cd.json
+overture:0cdfef38-fe6c-4895-b96b-f7d470f29cde,overture:0cdfef38-fe6c-4895-b96b-f7d470f29cde,主区建筑 571,C,1,3.4,类型估算,,references/buildings/overture_0cdfef38-fe6c-4895-b96b-f7d470f29cde.json
+overture:d984460e-2846-4c7a-924d-b20d2c86c48a,overture:d984460e-2846-4c7a-924d-b20d2c86c48a,主区建筑 572,C,1,3.4,类型估算,,references/buildings/overture_d984460e-2846-4c7a-924d-b20d2c86c48a.json
+overture:da3cc760-42a7-46b0-a9a7-dc5fa880da74,overture:da3cc760-42a7-46b0-a9a7-dc5fa880da74,主区建筑 573,C,1,3.4,类型估算,,references/buildings/overture_da3cc760-42a7-46b0-a9a7-dc5fa880da74.json
+overture:a26dc988-165e-40df-98b4-f466ddec7afc,overture:a26dc988-165e-40df-98b4-f466ddec7afc,主区建筑 574,C,1,3.4,类型估算,,references/buildings/overture_a26dc988-165e-40df-98b4-f466ddec7afc.json
+overture:bdce20a9-dd29-44ca-a313-2dfb28cffbc9,overture:bdce20a9-dd29-44ca-a313-2dfb28cffbc9,主区建筑 575,C,2,7.4,类型估算,,references/buildings/overture_bdce20a9-dd29-44ca-a313-2dfb28cffbc9.json
+overture:09300455-f37c-4178-bb40-80b3381ce55e,overture:09300455-f37c-4178-bb40-80b3381ce55e,主区建筑 576,C,3,11.1,类型估算,,references/buildings/overture_09300455-f37c-4178-bb40-80b3381ce55e.json
+overture:bc28746d-10b4-40eb-a90f-2e2417823c9c,overture:bc28746d-10b4-40eb-a90f-2e2417823c9c,主区建筑 577,C,1,3.4,类型估算,,references/buildings/overture_bc28746d-10b4-40eb-a90f-2e2417823c9c.json
+overture:5136d7d0-ed78-4950-a84d-b581ce083e49,overture:5136d7d0-ed78-4950-a84d-b581ce083e49,主区建筑 578,C,1,3.4,类型估算,,references/buildings/overture_5136d7d0-ed78-4950-a84d-b581ce083e49.json
+overture:ed80c159-96e7-4620-b0a3-b8c288b0f15d,overture:ed80c159-96e7-4620-b0a3-b8c288b0f15d,主区建筑 579,C,2,7.4,类型估算,,references/buildings/overture_ed80c159-96e7-4620-b0a3-b8c288b0f15d.json
+overture:775fc0ca-63d2-4580-be8e-58536f93f4c5,overture:775fc0ca-63d2-4580-be8e-58536f93f4c5,主区建筑 580,C,1,3.4,类型估算,,references/buildings/overture_775fc0ca-63d2-4580-be8e-58536f93f4c5.json
+overture:f2d81485-e80f-4d59-9203-023ec365b84c,overture:f2d81485-e80f-4d59-9203-023ec365b84c,主区建筑 581,C,2,7.4,类型估算,,references/buildings/overture_f2d81485-e80f-4d59-9203-023ec365b84c.json
+overture:583da961-7550-4a1e-b576-5f5177ee8a6c,overture:583da961-7550-4a1e-b576-5f5177ee8a6c,主区建筑 582,C,1,3.4,类型估算,,references/buildings/overture_583da961-7550-4a1e-b576-5f5177ee8a6c.json
+overture:b86f9e95-f68b-49c4-b6df-71b4898c47bd,overture:b86f9e95-f68b-49c4-b6df-71b4898c47bd,主区建筑 583,C,1,3.4,类型估算,,references/buildings/overture_b86f9e95-f68b-49c4-b6df-71b4898c47bd.json
+overture:02d55a0d-7e56-4985-95d4-c02fc0309e78,overture:02d55a0d-7e56-4985-95d4-c02fc0309e78,主区建筑 584,C,1,3.4,类型估算,,references/buildings/overture_02d55a0d-7e56-4985-95d4-c02fc0309e78.json
+overture:4bc06366-cb77-440b-9910-88d487f8b19e,overture:4bc06366-cb77-440b-9910-88d487f8b19e,主区建筑 585,C,1,3.7,类型估算,,references/buildings/overture_4bc06366-cb77-440b-9910-88d487f8b19e.json
+overture:3f350ea8-14ff-49cb-b1d8-eddabf04884a,overture:3f350ea8-14ff-49cb-b1d8-eddabf04884a,主区建筑 586,C,2,7.4,类型估算,,references/buildings/overture_3f350ea8-14ff-49cb-b1d8-eddabf04884a.json
+overture:da88fbc8-0330-4e33-98d6-b809e77bae83,overture:da88fbc8-0330-4e33-98d6-b809e77bae83,主区建筑 587,C,1,3.4,类型估算,,references/buildings/overture_da88fbc8-0330-4e33-98d6-b809e77bae83.json
+overture:632be147-005a-40b8-a8cc-fc456f8cff0e,overture:632be147-005a-40b8-a8cc-fc456f8cff0e,主区建筑 588,C,2,7.4,类型估算,,references/buildings/overture_632be147-005a-40b8-a8cc-fc456f8cff0e.json
+overture:4a193606-ce9f-42fc-9c21-060b7bd5546a,overture:4a193606-ce9f-42fc-9c21-060b7bd5546a,主区建筑 589,C,3,11.1,类型估算,,references/buildings/overture_4a193606-ce9f-42fc-9c21-060b7bd5546a.json
+overture:252be816-0259-4f22-8039-09d145910ebb,overture:252be816-0259-4f22-8039-09d145910ebb,主区建筑 590,C,1,3.4,类型估算,,references/buildings/overture_252be816-0259-4f22-8039-09d145910ebb.json
+overture:e820c7db-8adc-4d4a-856f-9c1750633b08,overture:e820c7db-8adc-4d4a-856f-9c1750633b08,主区建筑 591,C,1,3.4,类型估算,,references/buildings/overture_e820c7db-8adc-4d4a-856f-9c1750633b08.json
+overture:4b42af4c-587f-450b-ada9-31d100fbb73c,overture:4b42af4c-587f-450b-ada9-31d100fbb73c,主区建筑 592,C,1,3.4,类型估算,,references/buildings/overture_4b42af4c-587f-450b-ada9-31d100fbb73c.json
+overture:dad80732-6f0b-4807-b484-75989cb1ffda,overture:dad80732-6f0b-4807-b484-75989cb1ffda,主区建筑 593,C,2,7.4,类型估算,,references/buildings/overture_dad80732-6f0b-4807-b484-75989cb1ffda.json
+overture:cc4f8188-dfb4-4212-9000-1fdef0035769,overture:cc4f8188-dfb4-4212-9000-1fdef0035769,主区建筑 594,C,1,3.4,类型估算,,references/buildings/overture_cc4f8188-dfb4-4212-9000-1fdef0035769.json
+overture:b57cee91-1c43-4ea2-889c-6e3a8299cc03,overture:b57cee91-1c43-4ea2-889c-6e3a8299cc03,主区建筑 595,C,1,3.4,类型估算,,references/buildings/overture_b57cee91-1c43-4ea2-889c-6e3a8299cc03.json
+overture:98c59440-ad41-499b-b880-51f356296ce8,overture:98c59440-ad41-499b-b880-51f356296ce8,主区建筑 596,C,3,11.1,类型估算,,references/buildings/overture_98c59440-ad41-499b-b880-51f356296ce8.json
+overture:3f53edd9-b665-465f-8c2a-6c1fdaaa791d,overture:3f53edd9-b665-465f-8c2a-6c1fdaaa791d,主区建筑 597,C,1,3.7,类型估算,,references/buildings/overture_3f53edd9-b665-465f-8c2a-6c1fdaaa791d.json
+overture:23f8848d-051f-4faa-b903-46f892b00e74,overture:23f8848d-051f-4faa-b903-46f892b00e74,六一建筑 598,C,3,11.1,类型估算,,references/buildings/overture_23f8848d-051f-4faa-b903-46f892b00e74.json
+overture:7dd3a006-a9f5-4c33-a5f4-5f476a58c647,overture:7dd3a006-a9f5-4c33-a5f4-5f476a58c647,主区建筑 599,C,2,7.4,类型估算,,references/buildings/overture_7dd3a006-a9f5-4c33-a5f4-5f476a58c647.json
+overture:dd86df6a-f3e7-41cf-a748-9a55ea1633e1,overture:dd86df6a-f3e7-41cf-a748-9a55ea1633e1,主区建筑 600,C,1,3.4,类型估算,,references/buildings/overture_dd86df6a-f3e7-41cf-a748-9a55ea1633e1.json
+overture:f41e2f2a-11f9-444c-8f63-56de611f99ea,overture:f41e2f2a-11f9-444c-8f63-56de611f99ea,主区建筑 601,C,2,7.4,类型估算,,references/buildings/overture_f41e2f2a-11f9-444c-8f63-56de611f99ea.json
+overture:d5c377be-9e5b-4265-a0e1-194a454638cf,overture:d5c377be-9e5b-4265-a0e1-194a454638cf,主区建筑 602,C,2,7.4,类型估算,,references/buildings/overture_d5c377be-9e5b-4265-a0e1-194a454638cf.json
+overture:e9cc8a3c-c625-4831-a9d6-66e47158c8be,overture:e9cc8a3c-c625-4831-a9d6-66e47158c8be,主区建筑 603,C,1,3.7,类型估算,,references/buildings/overture_e9cc8a3c-c625-4831-a9d6-66e47158c8be.json
+overture:028cda9d-75b9-4870-9f88-d160820f28e8,overture:028cda9d-75b9-4870-9f88-d160820f28e8,主区建筑 604,C,2,7.4,类型估算,,references/buildings/overture_028cda9d-75b9-4870-9f88-d160820f28e8.json
+overture:ad2bbd19-33fa-4443-823d-d3de25b7d93e,overture:ad2bbd19-33fa-4443-823d-d3de25b7d93e,主区建筑 605,C,1,3.7,类型估算,,references/buildings/overture_ad2bbd19-33fa-4443-823d-d3de25b7d93e.json
+overture:6f5f781d-20ab-42ba-a897-827c5e512da3,overture:6f5f781d-20ab-42ba-a897-827c5e512da3,主区建筑 606,C,1,3.7,类型估算,,references/buildings/overture_6f5f781d-20ab-42ba-a897-827c5e512da3.json
+overture:08c810a7-4f70-4d85-8910-cf07c4a1272b,overture:08c810a7-4f70-4d85-8910-cf07c4a1272b,主区建筑 607,C,1,3.4,类型估算,,references/buildings/overture_08c810a7-4f70-4d85-8910-cf07c4a1272b.json
+overture:61ae0720-df21-47ea-a7bd-b8520b16bac0,overture:61ae0720-df21-47ea-a7bd-b8520b16bac0,主区建筑 608,C,1,3.7,类型估算,,references/buildings/overture_61ae0720-df21-47ea-a7bd-b8520b16bac0.json
+overture:2d4ecc4d-d7ac-4e02-bb18-559c763fd016,overture:2d4ecc4d-d7ac-4e02-bb18-559c763fd016,主区建筑 609,C,2,7.4,类型估算,,references/buildings/overture_2d4ecc4d-d7ac-4e02-bb18-559c763fd016.json
+overture:1e8355cf-7fb8-4177-8ed1-e58cb67e2445,overture:1e8355cf-7fb8-4177-8ed1-e58cb67e2445,主区建筑 610,C,2,7.4,类型估算,,references/buildings/overture_1e8355cf-7fb8-4177-8ed1-e58cb67e2445.json
+overture:6a131fda-5832-400d-8a4e-62b1b806d7d2,overture:6a131fda-5832-400d-8a4e-62b1b806d7d2,主区建筑 611,C,2,7.4,类型估算,,references/buildings/overture_6a131fda-5832-400d-8a4e-62b1b806d7d2.json
+overture:40d97906-6a6d-40fe-b267-f8ab079342e0,overture:40d97906-6a6d-40fe-b267-f8ab079342e0,主区建筑 612,C,1,3.4,类型估算,,references/buildings/overture_40d97906-6a6d-40fe-b267-f8ab079342e0.json
+overture:a5181c33-b76e-4c22-80ab-71ac3dc49145,overture:a5181c33-b76e-4c22-80ab-71ac3dc49145,主区建筑 613,C,1,3.7,类型估算,,references/buildings/overture_a5181c33-b76e-4c22-80ab-71ac3dc49145.json
+overture:15afcf71-5bf7-461f-be7c-a3f83b49067c,overture:15afcf71-5bf7-461f-be7c-a3f83b49067c,主区建筑 614,C,2,7.4,类型估算,,references/buildings/overture_15afcf71-5bf7-461f-be7c-a3f83b49067c.json
+overture:e2935051-b2cf-4417-9edb-a34af787f3aa,overture:e2935051-b2cf-4417-9edb-a34af787f3aa,主区建筑 615,C,2,7.4,类型估算,,references/buildings/overture_e2935051-b2cf-4417-9edb-a34af787f3aa.json
+overture:d9b77ef5-9512-424f-ae86-9f44d77b4494,overture:d9b77ef5-9512-424f-ae86-9f44d77b4494,主区建筑 616,C,3,11.1,类型估算,,references/buildings/overture_d9b77ef5-9512-424f-ae86-9f44d77b4494.json
+overture:65c91f79-29a3-49a9-ad48-a0cf54c62723,overture:65c91f79-29a3-49a9-ad48-a0cf54c62723,主区建筑 617,C,2,7.4,类型估算,,references/buildings/overture_65c91f79-29a3-49a9-ad48-a0cf54c62723.json
+overture:ffb073c6-aa14-41e9-b909-b8464d8771be,overture:ffb073c6-aa14-41e9-b909-b8464d8771be,主区建筑 618,C,2,7.4,类型估算,,references/buildings/overture_ffb073c6-aa14-41e9-b909-b8464d8771be.json
+overture:2aef3528-3830-44a4-9a96-996cc7ab3b26,overture:2aef3528-3830-44a4-9a96-996cc7ab3b26,主区建筑 619,C,3,11.1,类型估算,,references/buildings/overture_2aef3528-3830-44a4-9a96-996cc7ab3b26.json
+overture:ca606957-d995-4c97-8ded-311d79e01405,overture:ca606957-d995-4c97-8ded-311d79e01405,主区建筑 620,C,5,18.5,类型估算,,references/buildings/overture_ca606957-d995-4c97-8ded-311d79e01405.json
+overture:0551c615-953d-4c43-b7f4-970c13e798a7,overture:0551c615-953d-4c43-b7f4-970c13e798a7,主区建筑 621,C,5,18.5,类型估算,,references/buildings/overture_0551c615-953d-4c43-b7f4-970c13e798a7.json
+overture:b9203500-dddb-4040-878c-343eed503887,overture:b9203500-dddb-4040-878c-343eed503887,六一建筑 622,C,1,3.7,类型估算,,references/buildings/overture_b9203500-dddb-4040-878c-343eed503887.json
+overture:b5db98fd-5ff4-4f73-a903-9dd04d2cda2a,overture:b5db98fd-5ff4-4f73-a903-9dd04d2cda2a,六一建筑 623,C,3,11.1,类型估算,,references/buildings/overture_b5db98fd-5ff4-4f73-a903-9dd04d2cda2a.json
+overture:78f6ace2-d4ea-4296-9f20-c6507e815241,overture:78f6ace2-d4ea-4296-9f20-c6507e815241,启林建筑 624,C,2,7.4,类型估算,,references/buildings/overture_78f6ace2-d4ea-4296-9f20-c6507e815241.json
+overture:e5d7a6e0-5c19-483e-8f1f-313f560a2535,overture:e5d7a6e0-5c19-483e-8f1f-313f560a2535,启林建筑 625,C,2,7.4,类型估算,,references/buildings/overture_e5d7a6e0-5c19-483e-8f1f-313f560a2535.json
+overture:498dcbf1-8148-48e1-b071-4ce3cb775ea3,overture:498dcbf1-8148-48e1-b071-4ce3cb775ea3,启林建筑 626,C,2,7.4,类型估算,,references/buildings/overture_498dcbf1-8148-48e1-b071-4ce3cb775ea3.json
+overture:e59f285e-cffa-4c35-b814-dc754b38a1db,overture:e59f285e-cffa-4c35-b814-dc754b38a1db,启林建筑 627,C,1,3.7,类型估算,,references/buildings/overture_e59f285e-cffa-4c35-b814-dc754b38a1db.json
+overture:a5f1b9b9-de6a-4355-afa8-64075dcf4380,overture:a5f1b9b9-de6a-4355-afa8-64075dcf4380,启林建筑 628,C,1,3.7,类型估算,,references/buildings/overture_a5f1b9b9-de6a-4355-afa8-64075dcf4380.json
+overture:42fa7d33-6df2-495d-b614-e8bb72907600,overture:42fa7d33-6df2-495d-b614-e8bb72907600,启林建筑 629,C,1,3.7,类型估算,,references/buildings/overture_42fa7d33-6df2-495d-b614-e8bb72907600.json
+overture:7270daa9-73fb-48b4-82d5-1395d550198b,overture:7270daa9-73fb-48b4-82d5-1395d550198b,启林建筑 630,C,1,3.7,类型估算,,references/buildings/overture_7270daa9-73fb-48b4-82d5-1395d550198b.json
+overture:c969bfde-2c94-47bd-90c3-56515b6c9ea8,overture:c969bfde-2c94-47bd-90c3-56515b6c9ea8,启林建筑 631,C,2,7.4,类型估算,,references/buildings/overture_c969bfde-2c94-47bd-90c3-56515b6c9ea8.json
+overture:b834a72a-1bd7-44e8-9f8e-330c95656d3f,overture:b834a72a-1bd7-44e8-9f8e-330c95656d3f,启林建筑 632,C,3,11.1,类型估算,,references/buildings/overture_b834a72a-1bd7-44e8-9f8e-330c95656d3f.json
+overture:15f0e6f7-bc2d-4ab1-b4b6-cb57b72991d4,overture:15f0e6f7-bc2d-4ab1-b4b6-cb57b72991d4,启林建筑 633,C,1,3.7,类型估算,,references/buildings/overture_15f0e6f7-bc2d-4ab1-b4b6-cb57b72991d4.json
+overture:b6c02c7f-8727-45de-a629-c4a9afc96614,overture:b6c02c7f-8727-45de-a629-c4a9afc96614,启林建筑 634,C,1,3.4,类型估算,,references/buildings/overture_b6c02c7f-8727-45de-a629-c4a9afc96614.json
+overture:ac46f4fb-fa85-4223-972d-f16e5c363634,overture:ac46f4fb-fa85-4223-972d-f16e5c363634,启林建筑 635,C,2,7.4,类型估算,照片显示门前空场，暂不拉伸,references/buildings/overture_ac46f4fb-fa85-4223-972d-f16e5c363634.json
+overture:05c387c1-1183-4a4e-ad51-6509ea7b78ca,overture:05c387c1-1183-4a4e-ad51-6509ea7b78ca,启林建筑 636,C,3,11.1,类型估算,,references/buildings/overture_05c387c1-1183-4a4e-ad51-6509ea7b78ca.json
+overture:bb4b33d0-363d-4f58-85f3-a6c3beedb009,overture:bb4b33d0-363d-4f58-85f3-a6c3beedb009,启林建筑 637,C,2,7.4,类型估算,,references/buildings/overture_bb4b33d0-363d-4f58-85f3-a6c3beedb009.json
+overture:d4e93c5a-636c-4470-bf25-f623c97b2cd5,overture:d4e93c5a-636c-4470-bf25-f623c97b2cd5,启林建筑 638,C,1,3.4,类型估算,照片显示门前空场，暂不拉伸,references/buildings/overture_d4e93c5a-636c-4470-bf25-f623c97b2cd5.json
+overture:9dd6466f-1935-4099-b3ad-48dade069ee1,overture:9dd6466f-1935-4099-b3ad-48dade069ee1,启林建筑 639,C,2,7.4,类型估算,照片显示门前空场，暂不拉伸,references/buildings/overture_9dd6466f-1935-4099-b3ad-48dade069ee1.json
+overture:971c31cf-2bce-4e0f-a66f-359b85ced3a9,overture:971c31cf-2bce-4e0f-a66f-359b85ced3a9,启林建筑 640,C,2,7.4,类型估算,,references/buildings/overture_971c31cf-2bce-4e0f-a66f-359b85ced3a9.json
+overture:fec4cb29-49ae-4570-8c5c-303ccf913bb8,overture:fec4cb29-49ae-4570-8c5c-303ccf913bb8,启林建筑 641,C,1,3.4,类型估算,,references/buildings/overture_fec4cb29-49ae-4570-8c5c-303ccf913bb8.json
+overture:f04c788a-ef74-4b33-9457-ba451293b909,overture:f04c788a-ef74-4b33-9457-ba451293b909,启林建筑 642,C,1,3.7,类型估算,,references/buildings/overture_f04c788a-ef74-4b33-9457-ba451293b909.json
+overture:bbd3f026-f333-4cb4-8877-5e0d51a311f2,overture:bbd3f026-f333-4cb4-8877-5e0d51a311f2,启林建筑 643,C,1,3.4,类型估算,,references/buildings/overture_bbd3f026-f333-4cb4-8877-5e0d51a311f2.json
+overture:7530ff06-7f58-40b0-bbda-ff6b62bf77e5,overture:7530ff06-7f58-40b0-bbda-ff6b62bf77e5,启林建筑 644,C,1,3.4,类型估算,,references/buildings/overture_7530ff06-7f58-40b0-bbda-ff6b62bf77e5.json
+overture:48a20d70-8c93-48e5-aa1a-13460a8b18f2,overture:48a20d70-8c93-48e5-aa1a-13460a8b18f2,启林建筑 645,C,1,3.4,类型估算,,references/buildings/overture_48a20d70-8c93-48e5-aa1a-13460a8b18f2.json
+overture:d0cec449-2238-4103-9ef2-f67b98411e88,overture:d0cec449-2238-4103-9ef2-f67b98411e88,启林建筑 646,C,2,7.4,类型估算,,references/buildings/overture_d0cec449-2238-4103-9ef2-f67b98411e88.json
+overture:4899f74b-b5a7-4000-86ce-dd5602647250,overture:4899f74b-b5a7-4000-86ce-dd5602647250,启林建筑 647,C,3,11.1,类型估算,,references/buildings/overture_4899f74b-b5a7-4000-86ce-dd5602647250.json
+overture:3a38b435-1bee-4f9d-ab57-83240b92f800,overture:3a38b435-1bee-4f9d-ab57-83240b92f800,启林建筑 648,C,1,3.4,类型估算,,references/buildings/overture_3a38b435-1bee-4f9d-ab57-83240b92f800.json
+overture:b23a3638-606a-4e08-9d52-36f328d1204f,overture:b23a3638-606a-4e08-9d52-36f328d1204f,启林建筑 649,C,2,7.4,类型估算,,references/buildings/overture_b23a3638-606a-4e08-9d52-36f328d1204f.json
+overture:5c9387b3-3970-4786-9762-63837df916c5,overture:5c9387b3-3970-4786-9762-63837df916c5,启林建筑 650,C,1,3.4,类型估算,,references/buildings/overture_5c9387b3-3970-4786-9762-63837df916c5.json
+overture:6877e1e7-7b06-4d38-9f3a-920cd9dfb79a,overture:6877e1e7-7b06-4d38-9f3a-920cd9dfb79a,启林建筑 651,C,2,7.4,类型估算,,references/buildings/overture_6877e1e7-7b06-4d38-9f3a-920cd9dfb79a.json
+overture:3fe2f774-835b-4f4f-931e-7e714596c9d0,overture:3fe2f774-835b-4f4f-931e-7e714596c9d0,启林建筑 652,C,1,3.4,类型估算,,references/buildings/overture_3fe2f774-835b-4f4f-931e-7e714596c9d0.json
+overture:b48106d5-e445-40b6-8133-179878b3c403,overture:b48106d5-e445-40b6-8133-179878b3c403,启林建筑 653,C,1,3.4,类型估算,,references/buildings/overture_b48106d5-e445-40b6-8133-179878b3c403.json
+overture:d95d7a49-d722-4b64-8ddb-03170359b61c,overture:d95d7a49-d722-4b64-8ddb-03170359b61c,启林建筑 654,C,1,3.7,类型估算,,references/buildings/overture_d95d7a49-d722-4b64-8ddb-03170359b61c.json
+overture:295e81c3-0abd-4848-915e-2fd0d58d34b2,overture:295e81c3-0abd-4848-915e-2fd0d58d34b2,启林建筑 655,C,2,7.4,类型估算,,references/buildings/overture_295e81c3-0abd-4848-915e-2fd0d58d34b2.json
+overture:6d3d8646-592b-4d86-947f-7de2d5769ede,overture:6d3d8646-592b-4d86-947f-7de2d5769ede,启林建筑 656,C,3,11.1,类型估算,,references/buildings/overture_6d3d8646-592b-4d86-947f-7de2d5769ede.json
+overture:28f3f6ee-c216-48a9-9f19-67d8784c6603,overture:28f3f6ee-c216-48a9-9f19-67d8784c6603,启林建筑 657,C,2,7.4,类型估算,,references/buildings/overture_28f3f6ee-c216-48a9-9f19-67d8784c6603.json
+overture:ac9ae930-977a-419a-8248-9fdb9f3f65a3,overture:ac9ae930-977a-419a-8248-9fdb9f3f65a3,启林建筑 658,C,2,7.4,类型估算,,references/buildings/overture_ac9ae930-977a-419a-8248-9fdb9f3f65a3.json
+overture:8d7a6080-74ec-46a5-a480-f09fe025eb5f,overture:8d7a6080-74ec-46a5-a480-f09fe025eb5f,启林建筑 659,C,3,11.1,类型估算,,references/buildings/overture_8d7a6080-74ec-46a5-a480-f09fe025eb5f.json
+overture:7ad543a5-d58a-4fe7-a0e2-4aa5e0de6e0f,overture:7ad543a5-d58a-4fe7-a0e2-4aa5e0de6e0f,启林建筑 660,C,1,3.4,类型估算,,references/buildings/overture_7ad543a5-d58a-4fe7-a0e2-4aa5e0de6e0f.json
+overture:ce5b8e7c-2fca-4d9a-b652-69cd80d43e65,overture:ce5b8e7c-2fca-4d9a-b652-69cd80d43e65,启林建筑 661,C,1,3.4,类型估算,,references/buildings/overture_ce5b8e7c-2fca-4d9a-b652-69cd80d43e65.json
+overture:6f17377f-f6ac-44d9-8d6e-0df43bf28a02,overture:6f17377f-f6ac-44d9-8d6e-0df43bf28a02,启林建筑 662,C,1,3.4,类型估算,,references/buildings/overture_6f17377f-f6ac-44d9-8d6e-0df43bf28a02.json
+overture:1b643b3d-a26c-4d41-968b-fbe4767da72c,overture:1b643b3d-a26c-4d41-968b-fbe4767da72c,启林建筑 663,C,2,7.4,类型估算,,references/buildings/overture_1b643b3d-a26c-4d41-968b-fbe4767da72c.json
+overture:f0730507-84f0-43d1-b313-f616fa8a74bd,overture:f0730507-84f0-43d1-b313-f616fa8a74bd,启林建筑 664,C,1,3.4,类型估算,,references/buildings/overture_f0730507-84f0-43d1-b313-f616fa8a74bd.json
+overture:79ab7aa3-7151-4550-8be7-991c39e99541,overture:79ab7aa3-7151-4550-8be7-991c39e99541,启林建筑 665,C,2,7.4,类型估算,,references/buildings/overture_79ab7aa3-7151-4550-8be7-991c39e99541.json
+overture:0b325c5d-cb93-407f-b3c8-951fcfca4bee,overture:0b325c5d-cb93-407f-b3c8-951fcfca4bee,启林建筑 666,C,1,3.7,类型估算,,references/buildings/overture_0b325c5d-cb93-407f-b3c8-951fcfca4bee.json
+overture:a0bf9e15-24ed-4051-a695-bb69fb068141,overture:a0bf9e15-24ed-4051-a695-bb69fb068141,启林建筑 667,C,1,3.4,类型估算,,references/buildings/overture_a0bf9e15-24ed-4051-a695-bb69fb068141.json
+overture:89a64339-f053-49e9-880b-0cff5b97942d,overture:89a64339-f053-49e9-880b-0cff5b97942d,泰山建筑 668,C,1,3.4,类型估算,,references/buildings/overture_89a64339-f053-49e9-880b-0cff5b97942d.json
+overture:abb983b1-5c31-48a5-b951-0f0d1f425884,overture:abb983b1-5c31-48a5-b951-0f0d1f425884,泰山建筑 669,C,1,3.4,类型估算,,references/buildings/overture_abb983b1-5c31-48a5-b951-0f0d1f425884.json
+osm:node:4540665445,4540665445,稻香园饭堂,C,2,9.5,照片和形态估算,,references/buildings/osm_node_4540665445.json
+mark:southgate,southgate,南门牌坊,C,,,,,references/buildings/mark_southgate.json
+mark:westgate,westgate,西南门,C,,,,,references/buildings/mark_westgate.json
+mark:clock,clock,泰山钟楼,C,,,,,references/buildings/mark_clock.json
+mark:bull,bull,力耕不息 · 铜牛,C,,,,,references/buildings/mark_bull.json
+mark:bell,bell,钟亭,C,,,,,references/buildings/mark_bell.json
+mark:lawn,lawn,稻香草海,C,,,,,references/buildings/mark_lawn.json
+mark:poyang,poyang,鄱阳湖,C,,,,,references/buildings/mark_poyang.json
+mark:ningyin,ningyin,宁荫湖,C,,,,,references/buildings/mark_ningyin.json
+mark:hongze,hongze,洪泽湖,C,,,,,references/buildings/mark_hongze.json
+mark:zhaoyang,zhaoyang,昭阳湖,C,,,,,references/buildings/mark_zhaoyang.json
+mark:xihu,xihu,西湖,C,,,,,references/buildings/mark_xihu.json
+mark:arboretum,arboretum,树木园,C,,,,,references/buildings/mark_arboretum.json
+mark:nursery,nursery,实验苗圃,C,,,,,references/buildings/mark_nursery.json
+mark:huashan,huashan,华山运动场,C,,,,,references/buildings/mark_huashan.json
+mark:liuyi,liuyi,六一运动场,C,,,,,references/buildings/mark_liuyi.json
+mark:taishan,taishan,泰山运动场,C,,,,,references/buildings/mark_taishan.json
+mark:qilin,qilin,启林南运动场,C,,,,,references/buildings/mark_qilin.json
+mark:linfeng,linfeng,林风亭,C,,,,,references/buildings/mark_linfeng.json
+mark:solarterms,solarterms,二十四节气广场,C,,,,,references/buildings/mark_solarterms.json
+mark:lionfountain,lionfountain,狮头喷水池,C,,,,,references/buildings/mark_lionfountain.json
+mark:nonglin,nonglin,农林讲习所门楼,C,,,,,references/buildings/mark_nonglin.json
+mark:qilinfield,qilinfield,启林北试验田,C,,,,,references/buildings/mark_qilinfield.json
+mark:zijing,zijing,紫荆桥,C,,,,,references/buildings/mark_zijing.json
+mark:s4,s4,华南快速高架段,C,,,,,references/buildings/mark_s4.json
+mark:canopy,canopy,树木园林荫径,C,,,,,references/buildings/mark_canopy.json
+mark:bauhinia,bauhinia,行政楼前紫荆林,C,,,,,references/buildings/mark_bauhinia.json

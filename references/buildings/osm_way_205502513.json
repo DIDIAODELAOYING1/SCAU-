@@ -1,0 +1,187 @@
+{
+  "sid": "osm:way:205502513",
+  "key": "205502513",
+  "name": "创客空间 · 生物质学院",
+  "kind": "学院院楼",
+  "aliases": "创新创业学院 / 泰山创客空间 / 生物质楼 / 生物质学院",
+  "unit": "生物质学院",
+  "name_basis": "校方资料与地图对照",
+  "grade": "C",
+  "grade_basis": "位置、形态或尺寸的证据不足，含估算与未确认对象",
+  "location": {
+    "zone": "泰山",
+    "center_WGS84_lon_lat": [
+      113.36367605,
+      23.15397413
+    ],
+    "center_local_m": [
+      1106.256,
+      -760.614
+    ],
+    "center_UTM49N_m": [
+      742005.256,
+      2562528.386
+    ],
+    "footprint_area_m2": 2538.44,
+    "footprint_principal_axis_grid_deg": 88.38
+  },
+  "footprint_local_m": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          1067.86,
+          -745.57
+        ],
+        [
+          1152.57,
+          -743.18
+        ],
+        [
+          1135.11,
+          -777.29
+        ],
+        [
+          1068.82,
+          -779.17
+        ],
+        [
+          1067.86,
+          -745.57
+        ]
+      ]
+    ]
+  },
+  "geography_source": "OpenStreetMap",
+  "model_orientation": null,
+  "entrance_direction": null,
+  "documented_storeys": null,
+  "storeys_reference": null,
+  "modeled_storeys": 4,
+  "height_input_m": 15.8,
+  "height_basis": "资料与外观估算",
+  "roof": null,
+  "window_arrangement": null,
+  "verified_window_count": null,
+  "main_colors": null,
+  "facade_material": null,
+  "description_from_scene": "泰山创客空间。按学院公开的办公地点定位，生物质学院与创新创业相关空间共用此楼。",
+  "mesh": {
+    "group": 74,
+    "triangles": 7038,
+    "degenerate_triangles": 0,
+    "bounds_local_m": [
+      [
+        1067.338,
+        -783.594,
+        3.843
+      ],
+      [
+        1153.101,
+        -742.655,
+        22.785
+      ]
+    ],
+    "initial_palette_by_triangle_count": [
+      "#f2e4cb",
+      "#f2cb79",
+      "#99a7a9",
+      "#5a6260",
+      "#c7c9c4",
+      "#426274"
+    ],
+    "base_z_m": 4.7,
+    "modeled_top_from_datum_m": 18.08,
+    "minimum_vertex_offset_to_terrain_m": -0.652,
+    "top_minus_GIS_height_m": 2.28,
+    "bbox_extension_W_S_E_N_m": [
+      0.522,
+      4.424,
+      0.531,
+      0.525
+    ]
+  },
+  "review": null,
+  "roads": [
+    {
+      "name": null,
+      "osm_id": "857689753",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 6.74,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "857689752",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 6.83,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "205493512",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 9.11,
+      "bridge": false
+    },
+    {
+      "name": "华农泰山一路",
+      "osm_id": "853584755",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 13.13,
+      "bridge": false
+    },
+    {
+      "name": null,
+      "osm_id": "853584761",
+      "class_OSM": "steps",
+      "width_m": 2.8,
+      "centerline_distance_m": 13.66,
+      "bridge": false
+    },
+    {
+      "name": "华农泰山二路",
+      "osm_id": "852603758",
+      "class_OSM": "service",
+      "width_m": 5.0,
+      "centerline_distance_m": 19.01,
+      "bridge": false
+    }
+  ],
+  "modeled_trees_within_20m": {
+    "常绿乔木": 6,
+    "林地乔木": 2,
+    "黄花风铃木类": 1
+  },
+  "map_QA": {
+    "overlap_above_0_25m2": [],
+    "tree_centers_inside": [],
+    "potential_crown_contacts_2D": [],
+    "building_checked": true
+  },
+  "photos": [],
+  "video_timestamps": [],
+  "sources": [
+    {
+      "source_id": "osm-205502513",
+      "url": "https://www.openstreetmap.org/way/205502513",
+      "status": "上游索引"
+    },
+    {
+      "source_id": "faculty-205502513-0",
+      "url": "https://cfb.scau.edu.cn/",
+      "status": "上游索引"
+    },
+    {
+      "source_id": "osm:way:205502513",
+      "url": "https://www.openstreetmap.org/way/205502513",
+      "status": "上游地图归档或署名，未在线重测"
+    }
+  ],
+  "pending": "现场轮廓、尺度、方向、外观及环境有待核验",
+  "attribution": "地图数据 © OpenStreetMap contributors 与 Overture Maps Foundation，衍生地图数据库按 ODbL 1.0 提供。照片及正文许可另计，见 docs/reference-sources.json 和 references/photos.json。"
+}
